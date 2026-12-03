@@ -2,6 +2,114 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "geum-river-estuary-baikal-teal-murmuration-gunsan-bird-observatory-seocheon-winter-birding-guide-2026",
+    title: "금강하구 가창오리 군무 탐조, 옛 금강철새조망대 겨울 운영시간·관람료… 17시 폐관인데 해는 17시 20분 전후에 진다?",
+    date: "2026-12-03",
+    image: "gct12_seocheon_estuary_aerial_hall.webp",
+    categories: ["travel"],
+    tags: ["금강하구", "가창오리", "금강철새조망대", "금강미래체험관", "군산여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "금강미래체험관 누리집 / 군산시 관광 누리집 / 한국관광공사 관광정보 / 국립생물자원관·환경부 보도",
+    desc: "옛 금강철새조망대(현 금강미래체험관)의 동절기 운영시간·관람료, 금강하구 겨울 일몰 시각과 군무 시간대, 서천 조류생태전시관, 올겨울 조류인플루엔자 통제 확인 결과를 공식 자료로 정리했다."
+  },
+  {
+    slug: "anmyeondo-kkotji-beach-halmi-halabi-rocks-winter-sunset-time-tide-parking-guide-2026",
+    title: "안면도 꽃지해수욕장 할미·할아비바위 12월 일몰 17시 18분~28분·물때·주차, 붕괴 경고판 앞에선 왜 멈춰야 할까?",
+    date: "2026-12-03",
+    image: "kkj12_sunset_2017.webp",
+    categories: ["travel"],
+    tags: ["안면도", "꽃지해수욕장", "할미할아비바위", "일몰시각", "물때"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "한국천문연구원 / 국립해양조사원 / 태안군 / 국립공원공단 / 충남관광 / 한국관광공사 TourAPI",
+    desc: "안면도 꽃지해수욕장 할미·할아비바위의 2026년 12월 일몰·박명 시각(한국천문연구원 태안 기준), 스마트 조석예보로 물때 확인하는 법, 2025년 10월 붕괴 보도와 접근금지 안내, 주차·노을길 공식 정보를 정리했다."
+  },
+  {
+    slug: "ganghwa-janghwa-ri-sunset-village-winter-sunset-time-tidal-flat-parking-guide-2026",
+    title: "강화 장화리 낙조마을 12월 일몰 17시 15분·주차·갯벌 물때·분오리돈대, 해 진 뒤 29분 더 머물러야 할까?",
+    date: "2026-12-03",
+    image: "jhr12_janghwa-sunset-tidal-flat.webp",
+    categories: ["travel"],
+    tags: ["장화리", "강화도일몰", "낙조마을", "동막해변", "분오리돈대"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "한국천문연구원 / 한국관광공사 / 인천광역시 / 인천관광 / 국립해양조사원 / 해양경찰청(보도)",
+    desc: "KASI 강화도 12월 일몰·시민박명 시각, 한국관광공사 장화리일몰조망지 개방·주차·도보 정보, 갯벌 물때 확인과 해경 안전 당부, 동막해변·분오리돈대 주차·이용 정보를 2026-12-03 기준으로 정리했다."
+  },
+  {
+    slug: "ultra-luxury-car-registrations-korea-2026-rolls-royce-bentley-lamborghini-jan-nov-kaida-price",
+    title: "초고가 수입차 국내 등록 1~11월 1,266대… 람보르기니는 벌써 작년 1년치 넘었는데 페라리는 27% 뒷걸음?",
+    date: "2026-12-03",
+    image: "ulx12_rollsroyce_cullinan_korea_front.webp",
+    categories: ["import", "news"],
+    tags: ["초고가수입차", "수입차등록", "KAIDA", "롤스로이스", "벤틀리"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "한국수입자동차협회(KAIDA) 2025년 1~11월·2026년 1~11월 월별 신규 등록 보도자료, 2025년 연간 보도자료(2026-01-06), KAIDA 회원사 페이지(2026-12-03 확인)",
+    desc: "KAIDA 월별 보도자료 22건으로 재구성한 2026년 1~11월 롤스로이스·벤틀리·람보르기니·페라리 국내 신규 등록은 1,266대로 전년 동기보다 5.7% 늘었다. 람보르기니 490대로 2025년 연간 478대 돌파, 페라리 -27.0%, 수입차 내 비중은 0.43%→0.37%. 마세라티·애스턴마틴 집계 여부와 공식 가격 확인 결과도 정리했다."
+  },
+  {
+    slug: "korea-car-daily-mileage-2025-average-37-8km-ev-69-4km-kotsa-statistics-by-fuel-use",
+    title: "2025년 자동차 일평균 주행거리 37.8km로 2.3% 감소, 전기차는 69.4km… 내 차는 평균보다 많이 탈까?",
+    date: "2026-12-03",
+    image: "mil12_odometer_kona.webp",
+    categories: ["news"],
+    tags: ["자동차주행거리통계", "일평균주행거리", "한국교통안전공단", "전기차주행거리", "연간주행거리"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "한국교통안전공단 보도자료(2026-06-29)·관련자료 도표, 한국교통안전공단 2024년 주행거리 보도자료(2025-06-30), 공단 자동차 주행거리통계 실태조사 안내, 서울 열린데이터광장 통계 설명, 현대해상 마일리지 특약 표(기존 기사 인용), 카프리즘 계산",
+    desc: "한국교통안전공단 2025년 자동차주행거리 분석에서 1대당 일평균 주행거리는 37.8km로 2.3% 줄었다. 휘발유 29.5km, 전기차 69.4km, 사업용 94.7km, 제주 43.0km 등 연료·용도·시도별 수치와 내 차 연간 주행거리 계산법, 보험 주행거리 구간 환산을 정리했다."
+  },
+  {
+    slug: "mercedes-benz-korea-2026-sales-drop-third-place-november-35-percent-monthly-rank-trend-kaida",
+    title: "벤츠 수입차 판매 3위, 1~11월 5만 4,002대로 10.4% 줄었다… 7년 연속 1위 브랜드가 올해 9번 3위였다",
+    date: "2026-12-03",
+    image: "mbz12_chart_monthly_big3.webp",
+    categories: ["import", "news"],
+    tags: ["벤츠판매", "벤츠3위", "메르세데스벤츠", "수입차판매순위", "KAIDA"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "한국수입자동차협회(KAIDA) 2025·2026년 월별 보도자료, 2015~2025년 연간 보도자료, 지피코리아(2026-08-26)·위키트리(2026-02-26)·이투데이(2026-04-28)·뉴시스(2026-07-23)",
+    desc: "KAIDA 2026년 1~11월 월별 보도자료를 하나씩 열어 벤츠·BMW·테슬라 월별 등록과 순위를 재구성했다. 벤츠는 1~11월 54,002대로 전년보다 10.4% 줄어 3위, 월간 순위는 11개월 중 9번 3위였다. 11월 4,009대(전년 -34.7%), 구간별 증감, 2016~2022년 연간 1위 기록과 비교했다."
+  },
+  {
+    slug: "korea-recall-dec-2026-porter2-bongo3-ev-steering-kgm-musso-rexton-wheel-nut-94584-units-guide",
+    title: "포터2 일렉트릭·봉고3 EV 조향장치 리콜 5만2728대, 무쏘·렉스턴 휠 너트까지 9만4584대… 내 차도 대상일까?",
+    date: "2026-12-03",
+    image: "rcl12_porter2_electric_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["자동차리콜", "포터2일렉트릭리콜", "봉고3EV리콜", "무쏘리콜", "렉스턴리콜"],
+    badge: "RECALL",
+    badgeClass: "cat-red",
+    source: "참고: 국토교통부 보도자료 「현대·기아 등 자발적 시정조치(리콜)」(2026-12-03), 국토교통부 자동차리콜센터 리콜현황, 카프리즘 계산",
+    desc: "국토교통부 12월 3일 발표 리콜 5개사 18개 차종 94,584대를 보도자료 첨부 표로 정리했다. 포터2 일렉트릭·봉고3 EV 조향장치(MDPS), KGM 무쏘·렉스턴 휠 너트, 포드 연료 펌프, 폭스바겐 조향기어 볼트의 제작 기간·대수·시정 시작일과 내 차 조회 방법을 담았다."
+  },
+  {
+    slug: "imported-car-registrations-november-2026-kaida-tesla-12706-annual-100k-first-ev-share-57",
+    title: "11월 수입차 3만 3,025대, 테슬라 수입 브랜드 첫 연 10만 대… BMW·벤츠 합쳐도 2,360대 뒤졌다",
+    date: "2026-12-03",
+    image: "tslv2lb_modely_korea_front.webp",
+    categories: ["news", "import"],
+    tags: ["11월수입차등록", "수입차판매순위", "KAIDA", "테슬라10만대", "테슬라1위"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "한국수입자동차협회(KAIDA) 2026년 11월·10월 보도자료, 지디넷코리아·이투데이·뉴스1(2026-12-03), 뉴시스(2025-12-03), 아주경제(2023-01-04)",
+    desc: "KAIDA 2026년 11월 보도자료 기준 수입 승용차 신규 등록은 33,025대로 전월 대비 6.1%, 전년 대비 12.5% 증가했다. 테슬라 12,706대(38.5%) 1위, 1~11월 누적 111,019대로 연 10만 대 첫 돌파(보도 기준), BMW 2위·벤츠 3위, 전기차 57.1%를 브랜드·모델·연료·구매유형별로 정리했다."
+  },
+  {
+    slug: "korea-november-2026-domestic-hybrid-sales-ranking-tucson-hybrid-4755-avante-hybrid-2410-vs-october",
+    title: "11월 국산 하이브리드 판매 순위, 쏘렌토 1위·투싼 4,755대 2위… 아반떼 2,410대는 10월의 5배?",
+    date: "2026-12-03",
+    image: "hyb01_sorento_hev.webp",
+    categories: ["domestic", "news"],
+    tags: ["하이브리드판매순위", "11월국산하이브리드", "쏘렌토하이브리드", "투싼하이브리드", "아반떼하이브리드"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "뉴스와(2026-12-02, 2026-12-03, 2026-11-13), 현대차그룹 뉴스룸 현대차·기아 2026년 11월 판매 실적(모델 전체 대수), 카프리즘 계산",
+    desc: "11월 국산 하이브리드 판매 TOP 5(쏘렌토 6,221대, 투싼 4,755대, 카니발 4,581대, 싼타페 3,737대, 그랜저 3,058대)를 뉴스와 보도, 현대차·기아 뉴스룸 자료와 대조하고, 10월 대비 증감과 하이브리드 비중을 계산했다."
+  },
+  {
     slug: "inherited-car-after-death-ownership-transfer-inheritance-acquisition-tax-insurance-guide-2026",
     title: "자동차 상속 이전등록, 사망한 달 말일부터 6개월 넘기면 과태료 최고 50만 원에 취득세 무신고 가산세 20%",
     date: "2026-12-02",
@@ -2519,7 +2627,7 @@ window.ARTICLES_DATA = [
     badge: "MARKET",
     badgeClass: "cat-sales",
     source: "뉴스와(2026-11-13, 2026-11-03), 오토스파이넷, 현대차그룹 뉴스룸 현대차·기아 2026년 10월 판매 실적(전체 대수), 카프리즘 계산",
-    desc: "10월 국산 하이브리드 판매 TOP 5(쏘렌토 5,961대, 카니발 5,069대, 그랜저 4,996대, 스포티지 3,070대, 팰리세이드 2,638대)를 뉴스와 보도와 현대차·기아 뉴스룸으로 대조하고, 비중 32.7%의 분모를 다시 계산했다."
+    desc: "10월 국산 하이브리드 판매 TOP 5(쏘렌토 5,961대, 카니발 5,069대, 그랜저 4,996대, 스포티지 3,070대, 팰리세이드 2,638대)를 뉴스와 보도, 현대차·기아 뉴스룸 자료와 대조하고, 비중 32.7%의 분모를 다시 계산했다."
   },
   {
     slug: "electric-car-periodic-inspection-items-separated-motor-vehicle-management-act-rule-amendment-2026-guide",
@@ -22187,7 +22295,7 @@ window.ARTICLES_DATA = [
     badge: "BUSINESS",
     badgeClass: "cat-blue",
     source: "지피코리아",
-    desc: "메르세데스-벤츠 코리아 신임 사장 시린 에미라가 8월 20일 첫 공식 자리에서 한국 시장을 두고 '단순히 물량이 큰 시장이 아니라 전략적으로 정말 중요한 시장'이라고 말했다. 4월 도입한 판매 방식 RoF 이후 판매가 전년 대비 18.1% 줄어 1만 7,873대에 그쳤지만 방향은 유지하겠다고 밝혔다. S클래스는 1987년 이후 국내 누적 10만 대를 넘겼고 신형은 5월 이후 2,500대 이상 사전계약됐다."
+    desc: "메르세데스-벤츠 코리아 신임 사장 쉬린 에미라가 8월 20일 첫 공식 자리에서 한국 시장을 두고 '단순히 물량이 큰 시장이 아니라 전략적으로 정말 중요한 시장'이라고 말했다. 4월 도입한 판매 방식 RoF 이후 판매가 전년 대비 18.1% 줄어 1만 7,873대에 그쳤지만 방향은 유지하겠다고 밝혔다. S클래스는 1987년 이후 국내 누적 10만 대를 넘겼고 신형은 5월 이후 2,500대 이상 사전계약됐다."
   },
   {
     slug: "ev-awards-2026-winners-korea",
