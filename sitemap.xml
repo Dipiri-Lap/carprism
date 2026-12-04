@@ -2,43 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://carprism.tmhub.co.kr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/electric.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/news.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/reviews.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/domestic.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/import.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/archive.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -153,15 +153,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/crosswalk_seoul.webp</image:loc>
     </image:image>
     <lastmod>2026-08-18T06:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/geely-zeekr-volvo-europe-plant-2028.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/zeekr_9x_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-18T22:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -760,15 +751,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/us-production-reshoring-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/jeep_wrangler_2026_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-15T17:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/uk-zev-mandate-rollback-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/volvo_ex30_front.webp</image:loc>
@@ -1012,15 +994,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-ioniq9-blackink-europe-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/hyundai_ioniq9_blackink_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-12T13:45:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/byd-qinmax-flash-charging-launch-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/byd_qinmax_pink_exterior.webp</image:loc>
@@ -1192,33 +1165,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/tesla-roadster-holzhausen-teaser-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/tesla_roadster_2017_prototype.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T13:45:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/range-rover-sport-facelift-spy-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/rangerover_sport_spy_1.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T13:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/gordon-murray-new-supercar-teaser-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/gma_supercar_teaser.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T13:15:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/ferrari-250gt-cabriolet-1958-auction.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/ferrari_250gt_cabriolet_auction.webp</image:loc>
@@ -1291,24 +1237,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mercedes-eclass-used-price-drop-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/mercedes_eclass_w213_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T11:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/ford-entry-suv-25k-2029.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/ford_bronco_sport_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T10:45:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/hyundai-santafe-baja-render-thekyza-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/santafe_baja_render_thekyza.webp</image:loc>
@@ -1336,42 +1264,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/cadillac-vistiq-korea-cert-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/cadillac_vistiq_front_official.webp</image:loc>
-    </image:image>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/lexus-es-2027-price-under-50000.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/lexus_es350e_front34_studio.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T09:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/ford-mustang-4door-sedan-2028.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/ford_mustang_coupe_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T09:15:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mercedes-amg-electric-suv-teaser-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/mercedes_amg_electric_suv_teaser.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T09:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/subaru-outback-limited-vs-wilderness-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/subaru_outback_limited_front.webp</image:loc>
@@ -1386,15 +1278,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/cadillac_ct4v_blackwing_rear_wgi.webp</image:loc>
     </image:image>
     <lastmod>2026-08-11T00:01:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/infiniti-q50-v6-used-value-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/infiniti_q50_2014_rear.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-11T00:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1417,29 +1300,11 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/ford-mustang-mach4-hybrid-v8-sedan-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/ford_mustang_coupe_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-10T23:57:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/gm-36l-v6-bulletproof-engine-history-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/chevrolet_camaro_ss_2016.webp</image:loc>
     </image:image>
     <lastmod>2026-08-10T23:56:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-k5-cheaper-than-avante-promotion-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/k5_front_detail.jpg</image:loc>
-    </image:image>
-    <lastmod>2026-08-10T23:55:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1561,15 +1426,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-delivery-wait-august-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/genesis_gv80_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-07T15:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/korando-turismo-used-4wd-bargain-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/ssangyong_korando_turismo_front.webp</image:loc>
@@ -1624,15 +1480,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/tesla-megapack3-production-start-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/megapack_canopy.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-07T22:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/telo-mt1-electric-pickup-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/telo_mt1_front.webp</image:loc>
@@ -1678,24 +1525,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/rolls-royce-ghost-vs-mercedes-sclass-price-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/rolls_royce_ghost_black_front34.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-10T23:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/last-new-cars-with-cd-player-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/subaru_wrx_gt_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-10T22:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/bmw-330i-price-drop-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/bmw_m340i_xdrive_front.webp</image:loc>
@@ -1710,15 +1539,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/lexus_lfa_front.webp</image:loc>
     </image:image>
     <lastmod>2026-08-10T20:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/ioniq5-us-sales-drop-38-percent-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/ioniq5_2026_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-10T19:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1759,29 +1579,11 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/lexus-es350e-electric-sedan-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/lexus_es350e_front34_studio.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-10T14:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/luxeed-rx-ferrari-lookalike-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/luxeed_rx_front34.webp</image:loc>
     </image:image>
     <lastmod>2026-08-10T13:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/volkswagen-id-era-5x-china-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/vw_id_era_5x_front34.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-10T12:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1822,24 +1624,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-staria-ev-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/staria_ev_exterior_official.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-09T18:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/car-cancellation-penalty-brand-comparison-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/bmw_5series_g30_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-09T17:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/same-name-different-car-comparison-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/ford_bronco_raptor_front.webp</image:loc>
@@ -1863,15 +1647,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/toyota_prius_front.webp</image:loc>
     </image:image>
     <lastmod>2026-08-09T14:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mercedes-amg-s63-used-value-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/amg_s63_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-09T13:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1984,15 +1759,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/tesla-spacex-terafab-texas-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/tesla_giga_texas.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-08T15:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/carnival-hi-limousine-4seat-wait-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/carnival_official.png</image:loc>
@@ -2007,15 +1773,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/acura_rdx_front.webp</image:loc>
     </image:image>
     <lastmod>2026-08-08T13:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/renault-korea-philante-export-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/renault_grand_koleos.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-08T12:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2155,15 +1912,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-august-2026-delivery-wait-comparison.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/palisade_full_change_main.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-07T13:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/car-acquisition-tax-consumption-tax-guide-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/avante_cn8_front_reveal.webp</image:loc>
@@ -2187,15 +1935,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/sorento_official.png</image:loc>
     </image:image>
     <lastmod>2026-08-06T11:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/volvo-bmw-benz-korea-price-cut-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/volvo_es90_main.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-06T11:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2232,24 +1971,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/chevrolet_orlando_front.webp</image:loc>
     </image:image>
     <lastmod>2026-08-05T20:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-august-2026-delivery-wait-comparison.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/kia_tasman_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-05T19:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/tesla-modely-beats-grandeur-july-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/tesla_modely_juniper_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-05T18:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2353,15 +2074,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hennessey-blackbird-na-hypercar-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/hennessey_venomf5_rear.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-04T21:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/dodge-copperhead-srt-viper-successor-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/dodge_viper_2016_side.webp</image:loc>
@@ -2394,24 +2106,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/byd_seal_rwd_front.webp</image:loc>
     </image:image>
     <lastmod>2026-08-04T17:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/tesla-self-funded-subsidy-september-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/tesla_modely_juniper_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-04T16:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-ev-summer-festa-discount-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/ioniq9_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-04T15:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2524,15 +2218,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/tesla-model-y-2026-review.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/tesla_modely_juniper_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-30T16:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/domestic-import-car-price-decline-july-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/usedcar_price_dealership_lot.webp</image:loc>
@@ -2583,15 +2268,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/kia_carnival_ka4_side.webp</image:loc>
     </image:image>
     <lastmod>2026-08-01T19:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-ev3-gt-subsidy-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/kia_ev3_gtline_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-01T19:10:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2659,15 +2335,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/vw-amarok-w600-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/vw_amarok_highline_side.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-03T10:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/toyota-next-gen-corolla-leak-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/toyota_corolla_le_front.webp</image:loc>
@@ -2727,15 +2394,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/ferrari_12cilindri_front.webp</image:loc>
     </image:image>
     <lastmod>2026-08-02T10:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/porsche-macan-electric-2027-review.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/porsche_macan_electric_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-02T10:10:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3028,15 +2686,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-sportage-6th-gen-rumor-2027.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/sportage_nq5_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/santa-fe-facelift-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/santa_fe_mx5_front.webp</image:loc>
@@ -3073,15 +2722,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/audi-q9-flagship-suv-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/audi_q9_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-29T22:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/byd-racco-japan-kei-car-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/byd_racco_front.webp</image:loc>
@@ -3089,15 +2729,6 @@
     <lastmod>2026-07-29T21:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-gv80-hybrid-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/genesis_gv80_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-29T19:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/kia-ev5-review-2026.html</loc>
@@ -3163,15 +2794,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-gv90-neolun-preview-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/genesis_gv90_neolun_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-28T21:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/kimbujang-drama-polestar-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/polestar3_front.webp</image:loc>
@@ -3188,15 +2810,6 @@
     <lastmod>2026-07-28T18:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/polestar-4-2026my-korea.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/polestar4_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-28T16:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/polestar-3-korea-launch-2026.html</loc>
@@ -3244,24 +2857,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-luxury-pickup-truck-review-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/genesis_pickup_render_carscoops1.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-27T14:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kgm-torres-facelift-price-spec-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/kgm_new_torres_showroom.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-27T11:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/kia-ev4-price-spec-review-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/kia_ev4_main.webp</image:loc>
@@ -3303,24 +2898,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/palisade_full_change_main.webp</image:loc>
     </image:image>
     <lastmod>2026-07-26T14:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kgm-musso-ev-pickup-price-review-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/kgm_musso_ev_main.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-26T12:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/zeekr-7x-korea-price-spec-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/zeekr_7x_main.webp</image:loc>
-    </image:image>
-    <lastmod>2026-11-19T21:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3406,33 +2983,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/summer-car-discount-2026-07.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/grandeur_official.png</image:loc>
-    </image:image>
-    <lastmod>2026-07-24T09:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/gac-e8-phev-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/gac_e8_phev_main.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-23T21:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/volvo-es90-korea-launch-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/volvo_es90_main.webp</image:loc>
-    </image:image>
-    <lastmod>2026-07-23T20:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/jeep-wrangler-laredo-2027.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/jeep_wrangler_laredo_main.webp</image:loc>
@@ -3478,15 +3028,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-stonic-diesel-used-buy-guide.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/stonic_diesel_front.jpg</image:loc>
-    </image:image>
-    <lastmod>2026-07-21T13:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/driving-license-subsidy-2026-h2.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/driving_license_exam_office.jpg</image:loc>
@@ -3523,29 +3064,11 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/bentley-continental-gt-s-gtc-s-korea.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/bentley_gt_s_official.jpg</image:loc>
-    </image:image>
-    <lastmod>2026-07-20T09:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/aston-martin-dreadnought-mw4.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/am_dreadnought_main.jpg</image:loc>
     </image:image>
     <lastmod>2026-07-19T22:40:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-gv60-gv70-electrified-2027.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/genesis_gv60_2027_official.jpg</image:loc>
-    </image:image>
-    <lastmod>2026-07-19T08:40:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3568,15 +3091,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/july-promotions-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/sonata_official.png</image:loc>
-    </image:image>
-    <lastmod>2026-07-17T04:06:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/tesla-vs-byd-2026.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/byd_dolphin.jpg</image:loc>
@@ -3584,24 +3098,6 @@
     <lastmod>2026-07-17T03:51:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hybrids-and-suvs-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/gv80_hybrid.png</image:loc>
-    </image:image>
-    <lastmod>2026-07-17T02:55:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/sales-ranking-2026-06.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/grandeur_official.png</image:loc>
-    </image:image>
-    <lastmod>2026-07-14T10:53:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/avante-vs-byd-busan-2026.html</loc>
@@ -3690,15 +3186,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/mini_hatch_f66_8765.webp</image:loc>
     </image:image>
     <lastmod>2026-08-19T20:20:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/toyota-bz-2027-us-pricing-nacs.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/toyota_bz4x_2026_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-19T19:40:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3892,15 +3379,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/xiaomi-su7-500k-deliveries-vs-loss.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/xiaomi_su7_a.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-20T12:40:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/geely-solid-state-battery-pilot-2027.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/geely_galaxy_e5_a.webp</image:loc>
@@ -4077,15 +3555,6 @@
       <image:loc>https://img.tmhub.co.kr/carprism/genesis_gv60_2027_official_side.jpg</image:loc>
     </image:image>
     <lastmod>2026-08-21T14:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/chung-euisun-genesis-luxury-definition-gv90.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/genesis_gv90_neolun_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-21T15:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4594,15 +4063,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/us-new-car-average-price-tariff-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/usedcar_price_dealership_lot.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-23T17:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/land-cruiser-resale-value-depreciation-reality.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/toyota_landcruiser250_front.webp</image:loc>
@@ -4639,15 +4099,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/china-nev-price-hike-supply-chain-cost.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/xiaomi_su7_b.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-23T20:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/florida-left-lane-law-enforcement.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/dashcam_footage_highway_view.webp</image:loc>
@@ -4666,29 +4117,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/korea-domestic-production-tax-credit-ev-excluded.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/kr_ev_charging_gonggeun.webp</image:loc>
-    </image:image>
-    <lastmod>2026-12-01T21:40:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/drivers-turning-off-adas-safety-features-survey.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/instrument_cluster_warning.webp</image:loc>
     </image:image>
     <lastmod>2026-08-23T21:45:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/us-new-car-atp-incentives-shrinking-july-2026.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/usedcar_price_dealership_lot.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-23T22:15:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4720,29 +4153,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-gv90-price-launch-lineup-roundup.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/genesis_gv90_neolun_front.webp</image:loc>
-    </image:image>
-    <lastmod>2026-08-23T21:00:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/bmw-220i-gran-coupe-f74-korea-price.html</loc>
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/bmw_2series_grancoupe_f74_a.webp</image:loc>
     </image:image>
     <lastmod>2026-08-23T21:30:00+09:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-sorento-mq5-full-change-delayed-2027.html</loc>
-    <image:image>
-      <image:loc>https://img.tmhub.co.kr/carprism/kr_sorento_mq4_hybrid.webp</image:loc>
-    </image:image>
-    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4804,12 +4219,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/near-new-used-car-demand-surge-2026.html</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/aston-martin-s-trio-korea-debut-2026.html</loc>
     <lastmod>2026-08-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -4835,12 +4244,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/zeekr-7x-200k-orders-global-2026.html</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/factory-humanoid-robot-efficiency-debate-2026.html</loc>
     <lastmod>2026-08-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5122,12 +4525,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-ceo-investor-day-2030-roadmap.html</loc>
-    <lastmod>2026-08-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/kia-2026-wage-deal-six-years-no-strike.html</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -5164,12 +4561,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/tesla-cybertruck-price-hike-5000-2026.html</loc>
-    <lastmod>2026-08-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/europe-bev-registration-july-2026-italy.html</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -5195,12 +4586,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/waymo-munich-2027-europe-expansion.html</loc>
-    <lastmod>2026-08-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/us-august-2026-retail-sales-global-forecast.html</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5327,12 +4712,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/kia-ev9-us-recall-passenger-airbag-2026.html</loc>
-    <lastmod>2026-08-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-sportage-2027-navigation-standard.html</loc>
     <lastmod>2026-08-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5560,12 +4939,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-2030-target-5-55-million-100-models.html</loc>
-    <lastmod>2026-08-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/genesis-hev-erev-2030-350k-strategy.html</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5627,18 +5000,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/kia-2026-wage-agreement-six-years-no-strike.html</loc>
-    <lastmod>2026-08-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mercedes-electric-glc-korea-preorder-700.html</loc>
-    <lastmod>2026-08-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/byd-korea-starfield-market-wolgye-showroom.html</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5735,12 +5096,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/zero-depreciation-pickup-trucks-tacoma.html</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mazda-cx5-turbo-awd-vs-toyota-rav4-price.html</loc>
     <lastmod>2026-08-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5885,12 +5240,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/bmw-m3-electric-and-ice-dual-powertrain-2026.html</loc>
-    <lastmod>2026-08-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/global-ev-top20-july-2026-legacy-oem-decline.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -6160,12 +5509,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/skoda-superb-2026-facelift-india-launch.html</loc>
-    <lastmod>2026-09-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/porsche-cayenne-electric-korea-launch-2026.html</loc>
     <lastmod>2026-09-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -6382,18 +5725,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/byd-sealion-08-palisade-950km-7seat.html</loc>
-    <lastmod>2026-09-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/chery-fulwin-t7-2005-600km-ev.html</loc>
-    <lastmod>2026-09-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/china-ev-boom-oil-demand-death-spiral.html</loc>
     <lastmod>2026-09-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -6424,20 +5755,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mitsubishi-new-pajero-australia-vs-landcruiser-prado.html</loc>
-    <lastmod>2026-09-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/renault-filante-sales-drop-4-months.html</loc>
     <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-sportage-nq6-spy-shot-telluride.html</loc>
-    <lastmod>2026-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6664,19 +5983,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-asan-plant-line-rationalization-2026.html</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/ev-fire-insurance-mandatory-2026-subsidy.html</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/xiaomi-car-korea-launch-outlook-2026.html</loc>
     <lastmod>2026-09-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -6700,19 +6007,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/iea-global-ev-outlook-2026-summary.html</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/tesla-q2-2026-earnings-margin-collapse.html</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/nio-es8-gen3-140000-deliveries-chengdu.html</loc>
     <lastmod>2026-09-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -6814,12 +6109,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/korea-used-car-export-record-2025-tariff-offset.html</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/china-sodium-battery-pne-electrolyte-thermal-runaway.html</loc>
     <lastmod>2026-09-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -6905,12 +6194,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/hyundai-ioniq9-1million-anniversary-discount-2026.html</loc>
-    <lastmod>2026-09-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-september-2026-discount-g80-gv70-gv80.html</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -7102,19 +6385,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/polestar-formula-2030-concept-2026.html</loc>
-    <lastmod>2026-09-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/audi-a2-e-tron-concept-2026.html</loc>
-    <lastmod>2026-09-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mercedes-amg-c-class-ev-spy-2026.html</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -7228,24 +6499,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-us-nameplate-registration-k-series-2026.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-seltos-new-car-interest-rank1-2026.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hyundai-tucson-base-trim-discontinued-2026.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/hyundai-avante-engineer-tech-reveal-2026.html</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -7258,12 +6511,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/renault-korea-labor-agreement-signing-2026.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/genesis-magma-racing-lemans-top10-2026.html</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -7271,12 +6518,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/genesis-magma-paint-inspection-delay-2026.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/global-ev-sales-ranking-2026-hyundai-8th.html</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -7372,12 +6613,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/hankook-laufenn-seat-leon-2026.html</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/chuseok-free-inspection-2749-2026.html</loc>
     <lastmod>2026-09-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -7409,18 +6644,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/kia-september-delivery-schedule-2027-carryover-2026.html</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/china-ev-18month-cycle-quality-column-2026.html</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/china-byd-geely-quality-inspection-100-2026.html</loc>
     <lastmod>2026-09-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -7511,12 +6734,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/hyundai-tucson-hybrid-us-launch-2026.html</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/maruti-baleno-facelift-launch-2026.html</loc>
     <lastmod>2026-09-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -8344,12 +7561,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-pv7-world-premiere-hannover-2026.html</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/genesis-flagship-convertible-bulkhead-patent-2026.html</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -8417,12 +7628,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/bmw-ix5-hydrogen-fcev-2026-production.html</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/lexus-es-electric-korea-70million-price.html</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -8591,24 +7796,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/hankook-dynapro-brand-film-us-2026.html</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/stellantis-driverless-electric-cargo-iaa-2026.html</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/mercedes-nextgenh2-truck-iaa-2026.html</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/byd-sealion-08-launch-2026.html</loc>
     <lastmod>2026-09-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -8812,12 +7999,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carprism.tmhub.co.kr/articles/vw-id3-gti-world-premiere-2026.html</loc>
-    <lastmod>2026-09-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://carprism.tmhub.co.kr/articles/rolls-royce-phantom-hummingbird-2026.html</loc>
     <lastmod>2026-09-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -8825,12 +8006,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/mclaren-rebrand-hybrid-coupe-2026.html</loc>
-    <lastmod>2026-09-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/genesis-gmr-001-korea-debut-2026.html</loc>
     <lastmod>2026-09-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -10223,18 +9398,6 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/hyundai-motor-group-overtakes-ford-us-big3-2026.html</loc>
-    <lastmod>2026-09-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/jeep-grand-cherokee-l-korea-launch-2026.html</loc>
-    <lastmod>2026-09-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carprism.tmhub.co.kr/articles/kia-k5-us-price-increase-2026.html</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -16338,6 +15501,54 @@
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/geum-river-estuary-baikal-teal-murmuration-gunsan-bird-observatory-seocheon-winter-birding-guide-2026.html</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/korea-used-car-exports-surge-2025-897903-units-destination-countries-customs-data-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/korea-2027-model-year-price-increase-roundup-hyundai-kia-genesis-starting-price-change-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/tire-energy-efficiency-grade-korea-rolling-resistance-wet-grip-label-how-to-read-guide-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/ford-cologne-germany-production-end-2028-2300-jobs-europe-plant-closures-map-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/korea-traffic-fine-unpaid-1-trillion-won-collection-rate-53-percent-police-statistics-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/hyundai-vs-kia-2026-jan-nov-domestic-sales-diverge-hyundai-down-kia-up-model-mix-analysis.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/haeundae-light-festival-2026-deep-dive-dates-hours-gunamro-parking-transit-guide.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/jangheung-maesaengi-season-naejeo-village-jeongnamjin-observatory-saturday-market-winter-trip-guide-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

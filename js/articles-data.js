@@ -2,6 +2,102 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "jangheung-maesaengi-season-naejeo-village-jeongnamjin-observatory-saturday-market-winter-trip-guide-2026",
+    title: "장흥 매생이 제철 겨울 여행·옹암마을 양식장·정남진 전망대·토요시장, 12월 26일 토요일엔 전망대가 닫힌다?",
+    date: "2026-12-04",
+    image: "jhm12_maesaengi_soup.webp",
+    categories: ["travel"],
+    tags: ["장흥여행", "장흥매생이", "매생이제철", "정남진전망대", "장흥126타워"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "장흥군 / 장흥군 문화관광 / 국립수산과학원 / 한국관광공사 TourAPI / 매일신문·경인일보(광주일보 제공)",
+    desc: "장흥 매생이 제철(자료별 12~2월·12월 중순~3월), 대덕읍 내저·신리·옹암 3개 마을 양식 규모(2022 보도 기준 연 1,020t), 옹암마을 양식장 촬영 적기, 정남진 전망대(126타워) 동절기 운영·요금·휴관일, 토요시장·5일장 달력을 공식 자료로 정리했다."
+  },
+  {
+    slug: "haeundae-light-festival-2026-deep-dive-dates-hours-gunamro-parking-transit-guide",
+    title: "해운대 빛축제 2026 점등시간·해운대역~구남로 동선·공영주차장 요금, 1월 10일에 꺼져 작년보다 8일 빠르다?",
+    date: "2026-12-04",
+    image: "hlf12_astronaut_moon_2025.webp",
+    categories: ["travel"],
+    tags: ["해운대빛축제", "부산", "해운대", "구남로", "부산겨울여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "부산광역시 / 해운대구 / 한국관광공사",
+    desc: "제13회 해운대 빛축제는 2026년 11월 28일~2027년 1월 10일 매일 18:00~23:00, 구남로·해운대해수욕장 일원에서 무료로 열린다. 작년과 비교, 해운대역 동선, 공영주차장 요금을 정리했다."
+  },
+  {
+    slug: "hyundai-vs-kia-2026-jan-nov-domestic-sales-diverge-hyundai-down-kia-up-model-mix-analysis",
+    title: "현대차 vs 기아 1~11월 내수, 현대 14.8% 감소·기아 7.0% 증가… 쏘렌토도 줄었는데 기아는 왜 늘었나?",
+    date: "2026-12-04",
+    image: "hkd12_palisade_lx3_hev_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["현대차기아내수", "1~11월누적판매", "현대차판매감소", "기아판매증가", "제네시스판매"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "참고: 현대차그룹 뉴스룸(현대차·기아 2025·2026년 월별 판매 보도자료, 2025년 연간 판매 보도자료), 현대자동차 IR 모델별 판매표, 카프리즘 계산",
+    desc: "2026년 1~11월 국내 판매는 현대차 554,036대(-14.8%), 기아 536,312대(+7.0%)로 격차가 17,724대로 좁혀졌다. 월별 보도자료 22건과 현대차 IR 모델별 판매표로 팰리세이드·아반떼·제네시스 감소와 기아 기타 RV·PV5 증가를 나눠 봤다."
+  },
+  {
+    slug: "korea-traffic-fine-unpaid-1-trillion-won-collection-rate-53-percent-police-statistics-2026",
+    title: "경찰 교통 과태료 수납률 53.4%, 미수납 1조 1,040억 원… 3년째 매긴 돈 절반 가까이 못 걷는 이유는?",
+    date: "2026-12-04",
+    image: "tfa12_speed_signal_camera_50kmh.webp",
+    categories: ["news", "life"],
+    tags: ["과태료수납률", "과태료미수납", "교통과태료", "과태료체납", "번호판영치"],
+    badge: "DATA",
+    badgeClass: "cat-sales",
+    source: "경찰청 보도자료(2026.5.11 조간, 정책브리핑 첨부 원문), 경북매일·뉴스와 2026.9.30 보도(강명구 의원실 경찰청 제출 자료), 헤럴드경제 2026.2.18, 경인일보 2026.3.24, 아시아경제 2024.11.10, 뉴데일리 2026.7.21, 세계일보·경북매일 2025.9.1 보도, 카프리즘 계산",
+    desc: "경찰 교통 과태료 수납률은 2023년 53.6%, 2024년 54.8%, 2025년 53.4%로 3년 연속 55%를 밑돌았고 미수납액은 1조 1,040억 원(보도 기준). 가산금 수납률 11.9%, 경기남부 건당 체납 7만 원대, 1~4월 강제징수 1,016억 원(경찰청 원문)이 미수납의 몇 %인지 계산하고 자료마다 다른 체납 총액을 정리했다."
+  },
+  {
+    slug: "ford-cologne-germany-production-end-2028-2300-jobs-europe-plant-closures-map-2026",
+    title: "포드 쾰른 공장 2028년 6월 완성차 생산 종료·2,300명 감원… 20억 달러 전기차 공장은 왜 4년 만에 멈추나",
+    date: "2026-12-04",
+    image: "fcl12_niehl_plant_rhine.webp",
+    categories: ["news", "import"],
+    tags: ["포드", "포드쾰른", "쾰른니엘", "공장폐쇄", "익스플로러전기차"],
+    badge: "INDUSTRY",
+    badgeClass: "cat-blue",
+    source: "포드 보도자료(2026-12-01, 포드 IR 게시 PDF), 포드 익스플로러 양산 발표(2024-06-04), AP·로이터·일렉트라이브·아우토 모토 운트 슈포트 보도, 아우디·폭스바겐 보도자료, 카프리즘 계산",
+    desc: "포드가 쾰른 니엘 공장의 완성차 생산을 2028년 6월 끝내고 약 2,300개 일자리를 줄인다. 포드 보도자료 원문으로 끝나는 것과 남는 것, 엇갈리는 인력 수치, 1926·1931년부터 이어진 독일 생산 연표, 2025년 이후 유럽 레거시 업체 공장 폐쇄·생산 종료 8건을 정리했다."
+  },
+  {
+    slug: "tire-energy-efficiency-grade-korea-rolling-resistance-wet-grip-label-how-to-read-guide-2026",
+    title: "타이어 에너지소비효율 등급 라벨 읽는 법, 승용 회전저항 6.5·젖은 노면 1.55면 1등급… 5번 칸은 왜 비어 있을까",
+    date: "2026-12-04",
+    image: "tef12_tire_shop_stacks.webp",
+    categories: ["news"],
+    tags: ["타이어효율등급", "타이어에너지소비효율", "회전저항계수", "젖은노면제동력", "타이어라벨"],
+    badge: "POLICY UPDATE",
+    badgeClass: "cat-blue",
+    source: "「자동차용 타이어의 에너지소비효율 측정 및 등급기준·표시 등에 관한 규정」(기후에너지환경부고시 제2025-61호) 별표 1~5, 한국에너지공단 타이어 에너지소비효율 등급제 안내·타이어효율등급 검색, 정책브리핑(기후에너지환경부 소음도 등급, 공정거래위원회 2014 비교정보), 산업통상자원부 행정예고(2019), 지식경제부 보도자료(2011), 카프리즘 계산",
+    desc: "타이어 효율등급 라벨의 반원 눈금은 회전저항, 아래 다섯 칸은 젖은 노면 제동력 등급이다. 규정 별표 원문 기준 승용차용 1등급은 RRC 6.5 이하·G 1.55 이상, 최저기준 미달 5등급은 판매 불가다. 차종별 기준표, 시험 방법, 허용오차, 소음도 AA·A, 공단 조회 방법을 정리했다."
+  },
+  {
+    slug: "korea-2027-model-year-price-increase-roundup-hyundai-kia-genesis-starting-price-change-2026",
+    title: "2027년형 연식변경 가격 인상 9종, 세율 몫 빼면 정말 올랐을까? GV80 +99만·K5 0원(카프리즘 계산)",
+    date: "2026-12-04",
+    image: "ymy25b_sonata_white_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["2027년형", "연식변경", "가격인상", "개별소비세", "시작가"],
+    badge: "PRICE",
+    badgeClass: "cat-sales",
+    source: "현대차·기아·제네시스 연식변경 출시 보도자료(현대차그룹 뉴스룸), 현대차 공식 가격표, 정책브리핑, 개별소비세법 시행령 별표 1",
+    desc: "현대·기아·제네시스 9종의 2026년형·2027년형 출시 보도자료 시작가를 대조하고, 개별소비세 3.5%→5% 환원과 기준판매비율 18%→20% 변경 몫을 카프리즘 산식(×1.0142)으로 분리했다. 캐스퍼·카니발 9인승은 비과세라 세율 영향이 없다."
+  },
+  {
+    slug: "korea-used-car-exports-surge-2025-897903-units-destination-countries-customs-data-2026",
+    title: "중고차 수출신고 89만 7,903대로 2년 새 39% 급증, 세관 검사율은 1.3%… 올해 인천항은 왜 26% 꺾였나",
+    date: "2026-12-04",
+    image: "ex16_glovis_companion_car_carrier.webp",
+    categories: ["news"],
+    tags: ["중고차수출", "관세청", "수출신고", "인천항", "키르기스스탄"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "관세청 자료(김영환 의원실 분석, 한국세정신문·조세금융신문 보도), 산업통상부 자동차산업 동향 보도자료(2026.1.15·7.15·10.19), 인천본부세관 집계(한국경제 보도), 중소벤처기업부 보도자료, 하남시·파주시 자동차등록 안내, 카프리즘 계산",
+    desc: "관세청 자료 기준 중고자동차 수출신고는 2023년 64만 4,308대에서 2025년 89만 7,903대로 39.4% 늘었고, 산업부 집계 수출액은 88.7억 달러로 역대 최고였다. 2026년 상반기 인천항 수출국 순위, 감소 이유, 수출 말소 절차, 엇갈리는 수치를 정리했다."
+  },
+  {
     slug: "geum-river-estuary-baikal-teal-murmuration-gunsan-bird-observatory-seocheon-winter-birding-guide-2026",
     title: "금강하구 가창오리 군무 탐조, 옛 금강철새조망대 겨울 운영시간·관람료… 17시 폐관인데 해는 17시 20분 전후에 진다?",
     date: "2026-12-03",
