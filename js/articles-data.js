@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "tesla-model-3-vs-model-y-korea-price-subsidy-range-space-comparison-which-to-buy-2026",
+    title: "테슬라 모델3 vs 모델Y 실구매가 비교, 300만 원 차이가 2027년식 국비 넣으면 왜 347만 원으로 벌어질까?",
+    date: "2026-12-07",
+    image: "tm3y12_modely_juniper_front34.webp",
+    categories: ["electric", "news"],
+    tags: ["테슬라 모델3", "테슬라 모델Y", "모델3 vs 모델Y", "전기차 보조금", "실구매가"],
+    badge: "COMPARISON",
+    badgeClass: "cat-ev",
+    source: "언론 보도(블로터·SBS Biz·매일경제·겟차·한국경제·테크월드·오토트리뷴·뉴스와·위키트리·MTN·이코노미스트, 보도 기준 표기), 서울시 전기차 보조금 공식 안내, 테슬라 신차 제한 보증서(한국어), EV Database, 카프리즘 계산",
+    desc: "테슬라 모델 3와 모델 Y를 같은 기준으로 처음 맞대어 봤다. 7월 조정가(블로터·SBS Biz)와 10월 보도(겟차)로 트림별 판매가를 맞추고, 통합누리집 값을 전한 보도의 국비만 빼 실구매가를 계산했다(지방비는 지역마다 달라 제외). 인증 주행거리, 트렁크·프렁크 용량, 보증, 생산지·FSD 적용 여부까지 공식과 보도 기준을 나눠 정리했다."
+  },
+  {
+    slug: "hyundai-custo-facelift-guangzhou-2026-korea-launch-plan-vs-carnival-staria-size-comparison",
+    title: "현대 쿠스토 부분변경 광저우 공개, 국내 출시 계획은 확인 안 돼… 카니발보다 196mm 짧은 중국 7인승 MPV",
+    date: "2026-12-07",
+    image: "kst12_custo_china_street_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["현대쿠스토", "쿠스토부분변경", "광저우모터쇼", "카니발비교", "스타리아"],
+    badge: "NEW CAR",
+    badgeClass: "cat-hyundai",
+    source: "현대차 보도자료(2026-11-27), IT之家·网通社(2026-11-28), 뉴스와(2026-12-03), 기아·현대차 공식 제원, 카프리즘 계산",
+    desc: "현대차가 2026 광저우 모터쇼에 쿠스토 부분변경을 전시했다. 국내 출시 계획은 확인되지 않았다. 팰리세이드풍 얼굴·27인치 화면·1.5T/2.0T 가솔린 변화, 중국 사전 판매가 18만 9,900위안(약 3,741만 원, 카프리즘 계산), 카니발·스타리아 크기 비교를 확정/보도/미확인으로 나눠 정리했다."
+  },
+  {
+    slug: "hyundai-ioniq-9-vs-genesis-gv90-large-electric-suv-price-range-size-comparison-2026",
+    title: "아이오닉 9 vs 제네시스 GV90 가격·제원 비교, 7,191만 원 더 내면 크기·출력·보조금은 어떻게 달라지나",
+    date: "2026-12-07",
+    image: "i9g12_hero_pair.webp",
+    categories: ["electric", "domestic", "news"],
+    tags: ["아이오닉9", "제네시스GV90", "3열전기SUV", "대형전기SUV", "전기차보조금"],
+    badge: "COMPARISON",
+    badgeClass: "cat-ev",
+    source: "현대차 2027 아이오닉 9 가격표·카탈로그, 현대차그룹 아이오닉 9 공개(2024.11.21)·GV90 출시(2026.11.10) 보도자료, 제네시스 글로벌 뉴스룸(2026.8.19), 제네시스 모빌리티 케어, 법제처 찾기쉬운 생활법령정보",
+    desc: "현대 아이오닉 9(6,759만~8,162만 원)과 제네시스 GV90(1억 3,950만~2억 3,950만 원)의 공식 가격표·제원을 한 표에 놓고 국비 보조금, 크기, 배터리·출력, 주행거리, 충전, 같은 돈 계산까지 비교했다."
+  },
+  {
     slug: "gapyeong-morning-calm-arboretum-lighting-festival-2026-2027-hours-admission-parking-guide",
     title: "가평 아침고요수목원 오색별빛정원전 운영시간·입장료·주차, 12월엔 해 지기 전 불 켜지는데 버스 막차는 20시?",
     date: "2026-12-05",
@@ -23423,7 +23459,7 @@ window.ARTICLES_DATA = [
     badge: "COMPARISON",
     badgeClass: "cat-blue",
     source: "카프리즘",
-    desc: "현대 아이오닉 9과 기아 EV9은 같은 E-GMP를 쓰는 3열 대형 전기 SUV다. 아이오닉 9은 110.3kWh 배터리에 1회 충전 532km, 350kW 급속에서 80%까지 18분이다. EV9은 76.1kWh와 99.8kWh 두 가지로 최장 501km, 21분이 걸린다. EV9은 라이트 스탠다드 6,197만 원부터로 아이오닉 9 익스클루시브 6,759만 원보다 약 560만 원 낮지만, 아이오닉 9에는 8월 말까지 최대 750만 원 할인이 붙는다."
+    desc: "현대 아이오닉 9과 기아 EV9은 같은 E-GMP를 쓰는 3열 대형 전기 SUV다. 아이오닉 9은 110.3kWh 배터리에 1회 충전 532km, 350kW 급속에서 10→80% 24분이다. EV9은 76.1kWh와 99.8kWh 두 가지로 최장 501km, 급속 충전은 같은 24분이다. EV9은 라이트 스탠다드 6,197만 원부터로 아이오닉 9 익스클루시브 6,759만 원보다 약 560만 원 낮지만, 아이오닉 9에는 8월 말까지 최대 750만 원 할인이 붙는다."
   },
   {
     slug: "florida-left-lane-law-enforcement",
