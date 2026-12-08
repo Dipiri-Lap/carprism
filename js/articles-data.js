@@ -2,6 +2,114 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "uiseong-binggye-valley-ice-hole-wind-hole-winter-guide-2026",
+    title: "의성 빙계계곡 빙혈·풍혈 위치와 주차장, 여름엔 얼음인데 겨울 따뜻한 바람은 정말 어느 구멍에서 나올까?",
+    date: "2026-12-08",
+    image: "bgv26_aerial_seowon.webp",
+    categories: ["travel"],
+    tags: ["의성", "빙계계곡", "빙혈", "풍혈", "빙산사지오층석탑"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "의성군 문화관광·의성지질공원 / 국가유산포털 / 한국환경과학회지 / 한국관광공사",
+    desc: "의성 빙계계곡 빙혈·풍혈의 위치와 주차 안내, 겨울 따뜻한 바람에 대한 의성군 설명과 온혈 측정 연구, 빙산사지 오층석탑, 낙석 주의와 자차 동선을 공식 자료로 정리했다."
+  },
+  {
+    slug: "goseong-gangwon-neungpadae-tafoni-rock-coast-parking-guide-2026",
+    title: "강원 고성 능파대 타포니 해안 주차장 위치·관람 통제·겨울 파도 안전수칙, 벌집 바위를 만든 진짜 주범은 소금?",
+    date: "2026-12-08",
+    image: "npd26_tafoni_peak.webp",
+    categories: ["travel"],
+    tags: ["고성", "강원고성", "능파대", "타포니", "국가지질공원"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "강원평화지역 국가지질공원 / 한국관광공사",
+    desc: "강원 고성 죽왕면 능파대의 벌집 모양 타포니가 생긴 이유, 지질공원이 안내하는 주차 위치와 자료별 차이, 관람 수칙과 통제 확인 결과, 겨울 파도 안전, 서낭바위 등 인근 동선을 정리했다."
+  },
+  {
+    slug: "yeoncheon-godaesan-reverse-icicle-tunnel-winter-viewing-guide-2026",
+    title: "연천 고대산 역고드름 관람 시기·가는 길·주차, 터널 안은 못 들어가고 안내판과 누리집의 끝나는 달도 다르다?",
+    date: "2026-12-08",
+    image: "yri26_icicle-field-2022.webp",
+    categories: ["travel"],
+    tags: ["연천", "역고드름", "고대산", "신탄리역", "겨울여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "연천군 / 한국관광공사 / 경인일보 / 경기일보 / 쿠키뉴스 / 내외일보",
+    desc: "연천 고대산 역고드름의 관람 시기, 터널 출입 금지 범위, 신탄리역에서 가는 길과 주차·버스를 연천군 안내와 보도로 정리했다."
+  },
+  {
+    slug: "samcheok-chogok-yonggul-chotdaebawi-coastal-trail-hours-closed-day-parking-guide-2026",
+    title: "삼척 초곡 용굴촛대바위길 동절기 운영시간·월요일 휴무·입장료·주차, 17시까지지만 입장은 16시 마감",
+    date: "2026-12-08",
+    image: "cyc26_candle_rock_sea.webp",
+    categories: ["travel"],
+    tags: ["삼척", "초곡용굴촛대바위길", "초곡항", "촛대바위", "출렁다리"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "삼척시 문화관광 / 한국관광공사",
+    desc: "삼척 초곡 용굴촛대바위길 동절기 운영 09~17시(입장 마감 16시), 월요일·설날 휴무, 무료 입장과 주차, 660m 코스, 연장 현수교 공사, 풍랑특보 통제를 확인했다."
+  },
+  {
+    slug: "driver-license-written-test-application-reservation-fee-supplies-passing-score-guide-2026",
+    title: "운전면허 필기시험 접수 방법, 인터넷 예약은 안 된다: 당일 시험장 가기 전 놓치면 헛걸음하는 교육·신검·사진 3매",
+    date: "2026-12-08",
+    image: "dlw26_photo_yesan.webp",
+    categories: ["life"],
+    tags: ["운전면허필기시험", "운전면허필기시험접수", "학과시험", "학과시험접수", "운전면허"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "한국도로교통공단 안전운전 통합민원, 정부24, 카프리즘 계산",
+    desc: "운전면허 필기시험 접수는 인터넷 예약 없이 당일 방문이다. 교통안전교육, 신체검사, 준비물, 응시료 1만 원, 합격 점수 70점·60점, 재응시와 1년 유효기간, 학과시험 가능한 운전면허센터 8곳까지 정리했다."
+  },
+  {
+    slug: "car-inspection-period-lookup-how-to-check-expiry-date-guide-2026",
+    title: "자동차 검사기간 조회 방법, 등록증·사이버검사소·정부24 어디부터? 국민비서 알림을 신청하면 검사 사전안내 우편은 빠집니다",
+    date: "2026-12-08",
+    image: "cil26_chart_five_routes.webp",
+    categories: ["life"],
+    tags: ["자동차검사", "검사기간조회", "검사유효기간", "정기검사", "사이버검사소"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "TS한국교통안전공단, 국민비서, 정부24, 자동차365, 서울 도봉·구로·강동구 안내",
+    desc: "자동차 검사기간 조회 방법을 자동차등록증, TS 사이버검사소, 자동차365, 정부24, 전화로 나눠 안내하고 검사 알림 신청 경로와 국민비서 신청 시 검사 사전안내 우편이 제외되는 점 등 서비스별 차이를 상황별로 비교했다."
+  },
+  {
+    slug: "hyundai-the-new-santa-fe-buy-current-stock-or-wait-facelift-certification-discount-2026",
+    title: "더 뉴 싼타페 대기냐 현행 싼타페 재고냐, 보도된 최대 450만 원 할인에서 조건 없이 빠지는 돈은 얼마일까",
+    date: "2026-12-08",
+    image: "sfw26_hev_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["더뉴싼타페", "싼타페할인", "싼타페페이스리프트", "싼타페재고", "싼타페하이브리드"],
+    badge: "PROMOTION",
+    badgeClass: "cat-sales",
+    source: "현대자동차 공식 이벤트·가격표·카탈로그, 현대차그룹 뉴스룸(2026년 12월 8일 확인) · 인증 제원·타깃 조건은 오토트리뷴·오토헤럴드 보도 · 계산은 카프리즘",
+    desc: "현행 싼타페 재고의 조건 없는 할인은 100만 원, 즉시 출고면 최대 200만 원이다. 450만·400만 원 총액의 구성, 더 뉴 싼타페 인증 제원(278마력·80kg 증가, 보도), 공개 일정을 비교했다."
+  },
+  {
+    slug: "mercedes-trailwagen-trademark-filing-little-g-class-name-2026",
+    title: "벤츠 트레일바겐 상표 출원, 소형 G클래스(리틀 G) 이름일까? 11월 독일 출원일 뿐 차명 확정은 아직 아니다",
+    date: "2026-12-08",
+    image: "tw26_w465_white_front.webp",
+    categories: ["import", "news"],
+    tags: ["트레일바겐", "Trailwagen", "리틀G", "소형G클래스", "벤츠상표출원"],
+    badge: "PATENT",
+    badgeClass: "cat-gen",
+    source: "참고: Mercedes-Benz 보도자료·IR 자료, Mercedes-Benz 케치케메트 공장, TVBS, Auto Internationaal, MercedesBlog, Daily Car Blog, Motor1, electrive",
+    desc: "벤츠가 독일에 낸 것으로 보도된 트레일바겐(Trailwagen) 상표는 소형 G클래스 차명이 확정됐다는 뜻이 아니다. 출원의 의미, 벤츠가 공식 확인한 내용, 2027~2028년 전망, 현행 G클래스 가격·크기를 나눠 정리했다."
+  },
+  {
+    slug: "kgm-new-rexton-phev-interior-design-reveal-2026",
+    title: "KGM 신형 렉스턴 PHEV 실내 공개, 15.6인치 화면·AI 음성·스피커 23개… 계기판은 현행보다 작다?",
+    date: "2026-12-08",
+    image: "rxi26_front_cabin.webp",
+    categories: ["domestic", "news"],
+    tags: ["렉스턴PHEV", "렉스턴PHEV실내", "신형렉스턴", "KGM", "익시드라이빙"],
+    badge: "NEW CAR",
+    badgeClass: "cat-blue",
+    source: "KGM 보도자료(뉴스와이어), KGM 렉스턴 뉴 아레나 가격표",
+    desc: "KGM이 12월 8일 공개한 신형 렉스턴 PHEV 실내를 공식 보도자료와 사진으로 확인했다. 15.6인치 화면, 10.25인치 계기판, LLM 음성비서, 스피커 23개를 현행 렉스턴 가격표와 비교하고 아직 공개되지 않은 항목을 나눴다."
+  },
+  {
     slug: "tesla-model-3-vs-model-y-korea-price-subsidy-range-space-comparison-which-to-buy-2026",
     title: "테슬라 모델3 vs 모델Y 실구매가 비교, 300만 원 차이가 2027년식 국비 넣으면 왜 347만 원으로 벌어질까?",
     date: "2026-12-07",
@@ -28882,8 +28990,8 @@ window.ARTICLES_DATA = [
     tags: ["엔진오일교환주기", "가솔린엔진오일", "디젤엔진오일", "하이브리드엔진오일", "엔진오일교체시기"],
     badge: "DRIVING TIPS",
     badgeClass: "cat-sales",
-    source: "겟차 / SEEMS INFO",
-    desc: "가솔린·디젤·하이브리드 차량의 엔진오일 교환주기를 비교했다. 차종별 권장 주기와 이유, 놓치기 쉬운 하이브리드 오일 관리 포인트까지 정리했다."
+    source: "현대차·기아 취급설명서",
+    desc: "가솔린·디젤·하이브리드 엔진오일 교환주기를 현대차·기아 취급설명서의 통상조건과 가혹조건으로 나눠 확인했다. 겨울철 짧은 거리 주행·공회전, 0W·5W 점도, 오일량 점검, 겨울 전 교환 여부까지."
   },
   {
     slug: "kia-sportage-6th-gen-rumor-2027",
@@ -28918,7 +29026,7 @@ window.ARTICLES_DATA = [
     tags: ["운전면허증갱신", "운전면허갱신기간", "운전면허적성검사", "운전면허갱신준비물", "운전면허과태료"],
     badge: "DRIVING TIPS",
     badgeClass: "cat-sales",
-    source: "도로교통공단 안전운전 통합민원 / FAST1",
+    source: "도로교통공단 안전운전 통합민원 / 경찰민원24",
     desc: "2026년 운전면허증 갱신 방법과 기간을 정리했다. 생일 전후 6개월로 바뀐 갱신 기준, 1종·2종 차이, 준비물, 기한을 넘기면 생기는 불이익까지 다뤘다."
   },
   {
