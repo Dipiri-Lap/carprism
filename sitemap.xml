@@ -2,45 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://carprism.tmhub.co.kr/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/electric.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/news.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/reviews.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/domestic.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/import.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/archive.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/license-renewal-calculator.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/about.html</loc>
@@ -2699,7 +2705,7 @@
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/driving_license_exam_office.jpg</image:loc>
     </image:image>
-    <lastmod>2026-12-08T15:57:00+09:00</lastmod>
+    <lastmod>2026-12-09T09:00:00+09:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -12362,7 +12368,7 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/driver-license-periodic-aptitude-test-renewal-period-missed-penalty-guide-2026.html</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-09T09:00:00+09:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -13082,7 +13088,7 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/korea-persons-per-vehicle-by-province-ranking-molit-statistics-2026.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-09T09:00:00+09:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15668,7 +15674,7 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/driver-license-written-test-application-reservation-fee-supplies-passing-score-guide-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09T09:00:00+09:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15693,6 +15699,36 @@
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/uiseong-binggye-valley-ice-hole-wind-hole-winter-guide-2026.html</loc>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/kia-the-2027-k5-model-year-change-trim-price-changes-options-vs-sonata-2026.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/car-insurance-premium-2027-outlook-eight-week-rule-loss-ratio-repair-cost-guide-2026.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/rental-car-accidents-jeju-tourist-cities-statistics-solo-crash-winter-travel-guide-2026.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/seocheon-maryangpo-camellia-forest-dongbaekjeong-winter-bloom-sunset-parking-guide-2026.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/gochang-seonunsa-camellia-forest-natural-monument-winter-bloom-fee-parking-guide-2026.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

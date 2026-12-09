@@ -2,6 +2,66 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "gochang-seonunsa-camellia-forest-natural-monument-winter-bloom-fee-parking-guide-2026",
+    title: "고창 선운사 동백나무숲 천연기념물 제184호 12월 개화 여부·입장료·주차 확인, 겨울에 가면 꽃이 있을까?",
+    date: "2026-12-09",
+    image: "sun12_camellia_shrine_forest.webp",
+    categories: ["travel"],
+    tags: ["선운사", "동백나무숲", "천연기념물", "고창여행", "선운산도립공원"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "국가유산포털 / 고창군 문화관광 / 한국관광공사 / 전북일보 기고",
+    desc: "고창 선운사 동백나무숲(천연기념물 제184호)의 개화 시기에 대한 자료별 설명, 12월 개화 확인 한계, 고창군 입장료 안내와 엇갈리는 옛 관람료·주차료, 도솔천 겨울 동선을 공식 자료 위주로 정리했다."
+  },
+  {
+    slug: "seocheon-maryangpo-camellia-forest-dongbaekjeong-winter-bloom-sunset-parking-guide-2026",
+    title: "서천 마량리 동백나무숲 겨울 운영시간·입장료·낙조, 일몰이 폐장 17시보다 늦다? 동백꽃은 3월 하순부터 핀다",
+    date: "2026-12-09",
+    image: "mrp12_pavilion_front.webp",
+    categories: ["travel"],
+    tags: ["서천", "마량리동백나무숲", "동백정", "마량진항", "서천여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "충남관광 / 서천군 / 한국관광공사",
+    desc: "서천 마량리 동백나무숲(천연기념물 제169호)의 겨울 방문 기준. 개화는 3월 하순~5월 초순, 동절기 운영시간·입장료 안내 차이, 일몰 17시 20분대와 폐장 시각, 마량진항 해넘이·해돋이 행사를 대조했다."
+  },
+  {
+    slug: "rental-car-accidents-jeju-tourist-cities-statistics-solo-crash-winter-travel-guide-2026",
+    title: "제주 렌터카 사고 5년 2,414건·11.4%, 여행지에선 왜 더 몰릴까… 겨울 해안도로 운전 전 확인할 6가지",
+    date: "2026-12-09",
+    image: "rtc12_olle15b_coastal_road_curve.webp",
+    categories: ["life"],
+    tags: ["렌터카사고", "제주렌터카", "렌터카단독사고", "겨울운전", "제주여행"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "제주자치경찰단·제주경찰청 자료 인용 보도(서울경제·아시아투데이·서울신문), 한국교통안전공단·도로교통공단 자료 인용 보도, 대한교통학회지 논문 초록, 카프리즘 계산·도표",
+    desc: "제주 렌터카 사고 5년 2,414건, 전체의 11.4%. 직전 5년과의 비교, 가해 운전자 20대 23.6%, 단독사고 비율의 확인 한계, 겨울 결빙·산간도로 통제와 인수 전 체크 6가지를 보도 기준으로 정리했다."
+  },
+  {
+    slug: "car-insurance-premium-2027-outlook-eight-week-rule-loss-ratio-repair-cost-guide-2026",
+    title: "2027년 자동차보험료 전망, 대인 인하 여력 2~3% vs 대물 인상 압력 3~4%, 확정은 아직(보도 기준)",
+    date: "2026-12-09",
+    image: "ci27_d3_pressure_ranges.webp",
+    categories: ["life"],
+    tags: ["자동차보험료", "2027년자동차보험료", "8주룰", "경상환자", "손해율"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "MTN(2026-12-08), 금융위원회 보도설명자료(2026-03-27), 금융감독원 잠정치(이투데이 보도), 국토교통부 발표(한국보험신문 보도), 이코노미스트, 카프리즘 계산",
+    desc: "2027년 자동차보험료 전망은 확정되지 않았다. 8주 룰 인하 여력 2~3%와 대물 인상 압력 3~4%, 2025년 손해율 87.5%, 올해 초 1.3~1.4% 인상을 확정·보도·전망으로 나눠 계산했다."
+  },
+  {
+    slug: "kia-the-2027-k5-model-year-change-trim-price-changes-options-vs-sonata-2026",
+    title: "2027 K5 트림별 가격 변화, 2026년형보다 39~97만 원 올랐다… 세율 몫 빼면 가솔린 프레스티지 이상 40만 원대",
+    date: "2026-12-09",
+    image: "nc27_k5_dl3_pe.webp",
+    categories: ["domestic", "news"],
+    tags: ["K5", "The2027K5", "K5가격", "K5연식변경", "K5하이브리드"],
+    badge: "PRICE",
+    badgeClass: "cat-hyundai",
+    source: "현대차그룹 뉴스룸 기아 K5 출시 보도자료(2025.6.19, 2026.7.2), 기아 K5 가격 페이지(2026-12-01 기준), 현대차그룹 쏘나타 디 엣지 보도자료, 카프리즘 계산",
+    desc: "The 2027 K5 13개 트림의 2026년형 대비 가격 변화를 현대차그룹 보도자료와 기아 가격 페이지로 대조하고, 개소세 3.5%→5% 몫을 뺀 변화(카프리즘 계산), 하이브리드 세제혜택, LPG 가격, 추가 사양, 쏘나타 디 엣지 비교를 정리했다."
+  },
+  {
     slug: "uiseong-binggye-valley-ice-hole-wind-hole-winter-guide-2026",
     title: "의성 빙계계곡 빙혈·풍혈 위치와 주차장, 여름엔 얼음인데 겨울 따뜻한 바람은 정말 어느 구멍에서 나올까?",
     date: "2026-12-08",

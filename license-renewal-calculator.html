@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="naver-site-verification" content="d2e6b04ed37494d5fddce6d8cfc94533dc89ef83" />
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MEV1RL0FN4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MEV1RL0FN4');
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>운전면허 갱신 기간 계산기, 생일·갱신 연도로 기한 확인 | CarPrism</title>
+<meta name="description" content="운전면허 갱신 기간 계산기. 생일과 갱신 대상 연도를 넣으면 생일 전후 6개월 기간과 2025년 이전 발급 면허의 종전 기간(12월 31일) 경과조치를 반영한 마지막 날, 남은 일수, 기한을 넘겼을 때 과태료를 계산한다.">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://carprism.tmhub.co.kr/license-renewal-calculator.html">
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="운전면허 갱신 기간 계산기, 생일·갱신 연도로 기한 확인 | CarPrism">
+<meta property="og:description" content="생일과 갱신 대상 연도를 넣으면 갱신 기간의 시작일과 마지막 날, 남은 일수, 과태료 기준을 계산한다. 계산은 브라우저 안에서만 이뤄진다.">
+<meta property="og:url" content="https://carprism.tmhub.co.kr/license-renewal-calculator.html">
+<meta property="og:site_name" content="CarPrism">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/article.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://carprism.tmhub.co.kr/" },
+    { "@type": "ListItem", "position": 2, "name": "생활정보", "item": "https://carprism.tmhub.co.kr/life.html" },
+    { "@type": "ListItem", "position": 3, "name": "운전면허 갱신 기간 계산기", "item": "https://carprism.tmhub.co.kr/license-renewal-calculator.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "운전면허 갱신 기간 계산기",
+  "url": "https://carprism.tmhub.co.kr/license-renewal-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "publisher": { "@type": "Organization", "name": "CarPrism" }
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="CarPrism RSS" href="https://carprism.tmhub.co.kr/feed.xml">
+
+<style>
+  .calc-card { background: #f7f9fc; border: 1px solid #dfe5ee; border-radius: 12px; padding: 24px; margin: 24px 0; }
+  .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .calc-field label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+  .calc-field input, .calc-field select { width: 100%; padding: 10px 12px; font-size: 16px; border: 1px solid #c9d2df; border-radius: 8px; background: #fff; font-family: inherit; box-sizing: border-box; }
+  .calc-field small { display: block; margin-top: 6px; color: #5b6676; font-size: 12.5px; line-height: 1.5; }
+  .calc-actions { margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .calc-btn { padding: 12px 22px; font-size: 16px; font-weight: 700; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; cursor: pointer; font-family: inherit; }
+  .calc-btn.secondary { background: #e8edf5; color: #1f2937; }
+  .calc-result { margin-top: 24px; display: none; }
+  .calc-result.show { display: block; }
+  .calc-big { font-size: 22px; font-weight: 800; line-height: 1.5; margin: 0 0 10px; }
+  .calc-error { color: #b91c1c; font-weight: 700; margin-top: 14px; display: none; }
+  .calc-status { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+  .st-before { background: #e0ecff; color: #1e40af; }
+  .st-in { background: #dcfce7; color: #166534; }
+  .st-after { background: #fee2e2; color: #991b1b; }
+  @media (max-width: 600px) { .calc-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" role="banner">
+  <div class="header-inner wrap">
+    <a href="index.html" class="logo" aria-label="CarPrism 홈">
+      <span class="logo-icon">C</span>
+      <span class="logo-text">CAR<em>PRISM</em></span>
+    </a>
+    <nav class="main-nav" aria-label="주요 메뉴">
+      <a href="index.html" class="nav-link" id="nav-home">홈</a>
+      <a href="electric.html" class="nav-link" id="nav-electric">전기차</a>
+      <a href="news.html" class="nav-link" id="nav-news">자동차 뉴스</a>
+      <a href="reviews.html" class="nav-link" id="nav-review">리뷰</a>
+      <a href="domestic.html" class="nav-link" id="nav-domestic">국산차</a>
+      <a href="import.html" class="nav-link" id="nav-import">수입차</a>
+      <a href="travel.html" class="nav-link" id="nav-travel">국내여행</a>
+      <a href="life.html" class="nav-link" id="nav-life">생활정보</a>
+    </nav>
+    <button class="search-btn" id="searchBtn" aria-label="검색">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </button>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="모바일 메뉴">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴">
+  <a href="index.html" class="nav-link">홈</a>
+  <a href="electric.html" class="nav-link">전기차</a>
+  <a href="news.html" class="nav-link">자동차 뉴스</a>
+  <a href="reviews.html" class="nav-link">리뷰</a>
+  <a href="domestic.html" class="nav-link">국산차</a>
+  <a href="import.html" class="nav-link">수입차</a>
+  <a href="travel.html" class="nav-link">국내여행</a>
+  <a href="life.html" class="nav-link">생활정보</a>
+</nav>
+
+<!-- ===== MAIN ===== -->
+<main>
+  <div class="wrap" style="max-width: 800px; margin: 0 auto; padding: 48px 24px 80px;">
+
+    <nav class="breadcrumb reveal" aria-label="현재 위치" style="margin-bottom: 24px;">
+      <a href="index.html">홈</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="life.html">생활정보</a>
+      <span class="breadcrumb-sep">›</span>
+      <span class="breadcrumb-current">운전면허 갱신 기간 계산기</span>
+    </nav>
+
+    <h1 style="font-size: 32px; font-weight: 800; margin-bottom: 16px;">운전면허 갱신 기간 계산기</h1>
+    <p style="color:#4b5563; line-height:1.7; margin-bottom: 8px;">생일과 갱신 대상 연도를 넣으면 갱신(적성검사) 기간의 시작일과 마지막 날, 오늘 기준 남은 일수, 기한을 넘겼을 때 과태료를 보여준다. 2026년부터 갱신 기간이 생일 기준으로 바뀌었고, 2025년 이전에 받은 면허증의 첫 갱신에는 종전 기간(1월 1일~12월 31일)도 인정되는 경과조치가 있어 두 기준을 함께 계산한다.</p>
+
+    <div class="calc-card" role="form" aria-label="운전면허 갱신 기간 계산">
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="birth">생년월일</label>
+          <input type="date" id="birth" min="1930-01-01" max="2010-12-31">
+          <small>계산은 이 브라우저 안에서만 이뤄지며 서버로 전송하거나 저장하지 않는다.</small>
+        </div>
+        <div class="calc-field">
+          <label for="cls">면허 종류</label>
+          <select id="cls">
+            <option value="1">1종 (대형·보통·특수 등)</option>
+            <option value="2">2종 (보통·소형·원동기 등)</option>
+          </select>
+          <small>적성검사 대상(1종, 갱신기간에 70세 이상인 2종)과 갱신만 하는 2종을 구분하는 데 쓴다.</small>
+        </div>
+        <div class="calc-field">
+          <label for="lastYear">면허증을 받은(최근 갱신한) 연도</label>
+          <input type="number" id="lastYear" inputmode="numeric" min="1960" max="2026" placeholder="예: 2016">
+          <small>취득일이나 직전 갱신일의 연도. 2025년 이전이면 이번이 첫 갱신으로 보아 종전 기간(12월 31일)을 함께 적용한다.</small>
+        </div>
+        <div class="calc-field">
+          <label for="target">갱신 대상 연도</label>
+          <input type="number" id="target" inputmode="numeric" min="2026" max="2045" placeholder="예: 2026">
+          <small>면허증 뒷면 '적성검사(갱신) 기간'에 적힌 해, 또는 마지막 갱신일로부터 갱신 주기(10년, 65~74세 5년, 75세 이상 3년)가 끝나는 해.</small>
+        </div>
+      </div>
+      <div class="calc-actions">
+        <button type="button" class="calc-btn" id="calcBtn">갱신 기간 계산하기</button>
+        <button type="button" class="calc-btn secondary" id="resetBtn">초기화</button>
+      </div>
+      <p class="calc-error" id="calcError" role="alert"></p>
+
+      <div class="calc-result" id="calcResult" aria-live="polite">
+        <span class="calc-status" id="resStatus"></span>
+        <p class="calc-big" id="resMain"></p>
+        <p id="resSub" style="line-height:1.7; margin:0 0 14px;"></p>
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <caption>계산 결과 (오늘 기준)</caption>
+            <tbody id="resTable"></tbody>
+          </table>
+        </div>
+        <div class="info-box" id="resNote" style="margin-top:16px;"></div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2 id="rule">이 계산기가 쓰는 규칙</h2>
+      <ul>
+        <li><strong>생일 기준 기간:</strong> 2026년 1월 1일부터 갱신·적성검사 기간은 갱신 대상 연도의 생일 전 6개월부터 생일 후 6개월까지 총 1년이다.</li>
+        <li><strong>경과조치:</strong> 개정 전에 받은 면허증(2025년 이전)의 첫 갱신은 종전 기간(해당 연도 1월 1일~12월 31일)도 인정된다. 이 계산기는 두 기간을 합쳐 가장 이른 시작일과 가장 늦은 마지막 날을 보여준다.</li>
+        <li><strong>과태료:</strong> 기간을 넘기면 1종과 70세 이상 2종은 3만 원, 70세 미만 2종은 2만 원이다.</li>
+        <li><strong>면허 취소:</strong> 적성검사 대상은 기간 만료일 다음 날부터 1년이 지나도록 검사를 받지 않으면 면허가 취소된다. 70세 미만 2종은 과태료만 부과되고 취소 규정이 없다.</li>
+      </ul>
+      <p>근거와 자세한 설명은 <a href="articles/driving-license-renewal-guide-2026.html">운전면허증 갱신 가이드</a>와 <a href="articles/driver-license-periodic-aptitude-test-renewal-period-missed-penalty-guide-2026.html">적성검사 기간을 놓쳤을 때 과태료·취소 정리</a>에 있다. 면허가 취소돼 다시 따야 한다면 <a href="articles/driver-license-written-test-application-reservation-fee-supplies-passing-score-guide-2026.html">필기시험 접수 방법</a>을 참고할 수 있다.</p>
+
+      <h2 id="examples">계산 예시</h2>
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <caption>2025년 이전 발급, 2026년이 갱신 대상 연도인 경우</caption>
+          <thead><tr><th>생일</th><th>생일 기준 기간</th><th>종전 기간</th><th>적용되는 기간</th></tr></thead>
+          <tbody>
+            <tr><td>1월 15일</td><td>2025.7.15~2026.7.15</td><td>2026.1.1~12.31</td><td>2025.7.15~2026.12.31</td></tr>
+            <tr><td>10월 1일</td><td>2026.4.1~2027.4.1</td><td>2026.1.1~12.31</td><td>2026.1.1~2027.4.1</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="limits">알아둘 한계</h2>
+      <ul>
+        <li>참고용 계산이다. 최종 기한과 본인의 갱신 대상 여부는 면허증 뒷면과 <a class="inline-link-btn" href="https://www.safedriving.or.kr" target="_blank" rel="noopener">한국도로교통공단 안전운전 통합민원 바로가기</a>에서 확인해야 한다.</li>
+        <li>갱신 대상 연도는 직접 입력한다. 갱신 주기가 연령에 따라 다르고 군복무·해외체류 등 연기 사유가 있을 수 있어 자동으로 추정하지 않는다.</li>
+        <li>생일이 2월 29일이거나 6개월 뒤 같은 날짜가 없는 달(예: 8월 31일의 6개월 전)은 그 달의 마지막 날로 계산한다. 공단이 같은 방식으로 세는지는 확인하지 못했다.</li>
+        <li>면허 취소 시점은 만료일로부터 1년이 되는 날을 단순 계산한 값이며, 실제 처분은 행정 절차에 따라 달라질 수 있다.</li>
+      </ul>
+    </div>
+
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner wrap">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo">
+        <span class="footer-logo-icon">C</span>
+        <span class="footer-logo-text">CAR<em>PRISM</em></span>
+      </a>
+      <p class="footer-desc">카프리즘은 국내외 자동차 소식과 가격·제원 비교, 드라이브·국내여행 코스, 운전 생활 정보를 공식 자료를 바탕으로 정리하는 자동차 라이프 매체입니다.</p>
+    </div>
+    <div>
+      <h3 class="footer-col-title">카테고리</h3>
+      <ul class="footer-links">
+        <li><a href="electric.html">전기차</a></li>
+        <li><a href="news.html">자동차 뉴스</a></li>
+        <li><a href="reviews.html">리뷰</a></li>
+        <li><a href="domestic.html">국산차</a></li>
+        <li><a href="import.html">수입차</a></li>
+        <li><a href="travel.html">국내여행</a></li>
+        <li><a href="life.html">생활정보</a></li>
+        <li><a href="archive.html">전체 기사</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="footer-col-title">사이트 정보</h3>
+      <ul class="footer-links">
+        <li><a href="about.html">소개</a></li>
+        <li><a href="editorial.html">편집 지침</a></li>
+        <li><a href="about.html#contact">광고 문의</a></li>
+        <li><a href="about.html#contact">기사제보</a></li>
+        <li><a href="privacy.html">개인정보처리방침</a></li>
+        <li><a href="terms.html">이용약관</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom wrap">
+    <p>© 2026 CarPrism. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/license-renewal-calc.js"></script>
+</body>
+</html>
