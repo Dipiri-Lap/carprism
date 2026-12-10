@@ -2,6 +2,126 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "winter-overnight-parking-wiper-up-side-mirror-parking-brake-freeze-owners-manual-guide-2026",
+    title: "겨울 밤샘 주차, 와이퍼 세워야 할까? 현대·기아·제네시스 매뉴얼엔 \"세우라\" 없고 \"추운 날 주차 브레이크 풀라\"는 있다",
+    date: "2026-12-10",
+    image: "wnp12_photo_wipers_up_snow.webp",
+    categories: ["life"],
+    tags: ["겨울주차", "와이퍼세우기", "주차브레이크", "사이드브레이크", "EPB"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "현대·기아·제네시스 공식 웹 취급설명서(그랜저 GN7 2026, 아이오닉 6 CE1 2025, 타스만 TK1 2026, 레이 TAM 2026, GV70 JK 2025), 카프리즘 집계·판단",
+    desc: "겨울 밤샘 주차 때 와이퍼를 세워야 할까? 현대·기아·제네시스 취급설명서 5종을 대조하니 와이퍼 세우기 권장은 0종, 매우 추운 날 주차 브레이크 풀고 평지 P+고임목은 5종이었다. 오토홀드·사이드미러·주차 전 체크리스트까지."
+  },
+  {
+    slug: "ev-underground-parking-charging-limit-90-percent-rule-status-apartment-fire-policy-2026",
+    title: "전기차 지하주차장 90% 충전 제한 2026년 현황… 서울 준칙엔 없고, 의무가 된 건 신축 충전구역 소방기준·충전시설 보험",
+    date: "2026-12-10",
+    image: "evug12_frankfurt_underground_ev_charging.webp",
+    categories: ["life"],
+    tags: ["전기차지하주차장", "90퍼센트충전제한", "전기차충전제한", "관리규약준칙", "전기차화재"],
+    badge: "EV POLICY",
+    badgeClass: "cat-blue",
+    source: "서울시 공동주택관리규약 준칙 제19차 전문(2026.3.31), 서울시 보도자료(2024.8.9), 산업부 전기차 화재 안전관리 대책(2024.9.6), 국토부·소방청 정책브리핑, 세종시 소방본부 안내, 기후에너지환경부 2026년 보급사업 지침, 카프리즘 계산",
+    desc: "전기차 지하주차장 90% 충전 제한은 2026년 서울시 관리규약 준칙(19차) 전문에 없다. 배터리 인증제, 충전시설 보험, 신축 스프링클러 기준, 화재안심보험 등 후속 대책의 시행 상태를 공식 자료로 점검했다."
+  },
+  {
+    slug: "used-car-sell-before-model-year-change-december-vs-january-depreciation-timing-guide-2026",
+    title: "중고차 연식 바뀌기 전 12월에 팔까? 1월 하락 -0.71~-1.52%, 감가는 이미 11월 -2.6%부터(보도 기준)",
+    date: "2026-12-10",
+    image: "usedcarphoto26_certified_used_bmw_lot.webp",
+    categories: ["life"],
+    tags: ["중고차연식", "중고차판매시기", "연식변경", "중고차시세", "12월중고차"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "엔카닷컴·케이카·SK엔카 시세 발표(언론 보도 기준), 자동차관리법 시행령·지방세법(국가법령정보센터), 테슬라 한국어 정비 매뉴얼, 카프리즘 계산",
+    desc: "중고차는 연식 바뀌기 전 12월에 팔아야 할까? 엔카·케이카 발표로 본 1월 시세 하락폭, 연식이 최초등록일인지 제작연월인지, 자동차세·보험 일할 정산, 2,000만 원 차 계산과 판매 타이밍 체크리스트를 정리했다."
+  },
+  {
+    slug: "last-sunset-2026-december-31-sunset-time-by-spot-korea-comparison-west-south-coast",
+    title: "2026 마지막 해넘이 일몰 시간 명소별 비교, 수월봉·세방낙조·꽃지·장화리… 가장 늦게 지는 곳은 12분 더 버틴다?",
+    date: "2026-12-10",
+    image: "snset12_baeksu_lighthouse_sun.webp",
+    categories: ["travel"],
+    tags: ["해넘이", "일몰 시간", "12월 31일", "수월봉", "세방낙조"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "한국천문연구원 출몰시각 / 카프리즘 계산 / 브릿지경제·쿠키뉴스·MTN·프레시안 보도 / 한국관광공사",
+    desc: "2026년 12월 31일 수월봉·세방낙조·땅끝·유달산·백수해안도로·채석강·꽃지·왜목마을·구봉도·장화리 일몰 시각을 천문연 12월 값으로 검증한 계산식으로 순위를 매기고, 명소별 주차·관람 포인트와 2026 해넘이 행사 발표 현황을 정리했다."
+  },
+  {
+    slug: "uljin-deokgu-vs-baegam-hot-spring-natural-spring-winter-east-coast-drive-fee-hours-guide-2026",
+    title: "울진 덕구온천 vs 백암온천 수온·입욕료·한화리조트 영업중단 비교, 데우지 않는 42.4℃와 53℃ 중 겨울엔 어디로?",
+    date: "2026-12-10",
+    image: "ujon12_trail_pipe.webp",
+    categories: ["travel"],
+    tags: ["울진여행", "덕구온천", "백암온천", "덕구계곡", "온천여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "덕구온천 공식 누리집 / 울진군 문화관광 / 한국관광공사 TourAPI / 산림청(정책브리핑) / 언론 보도",
+    desc: "울진 덕구온천과 백암온천을 공식 자료로 비교했다. 자연용출 여부·수온·수질, 덕구온천 대온천장·스파월드 요금과 운영시간·주차, 한화리조트 영업중단 이후 백암온천 현황, 덕구계곡 원탕 트레킹, 후포항 대게 드라이브 연계까지 2026년 12월 10일 기준으로 정리했다."
+  },
+  {
+    slug: "drivers-aged-90-plus-license-return-1470-elderly-return-141286-record-2026",
+    title: "90세 이상 운전자 면허 반납 1,470명·65세 이상 14만 1,286명 역대 최다… 고령운전자 사고는 왜 계속 늘까",
+    date: "2026-12-10",
+    image: "old12_busan_south_license_exam_office.webp",
+    categories: ["news", "life"],
+    tags: ["고령운전자", "운전면허자진반납", "90세이상운전자", "면허반납통계", "적성검사"],
+    badge: "DATA",
+    badgeClass: "cat-sales",
+    source: "경찰청 공공데이터포털(시도 경찰청별 고령운전자 자진반납 현황 2015~2025, 운전면허 자진반납 연령별 시도청별 취소처분현황 2025), 한국도로교통공단 TAAS, 찾기쉬운 생활법령정보, 대한민국 정책브리핑, 서울시 교통 누리집, 세계일보·매일신문·머니투데이·MBC·위키트리·이데일리 보도, 카프리즘 계산",
+    desc: "경찰청 원자료를 합산하면 2025년 65세 이상 면허 자진반납은 14만 1,286명(+23.5%)으로 역대 최다, 90세 이상은 1,470명이었다. 반납은 70대(64.1%)에 몰렸고 70세에서 2.6배 뛰었다. 고령운전자 사고 2021~2025년 44.1% 증가(TAAS), 90세 이상 사고 116건 보도의 한계, 75세 이상 3년 적성검사·반납 절차까지 정리했다."
+  },
+  {
+    slug: "highway-toll-habitual-nonpayment-374000-vehicles-1230-times-surcharge-10x-enforcement-2026",
+    title: "고속도로 통행료 상습 미납 37만 4천 대(보도 기준), 4년 새 2.2배… 1,230번 안 낸 차는 결국 어떻게 되나",
+    date: "2026-12-10",
+    image: "tol12_unpaid_okcheon_ic_tollgate.webp",
+    categories: ["news", "life"],
+    tags: ["고속도로통행료", "통행료미납", "상습미납", "부가통행료", "하이패스미납"],
+    badge: "DATA",
+    badgeClass: "cat-sales",
+    source: "SBS Biz 2026.9.25(정일영 의원실 한국도로공사 자료)·2026.9.19·2025.10.3(이연희 의원실) 보도, 시대신문 2026.9.25, YTN 2024.9.17(민홍철 의원실), 조선비즈 2026.2.16, 헤럴드경제 2026.9.17, 국토교통부 보도자료(2021.8.2), 카프리즘 계산",
+    desc: "연간 20회 이상 고속도로 통행료를 안 낸 차량은 2021년 17만 대에서 2025년 37만 4천 대로 2.2배, 미납액 426억 7,200만 원(보도 기준). 10배 부가통행료 수납률은 37.4%로 떨어졌다. 1,230회 미납 사례 같은 상습 차량이 부가통행료→강제징수→형사고발로 가는 공식 절차와 자료마다 다른 상습 미납 숫자를 정리했다."
+  },
+  {
+    slug: "speed-camera-most-tickets-korea-top-spot-seobyeon-ic-daegu-146620-police-data-2026",
+    title: "단속카메라 적발 전국 1위 대구 서변IC 14만 6,620건, 상위 50곳 70%가 수도권인데 1위는 왜 대구?",
+    date: "2026-12-10",
+    image: "spc12_olympicdaero_80kmh_camera.webp",
+    categories: ["news", "life"],
+    tags: ["단속카메라", "무인단속", "단속카메라1위", "서변IC", "과속단속"],
+    badge: "DATA",
+    badgeClass: "cat-sales",
+    source: "경찰청 '전국 과속·신호위반 고정식 무인단속 상위 지점 현황'(진종오 의원실 공개) 보도 — 연합뉴스·대구일보·강원일보 2026.10.12, 경인일보 2026.10.12, 경북일보·경남도민일보 2026.10.13, 더위드카 2026.10.15, 위키트리 2026.10.18 / 아시아경제 2024.9.14 / 공공데이터포털 경찰청 전국무인교통단속카메라표준데이터 / 카프리즘 계산",
+    desc: "과속·신호위반 고정식 무인단속 적발 전국 1위는 대구외곽순환도로 서변IC 인근으로 2022.1~2026.8 14만 6,620건·과태료 약 46억 1,728만 원(보도 기준). TOP 5 순위표, 하루 86건·건당 3만 1,491원(카프리즘 계산), 제한속도 60→70km 상향, 상위 50곳 수도권 70%, 내 길 단속카메라 확인법을 정리했다."
+  },
+  {
+    slug: "delivery-rider-traffic-safety-training-3-hours-mandatory-commercial-insurance-existing-riders-guide-2026",
+    title: "배달 라이더 안전교육 3시간 의무에 보험 확대까지, 교육 안 들으면 계약 불가… 과태료 500만 원은 누가 내나",
+    date: "2026-12-10",
+    image: "dlv12_timeline_2026_2027.webp",
+    categories: ["life"],
+    tags: ["배달라이더안전교육", "배달종사자교통안전교육", "유상운송보험", "배달보험의무화", "생활물류서비스산업발전법"],
+    badge: "POLICY UPDATE",
+    badgeClass: "cat-blue",
+    source: "국토교통부 보도자료 「배달 안전관리 강화 “배달종사자와 국민 모두 더 안전하게”」(2026.12.2), 정책브리핑 「배달 종사자 보험 가입 의무화…내일부터 미가입 시 배달 못해」(2026.6.2), 「생활물류서비스산업발전법」, 바이라인네트워크(2026.12.3, 실습교육 신청 시기), 카프리즘 계산",
+    desc: "2026년 12월 3일부터 신규 배달 라이더는 3시간 교통안전교육을 이수해야 계약할 수 있고 기존 라이더도 유상운송보험이 필수다. 수강 경로, 이수 절차, 최대 11% 할인, 과태료 대상을 정리했다."
+  },
+  {
+    slug: "motional-las-vegas-driverless-robotaxi-commercial-service-launch-hyundai-ioniq5-2026",
+    title: "모셔널 라스베이거스 무인 로보택시 상용 개시, CES 연내 약속은 지켰다… 운전석 빈 아이오닉 5 타는 법은?",
+    date: "2026-12-10",
+    image: "mtn12_strip_side_uber.webp",
+    categories: ["news"],
+    tags: ["모셔널", "로보택시", "라스베이거스로보택시", "아이오닉5로보택시", "우버자율주행"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "참고: 모셔널 뉴스룸(2026.2.2·3.13·11.19·12.2), 현대차 글로벌 뉴스룸(2026.12.2), 우버 뉴스룸(2026.11.16), 웨이모 블로그(2026.10.21), 네바다 DMV, 딜사이트(2026-12-04), TechCrunch(2026-12-02)",
+    desc: "현대차그룹 모셔널이 2026년 12월 2일 라스베이거스 우버 네트워크에서 운전석 무인 로보택시 상용 운행을 시작했다. 우버 4개 상품 매칭·추가 요금 없음, 운행 지역, FMVSS·TÜV SÜD 안전 근거, CES 약속 이행, 웨이모·죽스·테슬라 비교와 미공개 항목을 공식 발표로 정리했다."
+  },
+  {
     slug: "gochang-seonunsa-camellia-forest-natural-monument-winter-bloom-fee-parking-guide-2026",
     title: "고창 선운사 동백나무숲 천연기념물 제184호 12월 개화 여부·입장료·주차 확인, 겨울에 가면 꽃이 있을까?",
     date: "2026-12-09",
@@ -19659,7 +19779,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "ev-fire-insurance-mandatory-2026-subsidy",
-    title: "\"원인 몰라도 최대 100억 보상\"… 대신 이 보험 안 든 제조사는 보조금이 끊깁니다",
+    title: "\"원인 몰라도 최대 150억 보상\"… 대신 이 보험 안 든 제조사는 보조금이 끊깁니다",
     date: "2026-09-06",
     image: "ev_charging_station_jeju.webp",
     categories: ["electric", "news", "domestic"],
@@ -19667,7 +19787,7 @@ window.ARTICLES_DATA = [
     badge: "EV POLICY",
     badgeClass: "cat-ev",
     source: "기후에너지환경부 / 대한민국 정책브리핑 / ZDNet Korea / 카프리즘 기획 기사",
-    desc: "2026년 7월 1일부터 전기차 화재 안심보험이 시행됐다. 등록 10년 이내 전기차가 주차·충전 중 화재로 제3자에게 피해를 입히면 사고당 100억 원, 연간 300억 원 이상을 정부와 제작·수입사가 공동 보장한다. 제조사가 이 보험에 가입하지 않으면 해당 차량은 아예 보조금 지급 대상에서 빠진다."
+    desc: "2026년 7월 1일부터 전기차 화재 안심보험이 시행됐다. 등록 10년 이내 전기차가 주차·충전 중 화재로 제3자에게 재산 피해를 입히면 사고당 최대 150억 원, 연간 최대 450억 원까지 정부와 제작·수입사가 공동 보장한다. 제조사가 이 보험에 가입하지 않으면 해당 차량은 아예 보조금 지급 대상에서 빠진다."
   },
   {
     slug: "xiaomi-car-korea-launch-outlook-2026",
@@ -23759,7 +23879,7 @@ window.ARTICLES_DATA = [
     badge: "EV POLICY",
     badgeClass: "cat-sales",
     source: "대한민국 정책브리핑",
-    desc: "전기차 화재안심보험이 2026년 7월 1일부터 시행됐다. 2026년 보조금 지원 차량을 파는 제작사·수입사가 의무 참여 대상이며, 6월 30일까지 참여를 결정하고 보험료를 내지 않으면 7월 1일 이후 그 회사 차량에는 보조금이 지급되지 않는다. 주차·충전 중 화재로 인한 제3자 대물 피해를 사고당 최대 100억 원까지 보장한다."
+    desc: "전기차 화재안심보험이 2026년 7월 1일부터 시행됐다. 2026년 보조금 지원 차량을 파는 제작사·수입사가 의무 참여 대상이며, 6월 30일까지 참여를 결정하고 보험료를 내지 않으면 7월 1일 이후 그 회사 차량에는 보조금이 지급되지 않는다. 주차·충전 중 화재로 인한 제3자 대물 피해를 사고당 최대 150억 원(연간 최대 450억 원)까지 보장한다."
   },
   {
     slug: "vw-touareg-final-edition-korea-price",
