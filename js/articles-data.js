@@ -2,6 +2,90 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "self-service-gas-station-static-electricity-fire-winter-prevention-pad-engine-off-guide-2026",
+    title: "셀프주유소 정전기 화재 예방, 겨울엔 몸에 최대 2만V… \"노즐 꽂고 차에 다시 타지 마세요\" 이유와 주유 순서 5단계",
+    date: "2026-12-11",
+    image: "sta12_checklist_5steps.webp",
+    categories: ["life"],
+    tags: ["셀프주유소", "정전기화재", "정전기방지패드", "주유중엔진정지", "위험물안전관리법"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "위험물안전관리법·시행령·시행규칙(국가법령정보센터), 인천소방본부 공지, 소방청, 국토교통부 정책브리핑, 경향신문·YTN·미디어제주 보도, 카프리즘 계산",
+    desc: "셀프주유소 정전기 화재는 왜 겨울에 날까? 건조한 겨울 1만 5천~2만V 정전기 원리, 위험물안전관리법 시행규칙의 시동 끄기·정전기 관련 기준, 주유 중 재탑승 위험과 5단계 순서를 정리했다."
+  },
+  {
+    slug: "cheongsong-eoreumgol-ice-wall-ice-climbing-world-cup-parking-winter-guide-2026",
+    title: "청송 얼음골 빙벽 관람·입장료·주차·가는 길, 겨울 빙벽은 인공폭포가 만들고 진짜 얼음은 한여름 32℃ 넘어야 언다?",
+    date: "2026-12-11",
+    image: "csi12_worldcup_2016_crowd.webp",
+    categories: ["travel"],
+    tags: ["청송", "청송 얼음골", "아이스클라이밍", "빙벽", "주왕산"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "청송 유네스코 세계지질공원 누리집 / 한국관광공사 TourAPI / UIAA·World Ice Climbing / 언론 보도",
+    desc: "청송 얼음골의 위치·개방·입장료·주차, 겨울 인공폭포 빙벽과 한여름 얼음골 현상의 차이, 2027 청송 UIAA 아이스클라이밍 월드컵 일정(자료별 대조), 가는 길과 겨울 안전, 주왕산·주산지 연계 코스를 공식 자료로 정리했다."
+  },
+  {
+    slug: "chuncheon-sille-village-kim-yu-jeong-literary-village-station-winter-walk-guide-2026",
+    title: "춘천 실레마을·김유정문학촌 겨울 관람료 2,000원·월요일 휴관, 매표 16시 20분 넘기면 김유정 생가도 못 본다?",
+    date: "2026-12-11",
+    image: "sil12_birthplace_pond.webp",
+    categories: ["travel"],
+    tags: ["춘천", "실레마을", "김유정문학촌", "김유정역", "실레이야기길"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "김유정문학촌 공식 누리집 / 한국관광공사 TourAPI·VISITKOREA / 뉴스1·헤럴드경제 보도",
+    desc: "춘천 실레마을 김유정문학촌의 겨울 운영시간(매표 16:20 마감)·휴관일·관람료·주차, 실레이야기길 열여섯 마당, 경춘선 김유정역 접근, 옛 김유정역 정보를 공식 자료로 정리했다."
+  },
+  {
+    slug: "jeju-byeolbitnuri-park-observatory-winter-stargazing-hours-fee-guide-2026",
+    title: "제주별빛누리공원 겨울 운영시간·관람료·관측 시간표, 망원경은 저녁 3번뿐이고 유성우 극대일 밤엔 문을 닫는다?",
+    date: "2026-12-11",
+    image: "jbn12_telescope_night_sky.webp",
+    categories: ["travel"],
+    tags: ["제주", "제주별빛누리공원", "별빛누리공원", "천문대", "별자리"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "제주시 제주별빛누리공원 공식 누리집 / 한국관광공사 TourAPI",
+    desc: "제주별빛누리공원 겨울 운영시간(14~22시), 휴관일, 통합관람료 어른 5,000원, 관측 회차 18:50·20:10·21:25, 흐린 날 대안, 예약·가는 길을 공식 누리집 기준으로 정리했다."
+  },
+  {
+    slug: "hoengseong-anheung-jjinppang-morakmorak-village-hours-fees-parking-guide-2026",
+    title: "횡성 안흥찐빵 모락모락마을 운영시간·체험요금·주차·가는 길, 찐빵 만들기 1만 원부터, 예약 없이 가도 될까?",
+    date: "2026-12-11",
+    image: "ahh12_mascot_lounge_buildings.webp",
+    categories: ["travel"],
+    tags: ["횡성", "안흥찐빵", "모락모락마을", "안흥찐빵마을", "강원여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "횡성군 관광 누리집 / 한국관광공사 VisitKorea·TourAPI / 정책브리핑",
+    desc: "강원도 12월 추천 여행지로 뽑힌 횡성 안흥찐빵 모락모락마을의 운영시간·휴무, 자료마다 다른 체험 요금, 예약, 주차, 주소·가는 길, 안흥찐빵 내력과 축제 일정을 공식 자료로 정리했다."
+  },
+  {
+    slug: "drunk-driving-repeat-offender-rate-3-times-plus-police-statistics-interlock-2026",
+    title: "음주운전 재범률 44%, 단속 10만 5,875명 중 4만 6,556명이 또 걸렸다… 7회 이상은 왜 15년 새 2배?",
+    date: "2026-12-11",
+    image: "drk12_chart_rate_trend.webp",
+    categories: ["news", "life"],
+    tags: ["음주운전재범률", "음주운전재범", "상습음주운전", "음주운전통계", "음주운전방지장치"],
+    badge: "DATA",
+    badgeClass: "cat-sales",
+    source: "경찰청 「2026년 달라지는 도로교통법령」 참고자료, 경찰청 정책브리핑(2025.7.14), 연합뉴스(세계일보 게재 2026.6.30), 세계일보 2024.5.14·2026.1.26, 파이낸셜뉴스 2025.11.26, 매일신문 2026.3.19·2026.9.22, 이코노미스트·헤럴드경제 2026.4.30(삼성화재 교통안전문화연구소), 노컷뉴스 2026.10.13(정일영 의원실), 전북일보 2026.8.3, 국회 도로교통법 개정안(의안 2202201), 카프리즘 계산",
+    desc: "2025년 음주운전 단속 10만 5,875명 중 4만 6,556명(44%)이 재범자였다(경찰청, 보도 기준). 2020~2025년 재범률 추이, 40%와 44%의 정의 차이, 3회 이상 비중이 재범의 25~47%로 엇갈리는 자료, 7회 이상 935건, 제148조의2 재범 가중과 방지장치 조건부 면허 대상 추계를 정리했다."
+  },
+  {
+    slug: "tesla-model-y-jan-nov-2026-90497-overtakes-kia-sorento-first-import-ev-annual-best-seller-korea",
+    title: "모델 Y 1~11월 9만 497대로 쏘렌토 추월… 수입 전기차 첫 연간 1위 눈앞, 12월에 몇 대면 지키나?",
+    date: "2026-12-11",
+    image: "tslv2lb_modely_korea_front.webp",
+    categories: ["news", "import"],
+    tags: ["모델Y", "쏘렌토", "연간판매1위", "올해가장많이팔린차", "테슬라"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "현대차그룹 뉴스룸(기아 2026년 1~11월 월별 판매·2025년 연간 판매, 현대차 2026년 11월·2023년 연간 판매), KAIDA 11월 보도자료, 지디넷코리아(2026-12-03), 중앙일보(2026-12-02), 더위드카(2026-12-08), 더팩트(2026-12-04), 한국경제(2025-01-03), 뉴시스(2025-12-03), OSEN(2026-01-06)",
+    desc: "테슬라 모델 Y가 2026년 1~11월 KAIDA 등록 90,497대(3개 트림 합산)로 기아 쏘렌토(기아 판매 합산 88,596대)를 1,901대 앞섰다. 카이즈유 기준 격차 1,096대, 10월 말까지는 쏘렌토 우위, 11월 모델 Y 11,866대 vs 투싼 8,857대, 12월에 1위를 지키는 조건과 역대 연간 1위를 정리했다."
+  },
+  {
     slug: "winter-overnight-parking-wiper-up-side-mirror-parking-brake-freeze-owners-manual-guide-2026",
     title: "겨울 밤샘 주차, 와이퍼 세워야 할까? 현대·기아·제네시스 매뉴얼엔 \"세우라\" 없고 \"추운 날 주차 브레이크 풀라\"는 있다",
     date: "2026-12-10",
@@ -5415,15 +5499,15 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "korea-car-recall-vehicles-by-maker-2026-ranking-domestic-vs-import-car-go-kr-statistics",
-    title: "\"2026 제작사별 리콜 대수, 1위는?\"… 현대차 127만·기아 99만, 수입은 BMW 16만(10월 누계 318만 대)",
+    title: "\"2026 제작사별 리콜 대수, 1위는?\"… 현대차 130만·기아 101만, 수입은 BMW 16만(11월 누계 328만 대)",
     date: "2026-10-28",
     image: "rcm28_chart_maker_top10.webp",
     categories: ["news"],
     tags: ["자동차리콜순위", "제작사별리콜대수", "2026리콜통계", "현대차리콜", "기아리콜"],
     badge: "DATA",
     badgeClass: "cat-sales",
-    source: "국토교통부 자동차리콜센터 리콜통계(2026년·기관 국토부, 2026-10-28 조회, 10월 집계중), 카프리즘 계산",
-    desc: "자동차리콜센터 2026년 1~10월 리콜 3,180,561대를 제작사·국산 수입·월별·장치별로 계산했다. 현대차 1,276,478대, 기아 992,354대, 수입 1위 BMW코리아 160,973대와 순위의 한계를 정리했다."
+    source: "국토교통부 자동차리콜센터 리콜통계(2026년·기관 국토부, 2026-12-11 조회, 1~11월·12월 집계중 제외), 카프리즘 계산",
+    desc: "자동차리콜센터 2026년 1~11월 리콜 3,279,017대를 제작사·국산 수입·월별·장치별로 계산했다. 현대차 1,297,912대, 기아 1,012,704대, 수입 1위 BMW코리아 163,545대, 11월에 볼보를 앞지른 폭스바겐그룹코리아와 순위의 한계를 정리했다."
   },
   {
     slug: "traffic-accident-deaths-by-province-per-capita-per-vehicle-ranking-taas-2026",
@@ -6495,7 +6579,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "korea-hybrid-fuel-economy-top10-official-combined-km-per-liter-annual-fuel-cost-2026",
-    title: "\"하이브리드 연비 1위 21.2, TOP10 끝은 18.1km/L\"… 공식 수치로 줄 세우니 연료비 차는 연 21만 원뿐(카프리즘 계산)",
+    title: "\"하이브리드 연비 1위 21.2, TOP10 끝은 18.1km/L\"… 공식 수치로 줄 세우니 연료비 차는 연 22만 원뿐(카프리즘 계산)",
     date: "2026-10-23",
     image: "hevtop26b_avante_cn8_front.webp",
     categories: ["news"],
@@ -11655,7 +11739,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "seasonal-management-grade5-vehicle-restriction-2026",
-    title: "\"12월부터 내 차가 단속 대상일까?\"… 5등급 계절관리제, 조회법·과태료 10만 원·예외까지 (지난 시즌 기준)",
+    title: "제8차 계절관리제 5등급 운행제한 시작, 평일 06~21시 과태료 하루 10만 원… 내 차도 단속 대상일까?",
     date: "2026-09-29",
     image: "seasongrade5_camera_gantry_old_van.webp",
     categories: ["life"],
@@ -11663,7 +11747,7 @@ window.ARTICLES_DATA = [
     badge: "DRIVING TIPS",
     badgeClass: "cat-blue",
     source: "정책브리핑·MECAR·서울시 참고",
-    desc: "2026-27 시즌 계절관리제 공식 계획이 아직 공고되지 않은 상태에서, 지난 시즌(2025.12~2026.3) 기준으로 5등급 차량 운행제한의 대상 지역·시간·과태료 10만 원·제외 차량·등급 조회 방법과 조기폐차 지원 종료 소식을 정리했다."
+    desc: "제8차 미세먼지 계절관리제(2026.12.1~2027.3.31) 기준으로 5등급 차량 운행제한의 시행 지역·평일 06~21시·과태료 1일 10만 원·제외 차량·서울 주차요금 50% 할증, 등급 조회 방법과 조기폐차 지원 연계를 정리했다."
   },
   {
     slug: "cheongnamdae-autumn-reservation-guide-2026",
@@ -21071,7 +21155,7 @@ window.ARTICLES_DATA = [
     badge: "DRIVE COURSE",
     badgeClass: "cat-blue",
     source: "국립공원공단 / 뉴시스 / 카프리즘 기획 기사",
-    desc: "주왕산국립공원은 대구·경북 지역의 유일한 국립공원이다. 국립공원 입장료는 2007년에 폐지됐고, 공원 안 대전사도 개정 문화재보호법이 2023년 5월 4일 시행되면서 문화재관람료 폐지에 동참했다. 즉 지금 주왕산에서 내는 돈은 주차료 등으로 한정된다. 접근은 당진영덕고속도로 청송IC 또는 영덕IC에서 나와 국도를 따르는 경로가 편하다. 대전사는 672년 의상대사가 창건한 것으로 알려졌고 보광전은 보물로 지정돼 있다. 주산지는 조선 숙종 때 축조된 저수지로 수령 300년이 넘는 왕버들이 물속에 자란다."
+    desc: "주왕산국립공원은 대구·경북 지역의 유일한 국립공원이다. 국립공원 입장료는 2007년에 폐지됐고, 공원 안 대전사도 개정 문화재보호법이 2023년 5월 4일 시행되면서 문화재관람료 폐지에 동참했다. 즉 지금 주왕산에서 내는 돈은 주차료 등으로 한정된다. 접근은 당진영덕고속도로 청송IC 또는 영덕IC에서 나와 국도를 따르는 경로가 편하다. 대전사는 672년 의상대사가 창건한 것으로 알려졌고 보광전은 보물로 지정돼 있다. 주산지는 조선 경종 원년(1721년)에 축조된 저수지로 150여 년 된 왕버들이 물속에 자란다."
   },
   {
     slug: "sea-bridge-wind-speed-control-rules",
@@ -25647,7 +25731,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "vehicle-tax-annual-prepayment-discount-guide",
-    title: "\"1월에 한 번 내면 5% 깎아준다\"… 자동차세 연납, 놓치면 4번 더 내야 한다",
+    title: "자동차세 연납 2027, 1월에 한 번 내면 약 4.6% 덜 낸다… 놓치면 할인폭이 계단식으로 줄어드는 이유",
     date: "2026-08-17",
     image: "kr_plate_private_seoul.webp",
     categories: ["news"],
@@ -25655,7 +25739,7 @@ window.ARTICLES_DATA = [
     badge: "POLICY UPDATE",
     badgeClass: "cat-sales",
     source: "카프리즘",
-    desc: "자동차세는 6월과 12월 두 번 나눠 부과되지만, 1월에 한 번에 미리 내면 세액의 5%가 공제된다. 실제 체감 할인율은 약 4.57%다. 3월·6월·9월에도 신청할 수 있지만 남은 기간에 비례해 할인폭이 줄어든다."
+    desc: "2027년 자동차세 연납은 1월 16일부터 신고한다. 법령상 5%는 남은 기간분에 붙는 이자율이라 1월 연납 실제 절감률은 연세액의 약 4.6%이고, 3월 약 3.8%, 6월 2.5%, 9월 약 1.25%로 줄어든다. 신청 경로와 양도·폐차 환급까지 정리했다."
   },
   {
     slug: "used-car-inspection-report-how-to-read",
