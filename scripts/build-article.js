@@ -91,6 +91,8 @@ function build(spec) {
     console.warn(`  ⚠ [${spec.slug}] sectionHref ${spec.sectionHref} → ${SECTION_HREF[spec.sectionName]} (섹션 이름 기준으로 보정)`);
     spec.sectionHref = SECTION_HREF[spec.sectionName];
   }
+  // 여행·생활정보는 시사 뉴스가 아니므로 Article, 나머지는 NewsArticle (2026-12-12)
+  const schemaType = ['travel.html', 'life.html'].includes(spec.sectionHref) ? 'Article' : 'NewsArticle';
   const iso = `${spec.date}T${spec.time}+09:00`;
   const tags = spec.tags;
   const mins = spec.readMinutes || readMinutes(spec.body);
@@ -149,7 +151,7 @@ function build(spec) {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "NewsArticle",
+  "@type": "${schemaType}",
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://carprism.tmhub.co.kr/articles/${spec.slug}.html" },
   "headline": ${JSON.stringify(spec.headline)},
   "description": ${JSON.stringify(spec.description)},
@@ -166,7 +168,8 @@ function build(spec) {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://carprism.tmhub.co.kr/" },
-    { "@type": "ListItem", "position": 2, "name": ${JSON.stringify(spec.headlineShort)}, "item": "https://carprism.tmhub.co.kr/articles/${spec.slug}.html" }
+    { "@type": "ListItem", "position": 2, "name": ${JSON.stringify(spec.sectionName)}, "item": "https://carprism.tmhub.co.kr/${spec.sectionHref}" },
+    { "@type": "ListItem", "position": 3, "name": ${JSON.stringify(spec.headlineShort)}, "item": "https://carprism.tmhub.co.kr/articles/${spec.slug}.html" }
   ]
 }
 </script>
@@ -217,7 +220,7 @@ function build(spec) {
   <div class="article-wrap">
 
     <!-- ── 메인 컬럼 ── -->
-    <article class="article-main" itemscope itemtype="https://schema.org/NewsArticle" data-slug="${spec.slug}">
+    <article class="article-main" itemscope itemtype="https://schema.org/${schemaType}" data-slug="${spec.slug}">
       <meta itemprop="datePublished" content="${iso}">
 
       <nav class="breadcrumb reveal" aria-label="현재 위치">
@@ -361,7 +364,7 @@ ${tags.slice(0, 5).map(t => `          <a href="../tag.html?t=${encodeURICompone
   </div>
 </footer>
 
-<script src="../js/articles-data.js"></script>
+<script src="../js/articles-lite.js"></script>
 <script src="../js/main.js"></script>
 </body>
 </html>

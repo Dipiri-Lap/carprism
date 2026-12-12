@@ -652,6 +652,7 @@ if (mobileMenuBtn && mobileNav) {
     .sort((a, b) => (b[1] - a[1]) || (new Date(b[0].date) - new Date(a[0].date)))
     .map((pair) => pair[0]);
 
+  window.__cpRelated = ranked; /* 하단 '다음 글' 바에서 쓴다 */
   const track = (kind, slug) => { if (typeof gtag === 'function') gtag('event', 'select_content', { content_type: kind, item_id: slug }); };
 
   // 사이드바(모바일에서는 본문 아래): 상위 4개
@@ -884,4 +885,97 @@ if (mobileMenuBtn && mobileNav) {
     if (share) send('share', { method: share.id.replace('share-', ''), item_id: slug });
     if (t.closest('#calcBtn')) send('tool_use', { tool: location.pathname.replace(/^\/|\.html$/g, '') });
   });
+})();
+
+
+/* 사이트 내비 보강 (2026-12-12)
+   - 상단·모바일 메뉴 끝에 '계산기'(tools.html) 링크
+   - 모바일(720px 이하): 헤더 바로 아래 가로 스크롤 카테고리 칩. 현재 카테고리는 강조
+   - 기사 페이지 모바일: 본문 절반을 지난 뒤 위로 스크롤하면 헤더 아래에 '다음 글' 바가 내려온다.
+     하단은 애드센스 앵커 광고 자리라 겹치지 않게 위쪽에 둔다. 닫으면 이번 방문 동안 다시 띄우지 않는다. */
+(function () {
+  const inArticles = /\/articles\//.test(location.pathname);
+  const P = inArticles ? '../' : '';
+  const css = document.createElement('style');
+  css.textContent = `
+    .cat-chips { display: none; }
+    @media (max-width: 720px) {
+      .cat-chips { display: flex; gap: 8px; overflow-x: auto; padding: 10px 14px; background: var(--surface, #fff); border-bottom: 1px solid var(--border, #e5e7eb); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+      .cat-chips::-webkit-scrollbar { display: none; }
+      .cat-chips a { flex: 0 0 auto; padding: 6px 13px; border: 1px solid var(--border, #e5e7eb); border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--text, #111); text-decoration: none; white-space: nowrap; background: transparent; }
+      .cat-chips a.on { background: var(--accent, #1d4ed8); border-color: var(--accent, #1d4ed8); color: #fff; }
+    }
+    .next-bar { position: fixed; left: 0; right: 0; z-index: 90; display: flex; align-items: center; gap: 10px; padding: 9px 12px; background: var(--surface, #fff); border-bottom: 1px solid var(--border, #e5e7eb); box-shadow: 0 4px 14px rgba(0,0,0,0.12); transform: translateY(-140%); transition: transform 0.25s ease; }
+    .next-bar.show { transform: translateY(0); }
+    .next-bar a { display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1; color: var(--text, #111); text-decoration: none; }
+    .next-bar img { flex: 0 0 56px; width: 56px; height: 40px; object-fit: cover; border-radius: 6px; }
+    .next-bar-text { display: flex; flex-direction: column; min-width: 0; }
+    .next-bar-label { font-size: 11px; font-weight: 800; color: var(--accent, #1d4ed8); }
+    .next-bar-title { font-size: 13px; font-weight: 600; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .next-bar-close { flex: 0 0 auto; border: 0; background: none; font-size: 18px; line-height: 1; padding: 6px; color: #888; cursor: pointer; }
+    @media (min-width: 721px) { .next-bar { display: none; } }
+  `;
+  document.head.appendChild(css);
+
+  document.querySelectorAll('.main-nav, .mobile-nav').forEach((nav) => {
+    if (nav.querySelector('a[href$="tools.html"]')) return;
+    const a = document.createElement('a');
+    a.href = P + 'tools.html';
+    a.className = 'nav-link';
+    a.textContent = '계산기';
+    nav.appendChild(a);
+  });
+
+  const header = document.querySelector('.site-header');
+  if (header && !document.querySelector('.cat-chips')) {
+    const CATS = [['index.html', '홈'], ['tools.html', '계산기'], ['electric.html', '전기차'], ['news.html', '자동차 뉴스'], ['domestic.html', '국산차'],
+      ['import.html', '수입차'], ['reviews.html', '리뷰'], ['travel.html', '국내여행'], ['life.html', '생활정보']];
+    let active = (location.pathname.split('/').pop() || 'index.html').replace(/-\d+\.html$/, '.html');
+    if (inArticles) {
+      const bc = document.querySelector('.breadcrumb a:nth-of-type(2)');
+      active = bc ? bc.getAttribute('href').replace('../', '') : '';
+    } else if (/calculator\.html$/.test(active)) {
+      active = 'tools.html';
+    }
+    const bar = document.createElement('nav');
+    bar.className = 'cat-chips';
+    bar.setAttribute('aria-label', '카테고리');
+    bar.innerHTML = CATS.map(([h, l]) => `<a href="${P}${h}"${h === active ? ' class="on" aria-current="page"' : ''}>${l}</a>`).join('');
+    header.insertAdjacentElement('afterend', bar);
+    const on = bar.querySelector('.on');
+    if (on) bar.scrollLeft = Math.max(0, on.offsetLeft - 40);
+  }
+
+  const body = document.querySelector('.article-main[data-slug] .article-body');
+  const pool = window.__cpRelated || [];
+  const item = pool[4] || pool[0];
+  let closed = false;
+  try { closed = sessionStorage.getItem('cpNextBarClosed') === '1'; } catch (e) { /* 저장소 차단 */ }
+  if (!body || !item || closed) return;
+
+  const nb = document.createElement('div');
+  nb.className = 'next-bar';
+  nb.innerHTML = `<a href="${item.slug}.html" data-rel="nextbar"><img src="${IMG_BASE}${item.image}" alt="" loading="lazy">` +
+    `<span class="next-bar-text"><span class="next-bar-label">다음 글</span><span class="next-bar-title">${item.title}</span></span></a>` +
+    `<button type="button" class="next-bar-close" aria-label="다음 글 닫기">✕</button>`;
+  document.body.appendChild(nb);
+  nb.querySelector('.next-bar-close').addEventListener('click', () => {
+    nb.remove();
+    try { sessionStorage.setItem('cpNextBarClosed', '1'); } catch (e) { /* 저장소 차단 */ }
+  });
+
+  let lastY = window.scrollY;
+  const place = () => { const h = header ? header.getBoundingClientRect().bottom : 0; nb.style.top = Math.max(0, h) + 'px'; };
+  window.addEventListener('scroll', () => {
+    if (!nb.isConnected) return;
+    const y = window.scrollY;
+    const r = body.getBoundingClientRect();
+    const half = (window.innerHeight - r.top) / r.height >= 0.5;
+    const nearEnd = r.bottom < window.innerHeight * 0.6;
+    const up = y < lastY - 4;
+    const down = y > lastY + 4;
+    if (half && up && !nearEnd) { place(); nb.classList.add('show'); }
+    else if (down || nearEnd || !half) nb.classList.remove('show');
+    lastY = y;
+  }, { passive: true });
 })();

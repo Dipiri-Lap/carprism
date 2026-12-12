@@ -279,3 +279,17 @@ Object.entries(CATEGORY_FILES).forEach(([cat, filename]) => {
   fs.writeFileSync(path.join(root, 'feed.xml'), feedXml);
   console.log(`feed.xml: RSS 피드 갱신 완료 (최신 ${RSS_COUNT}건)`);
 }
+
+// ── 기사 페이지용 경량 데이터 (js/articles-lite.js) ──
+// 기사 페이지는 관련 기사·검색에만 데이터를 쓰므로 desc·source·badgeClass 를 뺀 배열을 따로 둔다(2026-12-12).
+// 2.26MB → 약 0.84MB. 기사 HTML 은 ../js/articles-lite.js 를 불러온다(scripts/build-article.js).
+{
+  const all = loadArticlesData();
+  const rows = all.map((a) => [a.slug, a.title, a.date, a.image, a.categories || [], a.tags || [], a.badge || '']);
+  const lite = '/* 기사 페이지용 경량 메타데이터 (관련 기사·검색만 사용). js/articles-data.js 에서 desc·source·badgeClass 를 뺀 것.\n' +
+    '   scripts/prerender-lists.js 가 발행 때마다 다시 만든다. 직접 고치지 말 것. */\n' +
+    'window.ARTICLES_DATA=' + JSON.stringify(rows) +
+    '.map(function(a){return{slug:a[0],title:a[1],date:a[2],image:a[3],categories:a[4],tags:a[5],badge:a[6]};});\n';
+  fs.writeFileSync(path.join(root, 'js', 'articles-lite.js'), lite);
+  console.log(`js/articles-lite.js: ${rows.length}건, ${Buffer.byteLength(lite)} bytes`);
+}
