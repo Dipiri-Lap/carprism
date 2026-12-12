@@ -2,6 +2,78 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "ulsan-taehwagang-rook-murmuration-winter-viewing-guide-2026",
+    title: "울산 태화강 떼까마귀 군무 시간·장소·주차, 13시 30분 무료 철새버스만 타면 해 질 녘 군무까지 볼까?",
+    date: "2026-12-12",
+    image: "uth12_river_bend_aerial.webp",
+    categories: ["travel"],
+    tags: ["울산", "태화강", "떼까마귀", "떼까마귀군무", "울산철새여행버스"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "(사)태화강생태관광협의회 / 울산광역시 / 울산 남구 / 한국천문연구원 / 한국관광공사 TourAPI / 보도",
+    desc: "울산 태화강 떼까마귀 군무를 볼 시간과 태화동 상설체험장, 일몰 시각, 무료 울산철새여행버스 조건, 주차, 배설물·방한 주의점을 자료끼리 대조해 정리했다."
+  },
+  {
+    slug: "jeongseon-auraji-winter-seopdari-brushwood-bridge-guide-2026",
+    title: "정선 아우라지 섶다리 올겨울 개통·주차·아리랑 유래, 폭 1.5m 다리 건너기 전 확인할 것",
+    date: "2026-12-12",
+    image: "jsd12_moonbridge_aerial.webp",
+    categories: ["travel"],
+    tags: ["정선", "아우라지", "섶다리", "정선아리랑", "겨울여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "정선군 관광 안내 / 정선군 발표 보도 / 한국관광공사 TourAPI",
+    desc: "2026년 겨울 정선 아우라지 섶다리(길이 120m·폭 1.5m)의 건널 때 주의점, 이용 기간 확인 범위, 주차와 가는 길, 줄배, 아리랑 유래, 주변 코스를 정리했다."
+  },
+  {
+    slug: "boryeong-cheonbuk-oyster-village-winter-grilled-oyster-drive-guide-2026",
+    title: "보령 천북 굴단지 겨울 굴구이 메뉴·주차·맨삽지 드라이브 코스, 12월에 굴축제 기다리면 늦은 이유",
+    date: "2026-12-12",
+    image: "bcb12_street.webp",
+    categories: ["travel"],
+    tags: ["보령", "천북굴단지", "굴구이", "맨삽지", "충청수영성"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "보령시 문화관광 / 식품의약품안전처 / 한국관광공사 TourAPI / 언론 보도",
+    desc: "보령 천북 굴단지 겨울 굴구이 메뉴와 가격 확인 범위, 주차·가는 길, 올해 굴축제 일정, 식약처 노로바이러스 예방 기준, 굴따라길·맨삽지·충청수영성 코스를 정리했다."
+  },
+  {
+    slug: "euro-ncap-december-2026-results-hyundai-ioniq3-rav4-lexus-es-mercedes-vle-id-polo-stars-2026",
+    title: "유로NCAP 12월 충돌평가, 아이오닉3·RAV4·렉서스 ES 모두 별 5개… ID.폴로는 왜 옵션 빼면 4개일까",
+    date: "2026-12-12",
+    image: "ncp12_ioniq3_zurich_front.webp",
+    categories: ["news", "import"],
+    tags: ["유로NCAP", "아이오닉3", "RAV4", "렉서스ES", "ID폴로"],
+    badge: "SAFETY",
+    badgeClass: "cat-sales",
+    source: "유로NCAP 12월 9일 보도자료·차종별 평가 페이지·전체 평가 프로토콜 v10.1, 뉴시스·inews24·news-wa 보도",
+    desc: "유로NCAP 2026년 12월 9일 발표에서 12종 중 11종이 별 5개를 받았다. 아이오닉 3·RAV4·렉서스 ES의 네 단계 점수, VW ID.폴로가 기본 사양 별 4개인 이유, 2026년 별 5개 하한과 국내 적용 주의점을 정리했다."
+  },
+  {
+    slug: "bmw-korea-december-2026-online-limited-editions-m2-voting-m3-40th-anniversary-price-units",
+    title: "BMW 코리아 12월 온라인 한정 에디션 7종 가격, M2·M3보다 훨씬 많이 풀린 건 5시리즈 300대였다",
+    date: "2026-12-12",
+    image: "bme12_m2-front-green.webp",
+    categories: ["news", "import"],
+    tags: ["BMW온라인한정에디션", "BMWM2", "BMWM3", "M3 40주년", "BMW520i"],
+    badge: "LIMITED EDITION",
+    badgeClass: "cat-blue",
+    source: "모터그래프·오토트리뷴·M포스트·오토헤럴드·모터트렌드 등 보도 종합",
+    desc: "BMW 코리아 12월 온라인 한정 에디션 7종(보도 기준)의 가격·대수·색상·휠을 표로 정리했다. M2 투표 에디션 1억520만~1억900만 원, M3 40주년 1억5,490만 원부터, 520i·530i 300대의 일반 트림 대비 차액을 계산했다."
+  },
+  {
+    slug: "mercedes-amg-c53-4matic-electric-sedan-reveal-680ps-simulated-shift-price-2026",
+    title: "벤츠 AMG C 53 전기 세단 공개, 680마력·0→100km/h 3.2초… 6만 8,900유로에 빠진 것은?",
+    date: "2026-12-12",
+    image: "amc12_front34_static.webp",
+    categories: ["news", "import"],
+    tags: ["AMG C53", "메르세데스AMG", "C53 전기", "벤츠 전기 세단", "C클래스 전기"],
+    badge: "NEW CAR",
+    badgeClass: "cat-gold",
+    source: "Mercedes-Benz Media·Mercedes-Benz USA 보도자료, BMWBlog 보도, 카프리즘 계산",
+    desc: "메르세데스-AMG C 53 4MATIC 전기 세단 공개. 500kW(680PS·671hp), 1,080Nm, 94kWh, WLTP 591~666km, 가상 변속과 6기통 사운드, 독일 가격과 C 63 비교, 국내 출시 미정 현황을 정리했다."
+  },
+  {
     slug: "self-service-gas-station-static-electricity-fire-winter-prevention-pad-engine-off-guide-2026",
     title: "셀프주유소 정전기 화재 예방, 겨울엔 몸에 최대 2만V… \"노즐 꽂고 차에 다시 타지 마세요\" 이유와 주유 순서 5단계",
     date: "2026-12-11",
