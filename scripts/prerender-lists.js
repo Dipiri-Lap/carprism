@@ -240,6 +240,15 @@ Object.entries(CATEGORY_FILES).forEach(([cat, filename]) => {
       .replace(/'/g, '&apos;');
   }
 
+  // enclosure: R2에 올라간 이미지는 CDN 주소와 파일 크기(r2-manifest.json), 아니면 사이트 로컬 경로.
+  // (2026-12-12 수정: 예전에는 https://carprism.tmhub.co.kr/https://img... 처럼 도메인이 겹쳤고 length 가 없었다)
+  const R2 = require('./cdn.js').loadManifest();
+  const encUrl = (img) => (R2[img] ? IMG_BASE + img : `https://carprism.tmhub.co.kr/images/${img}`);
+  const encLen = (img) => {
+    if (R2[img] && R2[img].size) return R2[img].size;
+    try { return fs.statSync(path.join(root, 'images', img)).size; } catch (e) { return 0; }
+  };
+
   const RSS_COUNT = 30;
   const feedItems = sortedByDate.slice(0, RSS_COUNT).map((item) => {
     const link = `https://carprism.tmhub.co.kr/articles/${item.slug}.html`;
@@ -251,7 +260,7 @@ Object.entries(CATEGORY_FILES).forEach(([cat, filename]) => {
       <guid isPermaLink="true">${link}</guid>
       <pubDate>${pubDate}</pubDate>
       <description>${escapeXml(item.desc)}</description>
-      <enclosure url="https://carprism.tmhub.co.kr/${IMG_BASE}${item.image}" type="image/webp"/>
+      <enclosure url="${encUrl(item.image)}" length="${encLen(item.image)}" type="image/webp"/>
     </item>`;
   }).join('');
 

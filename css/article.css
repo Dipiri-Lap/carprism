@@ -1133,6 +1133,18 @@ body {
 .related-mid-label { font-size: 0.74rem; font-weight: 700; color: var(--accent); letter-spacing: 0.02em; }
 .related-mid-title { font-size: 0.9rem; font-weight: 600; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
+/* 첫 섹션 앞 "이어 읽기" 3개 묶음 (2026-12-12) */
+.related-early { margin: 32px 0; padding: 14px 14px 6px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.related-early-title { margin: 0 0 8px !important; font-size: 0.8rem; font-weight: 800; color: var(--accent); letter-spacing: 0.02em; }
+.related-early .related-mid { margin: 0 0 8px; padding: 8px; border: 0; border-left: 0; background: transparent; }
+.related-early .related-mid-thumb { flex-basis: 84px; height: 58px; }
+
+/* 런타임으로 넣는 본문 광고 자리 (2026-12-12) */
+.article-body .ad-slot { margin: 48px 0; }
+.article-body .ad-slot ins.adsbygoogle { margin: 0; }
+.article-body .ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }
+@media (max-width: 720px) { .article-body .ad-slot { margin: 40px 0; } }
+
 /* 증상 허브 안내 한 줄(요약 박스 아래) */
 .hub-link { margin: 14px 0; padding: 10px 14px; border: 1px dashed var(--border); border-radius: 10px; background: var(--surface); font-size: 0.9rem; line-height: 1.5; }
 .hub-link a { font-weight: 700; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }

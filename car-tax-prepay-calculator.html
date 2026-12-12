@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="naver-site-verification" content="d2e6b04ed37494d5fddce6d8cfc94533dc89ef83" />
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MEV1RL0FN4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MEV1RL0FN4');
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>자동차세 연납 계산기 2027, 1월에 내면 얼마 덜 내나 (배기량·차령 반영) | CarPrism</title>
+<meta name="description" content="2027년 자동차세 연납 계산기. 배기량과 최초 등록 연월을 넣으면 차령 경감과 지방교육세를 반영한 1년 세액, 1월·3월·6월·9월 연납 시 공제액을 계산한다. 1월 연납은 1월 16일~2월 1일, 연세액의 약 4.58% 공제.">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://carprism.tmhub.co.kr/car-tax-prepay-calculator.html">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7327562206502398"
+     crossorigin="anonymous"></script>
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="자동차세 연납 계산기 2027, 1월에 내면 얼마 덜 내나 | CarPrism">
+<meta property="og:description" content="배기량과 최초 등록 연월로 2027년 자동차세와 1월·3월·6월·9월 연납 공제액을 계산한다. 계산은 브라우저 안에서만 이뤄진다.">
+<meta property="og:url" content="https://carprism.tmhub.co.kr/car-tax-prepay-calculator.html">
+<meta property="og:site_name" content="CarPrism">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/article.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://carprism.tmhub.co.kr/" },
+    { "@type": "ListItem", "position": 2, "name": "생활정보", "item": "https://carprism.tmhub.co.kr/life.html" },
+    { "@type": "ListItem", "position": 3, "name": "자동차세 연납 계산기", "item": "https://carprism.tmhub.co.kr/car-tax-prepay-calculator.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "자동차세 연납 계산기",
+  "url": "https://carprism.tmhub.co.kr/car-tax-prepay-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "publisher": { "@type": "Organization", "name": "CarPrism" }
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="CarPrism RSS" href="https://carprism.tmhub.co.kr/feed.xml">
+
+<style>
+  .calc-card { background: #f7f9fc; border: 1px solid #dfe5ee; border-radius: 12px; padding: 24px; margin: 24px 0; }
+  .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .calc-field label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+  .calc-field input, .calc-field select { width: 100%; padding: 10px 12px; font-size: 16px; border: 1px solid #c9d2df; border-radius: 8px; background: #fff; font-family: inherit; box-sizing: border-box; }
+  .calc-field small { display: block; margin-top: 6px; color: #5b6676; font-size: 12.5px; line-height: 1.5; }
+  .calc-actions { margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .calc-btn { padding: 12px 22px; font-size: 16px; font-weight: 700; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; cursor: pointer; font-family: inherit; }
+  .calc-btn.secondary { background: #e8edf5; color: #1f2937; }
+  .calc-result { margin-top: 24px; display: none; }
+  .calc-result.show { display: block; }
+  .calc-big { font-size: 22px; font-weight: 800; line-height: 1.5; margin: 0 0 10px; }
+  .calc-error { color: #b91c1c; font-weight: 700; margin-top: 14px; display: none; }
+  .calc-status { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+  .st-before { background: #e0ecff; color: #1e40af; }
+  .st-in { background: #dcfce7; color: #166534; }
+  .st-after { background: #fee2e2; color: #991b1b; }
+  @media (max-width: 600px) { .calc-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" role="banner">
+  <div class="header-inner wrap">
+    <a href="index.html" class="logo" aria-label="CarPrism 홈">
+      <span class="logo-icon">C</span>
+      <span class="logo-text">CAR<em>PRISM</em></span>
+    </a>
+    <nav class="main-nav" aria-label="주요 메뉴">
+      <a href="index.html" class="nav-link" id="nav-home">홈</a>
+      <a href="electric.html" class="nav-link" id="nav-electric">전기차</a>
+      <a href="news.html" class="nav-link" id="nav-news">자동차 뉴스</a>
+      <a href="reviews.html" class="nav-link" id="nav-review">리뷰</a>
+      <a href="domestic.html" class="nav-link" id="nav-domestic">국산차</a>
+      <a href="import.html" class="nav-link" id="nav-import">수입차</a>
+      <a href="travel.html" class="nav-link" id="nav-travel">국내여행</a>
+      <a href="life.html" class="nav-link" id="nav-life">생활정보</a>
+    </nav>
+    <button class="search-btn" id="searchBtn" aria-label="검색">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </button>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="모바일 메뉴">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴">
+  <a href="index.html" class="nav-link">홈</a>
+  <a href="electric.html" class="nav-link">전기차</a>
+  <a href="news.html" class="nav-link">자동차 뉴스</a>
+  <a href="reviews.html" class="nav-link">리뷰</a>
+  <a href="domestic.html" class="nav-link">국산차</a>
+  <a href="import.html" class="nav-link">수입차</a>
+  <a href="travel.html" class="nav-link">국내여행</a>
+  <a href="life.html" class="nav-link">생활정보</a>
+</nav>
+
+<!-- ===== MAIN ===== -->
+<main>
+  <div class="wrap" style="max-width: 800px; margin: 0 auto; padding: 48px 24px 80px;">
+
+    <nav class="breadcrumb reveal" aria-label="현재 위치" style="margin-bottom: 24px;">
+      <a href="index.html">홈</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="life.html">생활정보</a>
+      <span class="breadcrumb-sep">›</span>
+      <span class="breadcrumb-current">자동차세 연납 계산기</span>
+    </nav>
+
+    <h1 style="font-size: 32px; font-weight: 800; margin-bottom: 16px;">자동차세 연납 계산기 (2027년)</h1>
+    <p style="color:#4b5563; line-height:1.7; margin-bottom: 8px;">2027년 자동차세를 1월에 한 번에 내면 연세액의 약 4.58%를 덜 낸다. 1월 연납 신청·납부 기간은 1월 16일(토)부터이고, 31일이 일요일이라 마감은 2월 1일(월)이다. 아래에 배기량과 최초 등록 연월을 넣으면 차령 경감과 지방교육세까지 반영한 1년 세액과 달별 연납 공제액을 계산한다.</p>
+
+    <div class="calc-card" role="form" aria-label="자동차세 연납 계산">
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="ctype">차종 (비영업용 승용)</label>
+          <select id="ctype">
+            <option value="cc">휘발유·경유·LPG·하이브리드</option>
+            <option value="ev">전기차·수소차</option>
+          </select>
+          <small>하이브리드는 엔진 배기량으로 계산한다. 계산은 이 브라우저 안에서만 이뤄지며 저장하지 않는다.</small>
+        </div>
+        <div class="calc-field">
+          <label for="taxYear">과세 연도</label>
+          <select id="taxYear">
+            <option value="2027" selected>2027년</option>
+            <option value="2026">2026년</option>
+          </select>
+          <small>연납하려는 해. 1월 연납은 그해 1월에 낸다.</small>
+        </div>
+        <div class="calc-field" id="ccField">
+          <label for="cc">배기량 (cc)</label>
+          <input type="number" id="cc" inputmode="numeric" min="50" max="10000" placeholder="예: 1999">
+          <small>자동차등록증의 '배기량' 칸 숫자. 2,000cc급은 보통 1,998~1,999cc다.</small>
+        </div>
+        <div class="calc-field" id="regField">
+          <label for="regYear">최초 등록 연월</label>
+          <div style="display:flex; gap:8px;">
+            <input type="number" id="regYear" inputmode="numeric" min="1980" max="2027" placeholder="예: 2022" style="flex:1.4;">
+            <select id="regMonth" style="flex:1;">
+              <option value="1">1월</option><option value="2">2월</option><option value="3">3월</option>
+              <option value="4">4월</option><option value="5">5월</option><option value="6">6월</option>
+              <option value="7">7월</option><option value="8">8월</option><option value="9">9월</option>
+              <option value="10">10월</option><option value="11">11월</option><option value="12">12월</option>
+            </select>
+          </div>
+          <small>중고차도 내가 산 날이 아니라 처음 신규 등록한 날 기준이다. 제작 이듬해에 처음 등록한 재고차는 제작연도 12월로 넣는다.</small>
+        </div>
+      </div>
+      <div class="calc-actions">
+        <button type="button" class="calc-btn" id="calcBtn">연납 할인액 계산하기</button>
+        <button type="button" class="calc-btn secondary" id="resetBtn">초기화</button>
+      </div>
+      <p class="calc-error" id="calcError" role="alert"></p>
+
+      <div class="calc-result" id="calcResult" aria-live="polite">
+        <p class="calc-big" id="resMain"></p>
+        <p id="resSub" style="line-height:1.7; margin:0 0 14px;"></p>
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <caption>연납하지 않을 때 1년 세액</caption>
+            <tbody id="resTable"></tbody>
+          </table>
+        </div>
+        <div class="spec-table-wrap" style="margin-top:16px;">
+          <table class="spec-table">
+            <caption>달별 연납 공제액 (지방교육세 포함)</caption>
+            <thead><tr><th>연납 달</th><th>신청·납부 기간</th><th>공제 계산</th><th>덜 내는 금액</th><th>연납 시 납부액</th></tr></thead>
+            <tbody id="planBody"></tbody>
+          </table>
+        </div>
+        <p style="font-size:13px; color:#5b6676; line-height:1.6; margin-top:10px;">10원 미만은 버렸다. 실제 고지액은 지자체 조례와 원 단위 처리에 따라 수십 원 다를 수 있으니 위택스 조회 금액으로 확인한다. 마감일은 주말만 반영했고 공휴일은 반영하지 않았다.</p>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2 id="answer">2027년 자동차세 연납 핵심</h2>
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <caption>2027년 연납 달별 기간과 공제율 (현행 시행령 이자율 5% 기준)</caption>
+          <thead><tr><th>연납 달</th><th>신청·납부 기간</th><th>공제 계산식</th><th>연세액 대비</th></tr></thead>
+          <tbody>
+            <tr><td>1월</td><td>1월 16일~2월 1일(월)</td><td>연세액 × 334/365 × 5%</td><td>약 4.58%</td></tr>
+            <tr><td>3월</td><td>3월 16일~31일</td><td>연세액 × 275/365 × 5%</td><td>약 3.77%</td></tr>
+            <tr><td>6월</td><td>6월 16일~30일</td><td>2기분 세액 × 5%</td><td>약 2.5%</td></tr>
+            <tr><td>9월</td><td>9월 16일~30일</td><td>2기분 세액 × 92/184 × 5%</td><td>약 1.25%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>5%가 아니라 약 4.58%인 이유:</strong> 5%는 미리 내는 기간(1월 연납이면 2월 1일~12월 31일, 334일)에만 붙는 이자율이다(지방세법 제128조 제3항, 시행령 제125조 제6항).</li>
+        <li><strong>지방교육세도 같이 준다:</strong> 지방교육세는 공제 뒤 자동차세의 30%로 다시 계산하므로 같은 비율만큼 줄어든다.</li>
+        <li><strong>신청:</strong> 위택스(wetax.go.kr)·스마트위택스 앱, 서울은 ETAX·STAX, 또는 관할 시·구청 세무부서. 지난해 연납했다면 1월에 연납 납부서가 다시 발송된다. 납부서를 받아도 기간 안에 내지 않으면 연납이 적용되지 않고 6월·12월 정기분으로 넘어간다.</li>
+        <li><strong>연납 뒤 차를 팔거나 폐차하면:</strong> 소유 기간 몫만 남기고 나머지를 돌려받는다.</li>
+      </ul>
+
+      <h2 id="rule">이 계산기가 쓰는 규칙</h2>
+      <ul>
+        <li><strong>세율:</strong> 비영업용 승용차 cc당 1,000cc 이하 80원, 1,600cc 이하 140원, 1,600cc 초과 200원(지방세법 제127조 제1항 제1호).</li>
+        <li><strong>차령 경감:</strong> 차령 3년차부터 기분마다 5%씩, 12년차 이상은 50%로 고정(같은 항 제2호).</li>
+        <li><strong>차령 계산:</strong> 최초 등록이 1~6월이면 '과세연도 − 등록연도 + 1'. 7~12월이면 6월분은 '과세연도 − 등록연도', 12월분은 여기에 1을 더한다(지방세법 시행령 제122조 제2항). 그래서 하반기 등록차는 6월과 12월 고지액이 다를 수 있다.</li>
+        <li><strong>전기·수소차:</strong> 배기량이 없어 비영업용 연 10만 원 정액이고 차령 경감이 없다. 지방교육세를 더하면 13만 원이다.</li>
+      </ul>
+
+      <h2 id="examples">계산 예시 (2027년 1월 연납)</h2>
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <caption>지방교육세 포함, 10원 미만 버림</caption>
+          <thead><tr><th>차량</th><th>1년 고지액</th><th>1월 연납 시 덜 내는 금액</th></tr></thead>
+          <tbody>
+            <tr><td>1,999cc, 2026년 등록(차령 2년)</td><td>519,740원</td><td>약 23,770원</td></tr>
+            <tr><td>1,999cc, 2024년 6월 등록(차령 4년, 10% 경감)</td><td>467,760원</td><td>약 21,400원</td></tr>
+            <tr><td>1,598cc, 2026년 등록</td><td>290,830원</td><td>약 13,300원</td></tr>
+            <tr><td>전기차</td><td>130,000원</td><td>약 5,940원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>규칙과 사례를 더 자세히 보려면 <a href="articles/vehicle-tax-annual-prepayment-discount-guide.html">자동차세 연납 할인 가이드</a>, 배기량·차령별 세액 구조는 <a href="articles/car-tax-engine-displacement-age-reduction-calculation-guide-2026.html">자동차세 배기량·차령 경감 계산 정리</a>를 참고할 수 있다. 다른 계산기: <a href="license-renewal-calculator.html">운전면허 갱신 기간 계산기</a>.</p>
+
+      <h2 id="limits">알아둘 한계</h2>
+      <ul>
+        <li>참고용 계산이다. 공제율 5%는 2026년 12월 12일 기준 현행 지방세법 시행령 값이며, 시행령이 바뀌면 달라진다. 1월에 내기 전 <a class="inline-link-btn" href="https://www.wetax.go.kr" target="_blank" rel="noopener">위택스 바로가기</a>에서 실제 공제액을 확인한다.</li>
+        <li>비영업용 승용차만 계산한다. 영업용, 승합·화물차, 경차 감면이나 장애인·국가유공자 면제처럼 따로 정한 경우는 반영하지 않았다.</li>
+        <li>지자체는 조례로 표준세율을 조정할 수 있어 고지액이 다를 수 있다.</li>
+        <li>연세액 10만 원 이하인 차(전기차, 1,000cc 이하 일부 경차)는 보통 6월에 1년 치가 한 번에 고지된다.</li>
+      </ul>
+    </div>
+
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner wrap">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo">
+        <span class="footer-logo-icon">C</span>
+        <span class="footer-logo-text">CAR<em>PRISM</em></span>
+      </a>
+      <p class="footer-desc">카프리즘은 국내외 자동차 소식과 가격·제원 비교, 드라이브·국내여행 코스, 운전 생활 정보를 공식 자료를 바탕으로 정리하는 자동차 라이프 매체입니다.</p>
+    </div>
+    <div>
+      <h3 class="footer-col-title">카테고리</h3>
+      <ul class="footer-links">
+        <li><a href="electric.html">전기차</a></li>
+        <li><a href="news.html">자동차 뉴스</a></li>
+        <li><a href="reviews.html">리뷰</a></li>
+        <li><a href="domestic.html">국산차</a></li>
+        <li><a href="import.html">수입차</a></li>
+        <li><a href="travel.html">국내여행</a></li>
+        <li><a href="life.html">생활정보</a></li>
+        <li><a href="archive.html">전체 기사</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="footer-col-title">사이트 정보</h3>
+      <ul class="footer-links">
+        <li><a href="about.html">소개</a></li>
+        <li><a href="editorial.html">편집 지침</a></li>
+        <li><a href="about.html#contact">광고 문의</a></li>
+        <li><a href="about.html#contact">기사제보</a></li>
+        <li><a href="privacy.html">개인정보처리방침</a></li>
+        <li><a href="terms.html">이용약관</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom wrap">
+    <p>© 2026 CarPrism. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/car-tax-prepay-calc.js"></script>
+</body>
+</html>

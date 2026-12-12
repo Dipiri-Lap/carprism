@@ -83,6 +83,14 @@ function build(spec) {
       }
     }
   }
+  // 브레드크럼 카테고리 링크는 섹션 이름으로 고정한다(2026-12-12). 예전에는 sectionHref 를 스펙에서 받아
+  // 국내여행→domestic.html, 생활정보→news.html 처럼 어긋난 글이 99편 있었다.
+  const SECTION_HREF = { '국내여행': 'travel.html', '생활정보': 'life.html', '전기차': 'electric.html', '국산차': 'domestic.html',
+    '수입차': 'import.html', '리뷰': 'reviews.html', '자동차 뉴스': 'news.html', '뉴스': 'news.html' };
+  if (SECTION_HREF[spec.sectionName] && spec.sectionHref !== SECTION_HREF[spec.sectionName]) {
+    console.warn(`  ⚠ [${spec.slug}] sectionHref ${spec.sectionHref} → ${SECTION_HREF[spec.sectionName]} (섹션 이름 기준으로 보정)`);
+    spec.sectionHref = SECTION_HREF[spec.sectionName];
+  }
   const iso = `${spec.date}T${spec.time}+09:00`;
   const tags = spec.tags;
   const mins = spec.readMinutes || readMinutes(spec.body);

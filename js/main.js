@@ -707,15 +707,20 @@ if (mobileMenuBtn && mobileNav) {
     a.setAttribute('data-rel', rel);
     a.innerHTML = `
       <span class="related-mid-thumb"><img src="${IMG_BASE}${item.image}" alt="${escapeAttr(item.title)}" loading="lazy"></span>
-      <span class="related-mid-text"><span class="related-mid-label">${label}</span><span class="related-mid-title">${item.title}</span></span>`;
+      <span class="related-mid-text">${label ? `<span class="related-mid-label">${label}</span>` : ''}<span class="related-mid-title">${item.title}</span></span>`;
     return a;
   }
+  // early: 첫 섹션 앞에 1~3위 3개를 묶어서 보여 준다(예전에는 1개). 대부분 독자가 이 지점까지는 내려온다.
   if (sections.length >= 1 && ranked[0]) {
-    sections[0].parentNode.insertBefore(makeMid(ranked[0], 'early', '이어 읽기'), sections[0]);
+    const box = document.createElement('div');
+    box.className = 'related-early';
+    box.innerHTML = '<p class="related-early-title">이어 읽기</p>';
+    ranked.slice(0, 3).forEach((item) => box.appendChild(makeMid(item, 'early', '')));
+    sections[0].parentNode.insertBefore(box, sections[0]);
   }
-  if (sections.length >= 5 && ranked[1]) {
+  if (sections.length >= 5 && ranked[3]) {
     const target = sections[Math.floor(sections.length * 0.55)];
-    target.parentNode.insertBefore(makeMid(ranked[1], 'mid', '함께 읽기'), target);
+    target.parentNode.insertBefore(makeMid(ranked[3], 'mid', '함께 읽기'), target);
   }
 
   document.addEventListener('click', (e) => {
@@ -777,4 +782,106 @@ if (mobileMenuBtn && mobileNav) {
   fallbackToCards();
   window.addEventListener('load', fallbackToCards);
   if (narrow.addEventListener) narrow.addEventListener('change', fallbackToCards);
+})();
+
+
+/* 본문 광고 자리 보강 (2026-12-12)
+   기존 기사 2,500여 편을 다시 빌드하지 않고 런타임에 광고 자리를 더한다.
+   - 첫 광고: 도입 문단 2개 뒤(첫 섹션 앞). 그 자리가 관련 기사 카드나 다른 광고와 바로 붙으면 첫 섹션 끝으로 미룬다.
+     이미 도입부나 첫 섹션 안에 광고가 있는 기사는 건드리지 않는다.
+   - 긴 글: 광고 없이 섹션 3개가 이어지면 다음 섹션 앞에 하나 넣는다. 본문 디스플레이 광고는 최대 5개.
+   - 광고가 관련 기사 카드·CTA 박스와 맞붙지 않게 한다(콘텐츠로 오인되지 않도록, 애드센스 배치 정책).
+   - 채워지지 않은 광고(data-ad-status="unfilled")는 CSS에서 자리를 접는다. */
+(function () {
+  const article = document.querySelector('.article-main[data-slug]');
+  const body = article && article.querySelector('.article-body');
+  if (!body) return;
+
+  const AD_CLIENT = 'ca-pub-7327562206502398';
+  const AD_SLOT = '7157835634';
+  const MAX_DISPLAY = 5;
+  const GAP = 3;
+
+  const isAd = (el) => !!el && el.matches('ins.adsbygoogle, .ad-slot');
+  const isLinkBlock = (el) => !!el && el.matches('.related-mid, .related-early, .cta-box, .related-inline, .hub-link');
+  const kids = () => Array.from(body.children).filter((el) => el.tagName !== 'SCRIPT');
+  const prevEl = (el) => { let p = el.previousElementSibling; while (p && p.tagName === 'SCRIPT') p = p.previousElementSibling; return p; };
+  const canPlaceBefore = (ref) => {
+    if (!ref) return false;
+    const prev = prevEl(ref);
+    return !isAd(ref) && !isLinkBlock(ref) && !isAd(prev) && !isLinkBlock(prev);
+  };
+
+  let count = body.querySelectorAll('ins.adsbygoogle:not([data-ad-format="autorelaxed"])').length;
+  function place(ref) {
+    const wrap = document.createElement('div');
+    wrap.className = 'ad-slot';
+    wrap.innerHTML = `<ins class="adsbygoogle" style="display:block" data-ad-client="${AD_CLIENT}" data-ad-slot="${AD_SLOT}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
+    ref.parentNode.insertBefore(wrap, ref);
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) { /* 광고 차단 등 */ }
+    count++;
+  }
+
+  const list = kids();
+  const h2s = list.filter((el) => el.tagName === 'H2');
+  if (!h2s.length) return;
+
+  /* 1) 첫 광고 */
+  const firstIdx = list.indexOf(h2s[0]);
+  const secondIdx = h2s[1] ? list.indexOf(h2s[1]) : list.length;
+  const hasEarlyAd = list.slice(0, secondIdx).some(isAd);
+  if (!hasEarlyAd && count < MAX_DISPLAY) {
+    const introPs = list.slice(0, firstIdx).filter((el) => el.tagName === 'P' && el.textContent.trim().length > 40);
+    const anchor = introPs[1] || introPs[0];
+    let ref = anchor ? anchor.nextElementSibling : null;
+    while (ref && ref.tagName === 'SCRIPT') ref = ref.nextElementSibling;
+    if (ref && canPlaceBefore(ref)) place(ref);
+    else if (h2s[1] && canPlaceBefore(h2s[1])) place(h2s[1]);
+  }
+
+  /* 2) 긴 글 광고 간격 */
+  let since = 0;
+  for (const el of kids()) {
+    if (isAd(el)) { since = 0; continue; }
+    if (el.tagName !== 'H2') continue;
+    if (since >= GAP && count < MAX_DISPLAY && canPlaceBefore(el)) { place(el); since = 0; }
+    since++;
+  }
+})();
+
+
+/* GA4 이벤트 (2026-12-12)
+   - article_scroll: 기사 본문(.article-body)의 50%·90% 지점까지 읽었을 때 한 번씩
+   - share: 공유 버튼 클릭(method: kakao / twitter / copy)
+   - tool_use: 계산기 페이지에서 계산 버튼을 눌렀을 때
+   관련 기사 클릭은 위 관련 기사 블록의 select_content(content_type: related_*)로 이미 보낸다.
+   GA4 관리 화면에서 select_content, tool_use 를 '주요 이벤트'로 표시하면 된다. */
+(function () {
+  const send = (name, params) => { if (typeof gtag === 'function') gtag('event', name, params); };
+  const article = document.querySelector('.article-main[data-slug]');
+  const slug = article ? article.getAttribute('data-slug') : location.pathname;
+
+  const body = article && article.querySelector('.article-body');
+  if (body) {
+    const marks = [50, 90];
+    const sent = new Set();
+    const onScroll = () => {
+      const r = body.getBoundingClientRect();
+      if (r.height <= 0) return;
+      const pct = ((window.innerHeight - r.top) / r.height) * 100;
+      marks.forEach((m) => {
+        if (pct >= m && !sent.has(m)) { sent.add(m); send('article_scroll', { percent: m, item_id: slug }); }
+      });
+      if (sent.size === marks.length) window.removeEventListener('scroll', onScroll);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
+  document.addEventListener('click', (e) => {
+    const t = e.target.closest ? e.target : null;
+    if (!t) return;
+    const share = t.closest('#share-kakao, #share-twitter, #share-copy');
+    if (share) send('share', { method: share.id.replace('share-', ''), item_id: slug });
+    if (t.closest('#calcBtn')) send('tool_use', { tool: location.pathname.replace(/^\/|\.html$/g, '') });
+  });
 })();
