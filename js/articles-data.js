@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "kia-50-million-won-flagship-sedan-k8-k9-price-check-2026",
+    title: "5천만 원대 기아 최고급 세단 K9, 정가는 6,034만 원… 9월 생산분 500만 원 빼면 5,534만 원",
+    date: "2026-12-13",
+    image: "kk13_k9_night_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["기아K9", "K9가격", "K9할인", "기아K8", "대형세단"],
+    badge: "PRICE CHECK",
+    badgeClass: "cat-hyundai",
+    source: "카프리즘 취재",
+    desc: "기아 K9은 3.8 플래티넘 6,034만 원부터다. 2026년 9월 생산분 혜택 500만 원을 빼면 5,534만 원이 된다. 트림별 할인 적용가, K8 최상위 트림과의 차이, 자동차세와 계약 전 확인 항목을 공식 자료로 계산했다."
+  },
+  {
+    slug: "lexus-nx350h-korea-price-trim-vs-es-hybrid-comparison-2026",
+    title: "렉서스 NX 350h 7,713만 원 vs ES 350h 8,080만 원… \"AWD끼리 연비는 4km/L 벌어진다\"",
+    date: "2026-12-13",
+    image: "nx13_nx_front_gray.webp",
+    categories: ["import", "news"],
+    tags: ["렉서스NX350h", "NX350h가격", "렉서스ES350h", "ES300h", "렉서스하이브리드"],
+    badge: "NEW CAR",
+    badgeClass: "cat-gold",
+    source: "렉서스코리아 NX 350h·NX 450h+·ES 350h 모델 페이지와 보증 안내, 지디넷코리아, 모터매거진, 카미유(다음뉴스), 카프리즘 계산",
+    desc: "렉서스 NX 350h 국내 가격(프리미엄 6,783만 원 보도 기준, 럭셔리 7,713만 원)과 신형 ES 350h(7,290만~8,080만 원)를 크기, 출력, 공인 연비, 구동, 자동차세, 보증 조건까지 비교했다. ES 300h는 이제 ES 350h다."
+  },
+  {
+    slug: "maserati-levante-discontinued-successor-used-buying-check-2026",
+    title: "마세라티 르반떼 단종, 2028년 돌아온다는데… \"중고로 살 땐 뭘 보나\" 국내 리콜 이력 확인법",
+    date: "2026-12-13",
+    image: "lv13_trofeo_rear.webp",
+    categories: ["import", "news"],
+    tags: ["마세라티", "르반떼", "마세라티르반떼", "르반떼중고", "르반떼단종"],
+    badge: "수입차",
+    badgeClass: "cat-sales",
+    source: "NHTSA 리콜 보고서, 자동차리콜센터, 정책브리핑, 파이낸셜뉴스, 디지털데일리, 오토트리뷴",
+    desc: "마세라티 르반떼는 2024년 3월 생산이 끝났고 2028년 신형 계획이 발표됐다. 후속 정보의 확인 범위, 2017~2022년 확인한 국내 리콜 발표 6번, 미국 후방카메라 리콜, 차대번호 조회와 보증 확인 순서를 정리했다."
+  },
+  {
     slug: "ulsan-taehwagang-rook-murmuration-winter-viewing-guide-2026",
     title: "울산 태화강 떼까마귀 군무 시간·장소·주차, 13시 30분 무료 철새버스만 타면 해 질 녘 군무까지 볼까?",
     date: "2026-12-12",
@@ -419,7 +455,7 @@ window.ARTICLES_DATA = [
     badge: "PROMOTION",
     badgeClass: "cat-sales",
     source: "현대자동차 공식 이벤트·가격표·카탈로그, 현대차그룹 뉴스룸(2026년 12월 8일 확인) · 인증 제원·타깃 조건은 오토트리뷴·오토헤럴드 보도 · 계산은 카프리즘",
-    desc: "현행 싼타페 재고의 조건 없는 할인은 100만 원, 즉시 출고면 최대 200만 원이다. 450만·400만 원 총액의 구성, 더 뉴 싼타페 인증 제원(278마력·80kg 증가, 보도), 공개 일정을 비교했다."
+    desc: "현행 싼타페 재고의 조건 없는 할인은 100만 원, 즉시 출고면 최대 200만 원이다. 450만·400만 원 총액의 구성, 더 뉴 싼타페 인증 제원(278마력·80kg 증가, 보도), 디자인 공개 내용을 정리했다."
   },
   {
     slug: "mercedes-trailwagen-trademark-filing-little-g-class-name-2026",
