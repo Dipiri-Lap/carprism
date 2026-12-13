@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "korea-car-price-per-kg-curb-weight-ranking-2026",
+    title: "국산차 1kg당 가격 순위, 134만 원 비싼 레이가 모닝보다 kg당 싼 이유는? (카프리즘 계산)",
+    date: "2026-12-13",
+    image: "bnft25_ray_gas_street.webp",
+    categories: ["domestic", "news"],
+    tags: ["1kg당가격", "자동차kg당가격", "공차중량", "국산차가격순위", "레이"],
+    badge: "BUYING GUIDE",
+    badgeClass: "cat-sales",
+    source: "현대차·기아·르노코리아·쉐보레 공식 가격표·카탈로그, 캐스퍼 공식 페이지(2026-12-13 확인), 카프리즘 계산",
+    desc: "제네시스·KGM을 뺀 국산 신차 36종의 시작가를 공차중량으로 나눴다. 레이 14,332원, 모닝 14,574원, 베뉴 16,898원이 가장 낮고 K9은 31,264원이다."
+  },
+  {
+    slug: "korea-car-price-per-pyeong-footprint-ranking-2026",
+    title: "국산차 평당가 순위, 모닝 819만 원인데 아이오닉 9은 2346만 원? 제네시스·KGM 뺀 33종 (카프리즘 계산)",
+    date: "2026-12-13",
+    image: "bnft25c_morning_rear.webp",
+    categories: ["domestic", "news"],
+    tags: ["자동차평당가", "국산차평당가", "국산차가격순위", "전장전폭", "모닝"],
+    badge: "BUYING GUIDE",
+    badgeClass: "cat-sales",
+    source: "현대차·기아·르노코리아·쉐보레 공식 가격표·카탈로그, 캐스퍼 공식 페이지(2026-12-13 확인), 카프리즘 계산",
+    desc: "제네시스·KGM을 뺀 국산 신차 33종의 시작가를 전장×전폭 바닥면적(평)으로 나눴다. 모닝 819만 원, 트랙스 877만 원, 레이 896만 원이 가장 낮고 아이오닉 9은 2,346만 원이다."
+  },
+  {
+    slug: "hyundai-kia-overseas-only-models-not-sold-in-korea-2026",
+    title: "현대·기아 해외 전용 7종, 텔루라이드·크레타… \"한국 차인데 왜 국내에선 못 사나\"",
+    date: "2026-12-13",
+    image: "laas14_telluride_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["해외전용모델", "현대기아", "텔루라이드", "싼타크루즈", "크레타"],
+    badge: "국산차",
+    badgeClass: "cat-hyundai",
+    source: "기아·현대차 미국·영국·인도 공식 홈페이지, 기아 국내·글로벌 홈페이지, 현대차그룹 뉴스룸, 현대차 유럽 뉴스룸, ECB, SBS Biz, 데일리안, 아시아경제, 이코노미스트, 다나와 자동차, Motor1",
+    desc: "텔루라이드, 싼타크루즈, K4, 스토닉, i20, 크레타, 쏘넷. 국내에서 신차로 팔지 않는 현대·기아 7종의 판매국 공식 시작가를 현지 통화와 원화 환산(카프리즘 계산)으로 비교하고, 국내 미판매 이유가 어디까지 확인되는지 정리했다."
+  },
+  {
     slug: "kia-50-million-won-flagship-sedan-k8-k9-price-check-2026",
     title: "5천만 원대 기아 최고급 세단 K9, 정가는 6,034만 원… 9월 생산분 500만 원 빼면 5,534만 원",
     date: "2026-12-13",
