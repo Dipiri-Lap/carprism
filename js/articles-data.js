@@ -2,6 +2,102 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "hampyeong-haesujjim-hot-stone-seawater-winter-guide-2026",
+    title: "함평 해수찜 요금·운영시간·예약·주차, 80℃까지 오르는 바닷물에 처음부터 몸을 담그면 안 되는 이유",
+    date: "2026-12-14",
+    image: "hsj14_rainbow_bridge.webp",
+    categories: ["travel"],
+    tags: ["함평", "해수찜", "함평해수찜", "돌머리해수찜치유센터", "돌머리해수욕장"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "함평군 / 한국관광공사 / 질병관리청 / 운영자 안내",
+    desc: "함평 해수찜은 달군 돌로 바닷물을 데우는 전통 찜질이다. 돌머리해수찜치유센터 요금·운영시간·예약·주차를 자료별로 대조하고 화상·지병 주의점과 인근 코스를 정리했다."
+  },
+  {
+    slug: "bonghwa-buncheon-santa-village-winter-train-parking-guide-2026",
+    title: "봉화 분천 산타마을 12월 19일 개장·열차·주차·요금, 차가 나을까 기차가 나을까? 화·수는 협곡열차 쉰다",
+    date: "2026-12-14",
+    image: "bun14_arch_bridge.webp",
+    categories: ["travel"],
+    tags: ["분천산타마을", "분천역", "봉화여행", "백두대간협곡열차", "V트레인"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "봉화축제관광재단 / 한국관광공사 대한민국 구석구석·TourAPI / 언론 보도",
+    desc: "봉화 분천 산타마을의 2026~2027 겨울 시즌(12월 19일~2027년 2월 14일)과 행사기간, 자동차 경로, 백두대간협곡열차 시간표·운행 요일, 주차, 직전 시즌 체험 요금을 확인된 것과 나눠 정리했다."
+  },
+  {
+    slug: "hongseong-namdanghang-saejogae-ark-shell-season-guide-2026",
+    title: "홍성 남당항 새조개 제철·시세·축제 일정, 직전 시즌 1kg 포장값(껍데기 제외) 9만→12만원",
+    date: "2026-12-14",
+    image: "sjg14_saejogae-hand.webp",
+    categories: ["travel"],
+    tags: ["홍성", "남당항", "새조개", "새조개축제", "천수만"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "홍성군 문화관광 / 충남관광 / 식품의약품안전처 / 언론 보도 / 한국관광공사 TourAPI",
+    desc: "홍성 남당항 새조개 제철 시기와 직전 시즌 통일가(껍데기 제외 1kg 포장 9만원에서 12만원), 2027년 축제 일정 확인 상황, 데치는 법과 식품안전 기준, 스카이타워·죽도 배편까지 2026년 12월 기준으로 정리했다."
+  },
+  {
+    slug: "korea-new-car-paid-exterior-color-price-ranking-2026",
+    title: "자동차 유료 외장색 가격 순위, 색 하나에 최대 50만 원? 국산 27종 중 가장 비싼 색은",
+    date: "2026-12-14",
+    image: "col14_ev9_ivory_matte_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["자동차색상가격", "유료외장색", "무광색상", "매트컬러", "색상추가금"],
+    badge: "BUYING GUIDE",
+    badgeClass: "cat-sales",
+    source: "현대차·기아·르노코리아 공식 가격표(2026-12-14 확인), 카프리즘 정리·계산",
+    desc: "현대차·기아·르노코리아 국산 27종의 공식 가격표로 외장색 추가금을 비교했다. 그랑 콜레오스·필랑트 새틴 50만 원, EV9 매트 49만 원, K8 매트 40만 원 순이다."
+  },
+  {
+    slug: "connected-car-service-free-period-fee-after-expiry-guide-2026",
+    title: "블루링크·기아 커넥트 무료 5년 끝나면 원격시동은? 중고차는 못 받는 요금제도 있다",
+    date: "2026-12-14",
+    image: "con14_hero_grandeur_gn7_interior.webp",
+    categories: ["domestic", "news"],
+    tags: ["블루링크", "기아커넥트", "제네시스커넥티드서비스", "원격시동", "커넥티드카요금"],
+    badge: "BUYING GUIDE",
+    badgeClass: "cat-sales",
+    source: "현대자동차·기아·제네시스 공식 안내 및 약관, 르노코리아 안내·가격표, KGM 카탈로그, 카프리즘 계산",
+    desc: "블루링크·기아 커넥트·제네시스 커넥티드 서비스의 무료 기간과 만료 후 월 요금, 멈추는 원격 기능, 중고차 승계와 명의 변경 방법을 제조사 공식 안내로 정리했다. KGM·르노코리아 조건도 비교."
+  },
+  {
+    slug: "mechanical-parking-size-weight-limit-korean-suv-check-2026",
+    title: "기계식 주차장 옛 '중형' 규격이면 국산차 23종 중 17종이 못 들어간다? 캐스퍼도 높이 25mm 초과",
+    date: "2026-12-14",
+    image: "mech14_shenzhen_puzzle.webp",
+    categories: ["domestic", "news"],
+    tags: ["기계식주차장", "기계식주차", "SUV주차", "주차장법", "전고"],
+    badge: "BUYING GUIDE",
+    badgeClass: "cat-sales",
+    source: "국가법령정보센터 주차장법 시행규칙 조문·제·개정문, 현대차·기아 공식 카탈로그 PDF(2026-12-14 확인), 카프리즘 계산",
+    desc: "주차장법 시행규칙의 기계식주차장 상한(종전·현행)에 현대차·기아 국산차 23종 공식 제원을 대조했다. 2026년 3월 31일 전 규정의 중형 시설이면 17종이 초과한다(카프리즘 계산)."
+  },
+  {
+    slug: "bmw-the-new-x5-korea-launch-official-price-trim-increase-2026",
+    title: "BMW 더 뉴 X5 가격 1억 2,070만 원부터, 가솔린은 90만 원인데 디젤 M 스포츠는 310만 원 인상? (보도 기준)",
+    date: "2026-12-14",
+    image: "x514_front_sunset.webp",
+    categories: ["import", "news"],
+    tags: ["BMWX5", "신형X5", "더뉴X5", "X5가격", "BMW코리아"],
+    badge: "NEW CAR",
+    badgeClass: "cat-gold",
+    source: "참고: 오토트리뷴·중앙이코노미뉴스·이코노미스트·아이뉴스24·글로벌이코노믹(2026년 12월), BMW 코리아 사전예약 보도자료, 뉴데일리(2023-07-06)",
+    desc: "12월 2일 국내 출시한 5세대 BMW X5는 6개 트림 1억 2,070만~1억 3,470만 원이다. 직전 모델 대비 90만~310만 원 인상분과 전 모델 기본 사양을 표로 비교했다."
+  },
+  {
+    slug: "genesis-the-new-g90-design-reveal-grille-less-mla-headlamp-2026",
+    title: "제네시스 더 뉴 G90 디자인 공개, \"그릴이 사라졌다\"… 전장 70mm 늘었는데 가격·출시일은?",
+    date: "2026-12-14",
+    image: "g90d14_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["G90", "더뉴G90", "G90부분변경", "G90페이스리프트", "제네시스G90"],
+    badge: "NEW CAR",
+    badgeClass: "cat-genesis",
+    source: "제네시스 뉴스룸 보도자료(2026.12.10 디자인 공개, 2021.12 G90 공개), 제네시스 G90 가격표(2026.11.1)",
+    desc: "제네시스가 12월 10일 공개한 더 뉴 G90의 바뀐 곳을 현행 G90과 비교했다. 그릴 삭제, 윙 페이스 MLA 헤드램프, 전장 70mm 증가, 3-서클 디스플레이와 아직 안 나온 가격·출시일·파워트레인을 정리."
+  },
+  {
     slug: "korea-car-price-per-kg-curb-weight-ranking-2026",
     title: "국산차 1kg당 가격 순위, 134만 원 비싼 레이가 모닝보다 kg당 싼 이유는? (카프리즘 계산)",
     date: "2026-12-13",
