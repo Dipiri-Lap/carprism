@@ -1,0 +1,15 @@
+# Cloudflare 정적 배포(wrangler)에 올릴 파일 허용 목록 — .vercelignore 와 같은 범위를 허용 방식으로 적용
+# 이미지는 R2(img.tmhub.co.kr/carprism/)에서 서빙하므로 파비콘·로고만 포함한다.
+/*
+!/*.html
+!/ads.txt
+!/robots.txt
+!/sitemap.xml
+!/feed.xml
+!/css/
+!/js/
+!/articles/
+!/images/
+/images/*
+!/images/favicon.png
+!/images/logo.png
