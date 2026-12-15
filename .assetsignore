@@ -13,3 +13,6 @@
 /images/*
 !/images/favicon.png
 !/images/logo.png
+# 12/15 발행분(렉서스 RZ 500e, 2027년 1월 자동차 비용 변화)은 R2 업로드 전이라 Worker에서 직접 서빙한다
+!/images/rz15_*.webp
+!/images/cl27_*.webp
