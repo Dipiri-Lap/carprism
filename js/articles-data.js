@@ -2,6 +2,54 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "korea-most-expensive-new-cars-top10-official-price-2026",
+    title: "한국 가장 비싼 신차 TOP8, 1위 6억 7,200만 원은 아반떼 28대 값? (보도 기준·카프리즘 계산)",
+    date: "2026-12-15",
+    image: "luxp14_bentley_gtc_s.webp",
+    categories: ["import", "news"],
+    tags: ["가장비싼신차", "신차최고가", "수입차최고가", "스펙터블랙배지"],
+    badge: "BUYING GUIDE",
+    badgeClass: "cat-sales",
+    source: "포르쉐코리아 공식 사이트(2026-12-15 확인), 지디넷코리아·MTN·오토뷰·위드뉴스·뉴스와이·GQ 코리아·서울신문 보도, 카프리즘 계산",
+    desc: "국내에서 판매 중이고 가격이 확인되는 차종만 모았다. 1위 스펙터 블랙 배지 II 6억 7,200만 원(보도), 8위 카이엔 터보 GT 2억 7,950만 원(공식 사이트)."
+  },
+  {
+    slug: "korea-full-option-vs-import-entry-trim-same-budget-official-price-2026",
+    title: "국산 풀옵션 vs BMW 입문 트림, 팰리세이드 6,146만 원이면 BMW 320i 6,080만 원이 보인다?(카프리즘 계산)",
+    date: "2026-12-15",
+    image: "imp14_hero_ladder.webp",
+    categories: ["news"],
+    tags: ["풀옵션", "수입차입문", "BMW가격표", "그랜저풀옵션", "팰리세이드가격"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "현대차 가격표 PDF(그랜저·팰리세이드·싼타페), 기아 쏘렌토 가격 페이지(2026.11.1 기준), BMW 코리아 2026년 12월 가격표 PDF",
+    desc: "2026년 12월 15일 현대차·기아 공식 가격표로 계산한 국산 풀옵션 4종(싼타페·쏘렌토·그랜저·팰리세이드)과 BMW 코리아 12월 가격표의 입문·하위 모델 가격을 대조하고, 옵션 기준에 따라 결과가 달라지는 한계를 정리했다."
+  },
+  {
+    slug: "korean-cars-export-names-overseas-different-name-table-2026",
+    title: "국산차 수출명 대조표, 아반떼는 ELANTRA·모닝은 Picanto… 같은 차인데 이름이 다른 9건",
+    date: "2026-12-15",
+    image: "exn14_name_table_diagram.webp",
+    categories: ["domestic", "news"],
+    tags: ["수출명", "해외판매명", "아반떼", "엘란트라", "캐스퍼일렉트릭"],
+    badge: "국산차",
+    badgeClass: "cat-hyundai",
+    source: "현대차 월드와이드·유럽·영국 뉴스룸, 현대 트럭&버스 글로벌 사이트, 기아 월드와이드, KGM 글로벌 보도자료, 르노 그룹 보도자료",
+    desc: "국산차 국내명과 해외 판매명을 제조사 공식 해외 사이트·뉴스룸으로 대조했다. 아반떼-ELANTRA, 캐스퍼 일렉트릭-INSTER, 그랜저-AZERA, 모닝-Picanto 등 9건을 표로 정리하고 이름이 다른 이유가 확인되는지 따졌다."
+  },
+  {
+    slug: "hyundai-ioniq5-ioniq6-kia-ev6-e-gmp-three-price-subsidy-compare-2026",
+    title: "아이오닉 5·6·EV6 롱레인지 입문가 304만 원 차이(세제혜택 후), 같은 E-GMP인데 보조금 넣으면 누가 싸나",
+    date: "2026-12-15",
+    image: "china_ev_korea_policy_ev6_front.webp",
+    categories: ["electric", "news"],
+    tags: ["아이오닉5", "아이오닉6", "EV6", "E-GMP", "전기차보조금"],
+    badge: "COMPARISON",
+    badgeClass: "cat-ev",
+    source: "현대차 아이오닉 5 2027·아이오닉 6 가격표(2026.12.1 기준), 기아 EV6 가격표, 서울시, 환경부 공고, 카프리즘 계산",
+    desc: "아이오닉 5·아이오닉 6·EV6의 현행 공식 가격표(PDF)로 세제혜택 전·후 가격, 63.0·84.0kWh 배터리, 복합 주행거리, 국비 보조금 적용가를 한 표로 비교했다. 입문 롱레인지는 EV6가 304만 원 낮고 주행거리는 아이오닉 6가 562km로 가장 길다(카프리즘 계산)."
+  },
+  {
     slug: "korea-2027-jan-1-car-cost-changes-hybrid-excise-ev-acquisition-tax-toll-discount-2026",
     title: "2027년 1월 1일 자동차 세금·통행료 변화, 하이브리드는 1월 반출분부터 최대 106만 원 더 낸다",
     date: "2026-12-15",

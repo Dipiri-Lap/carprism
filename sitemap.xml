@@ -848,7 +848,7 @@
     <image:image>
       <image:loc>https://img.tmhub.co.kr/carprism/ioniq5_2026_front.webp</image:loc>
     </image:image>
-    <lastmod>2026-08-14T22:00:00+09:00</lastmod>
+    <lastmod>2026-12-15T09:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -15980,6 +15980,30 @@
   </url>
   <url>
     <loc>https://carprism.tmhub.co.kr/articles/korea-2027-jan-1-car-cost-changes-hybrid-excise-ev-acquisition-tax-toll-discount-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/hyundai-ioniq5-ioniq6-kia-ev6-e-gmp-three-price-subsidy-compare-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/korean-cars-export-names-overseas-different-name-table-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/korea-full-option-vs-import-entry-trim-same-budget-official-price-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carprism.tmhub.co.kr/articles/korea-most-expensive-new-cars-top10-official-price-2026.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
