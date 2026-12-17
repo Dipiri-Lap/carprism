@@ -2,6 +2,90 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "chuncheon-soyanggang-rime-frost-dawn-viewpoint-parking-icy-road-guide-2026",
+    title: "춘천 소양강 상고대 새벽 조건·전망대 위치, 영하면 무조건 필까?",
+    date: "2026-12-16",
+    image: "ss16_soyang_bridge_winter_town.webp",
+    categories: ["travel"],
+    tags: ["춘천", "소양강", "상고대", "겨울여행", "새벽출사"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "춘천시 / 기상청 / 행정안전부 / 도로교통공단 / 한국관광공사",
+    desc: "춘천 소양강 상고대가 생기는 기상 원리를 기상청 자료로 확인하고, 춘천시 상고대 전망대 주소·주차, 소양5교·3교 관람 시간대, 새벽 결빙 운전 주의점을 정리했다."
+  },
+  {
+    slug: "geoje-maemiseong-typhoon-wall-winter-visit-parking-guide-2026",
+    title: "거제 매미성 입장료·주차·겨울 관람, 태풍 뒤 돌 2만 개로 쌓은 성은 밤에도 볼 수 있을까?",
+    date: "2026-12-16",
+    image: "mm16_beach_wall.webp",
+    categories: ["travel"],
+    tags: ["거제", "매미성", "거제매미성", "복항마을", "거제겨울여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "거제시 / 한국관광공사 / 경남신문·거제신문·부산일보",
+    desc: "거제 매미성이 2003년 태풍 매미 뒤 생긴 경위와 입장료, 주차, 야간 조명, 겨울 방문 주의점, 주변 코스를 거제시 자료와 보도를 구분해 정리했다."
+  },
+  {
+    slug: "buyeo-garimseong-fortress-love-tree-winter-sunset-parking-guide-2026",
+    title: "부여 가림성 사랑나무 겨울 노을·주차, 도보 10분만 믿으면 늦는다? 일몰 17시 19분(계산)",
+    date: "2026-12-16",
+    image: "gr16_sunset_trunk.webp",
+    categories: ["travel"],
+    tags: ["부여", "가림성", "성흥산성", "사랑나무", "겨울노을"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "국가유산포털 / 충청남도 / 한국관광공사 / 한국민족문화대백과사전",
+    desc: "부여 가림성(성흥산성) 사랑나무의 주차장 위치와 도보 시간, 12~1월 일몰 시각 계산, 겨울 진입 주의, 천연기념물 느티나무와 백제 산성 정보를 정리했다."
+  },
+  {
+    slug: "lpg-car-winter-cold-start-lpi-lpdi-propane-ratio-guide-2026",
+    title: "LPG차 겨울 시동 \"안 걸린다\"는 옛말일까… 11~3월 프로판 25~35%, LPi 키 시동은 대기등 꺼지고 2~3초",
+    date: "2026-12-16",
+    image: "fuelsave_gapyeong_sa_lpg.webp",
+    categories: ["life"],
+    tags: ["LPG차", "LPG차겨울시동", "LPi", "LPDi", "부탄프로판비율"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "대한LPG협회, GS칼텍스 품질기준 안내, 현대차·기아 취급설명서, 한국GM 블로그, 국가법령정보센터, 카프리즘 계산",
+    desc: "LPG차 겨울 시동은 정말 문제일까? 믹서·LPi·LPDi 차이, 11~3월 부탄·프로판 비율(프로판 25~35%), 취급설명서의 LPi 시동 순서와 확인되지 않은 속설을 정리했다."
+  },
+  {
+    slug: "car-heater-fuel-consumption-seat-heater-defrost-ptc-hybrid-engine-guide-2026",
+    title: "히터 틀면 기름 더 먹을까? 열선시트는 시간당 약 0.04L 추정, PTC 보조히터는 더 크고 하이브리드는 다르다",
+    date: "2026-12-16",
+    image: "ht16_photo_sonata_climate.webp",
+    categories: ["life"],
+    tags: ["히터연비", "히터기름", "열선시트", "성에제거", "PTC히터"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "현대자동차·기아 취급설명서와 가격표, 미국 에너지부 자료, 한국산학기술학회 논문(2026.12.16 확인), 카프리즘 계산",
+    desc: "히터 틀면 연비가 떨어질까? 엔진 폐열과 송풍, 열선시트, 성에 제거 에어컨, PTC 보조히터, 하이브리드 엔진 재가동까지, 겨울 연비를 가르는 것을 설명서와 공개 자료, 계산으로 나눠 봤다."
+  },
+  {
+    slug: "2026-kncap-results-bmw-ix3-safest-car-same-five-star-score-gap",
+    title: "2026 KNCAP 올해의 안전한 차 BMW iX3… 같은 1등급인데 외부통행자 점수는 14.4%p 갈렸다",
+    date: "2026-12-16",
+    image: "bmw13_ix3_front_white.webp",
+    categories: ["news", "import", "domestic"],
+    tags: ["KNCAP", "자동차안전도평가", "올해의안전한차", "BMWiX3", "기아셀토스"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "국토교통부 2026년 자동차안전도평가 보도자료, 아이뉴스24, 모터그래프",
+    desc: "2026 자동차안전도평가(KNCAP) 결과를 국토교통부 자료로 정리했다. BMW iX3·기아 셀토스·아우디 A6 1등급의 분야별 득점률 차이, 10개 차종 등급표, 전기차 배터리 안전성 점수까지 비교한다."
+  },
+  {
+    slug: "hyundai-the-new-santa-fe-reveal-242ps-hybrid-trim-color-changes-vs-current-2026",
+    title: "더 뉴 싼타페 공개, 242PS·15.6km/ℓ인데 \"값은 아직\"… 현행과 트림·색상·사양 무엇이 달라졌나",
+    date: "2026-12-16",
+    image: "sfm16_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["더뉴싼타페", "싼타페페이스리프트", "싼타페하이브리드", "싼타페XRT", "싼타페트림"],
+    badge: "NEW CAR",
+    badgeClass: "cat-hyundai",
+    source: "현대자동차 더 뉴 싼타페 공개 발표(2026년 12월 16일), 2026년형 싼타페 가격표·카탈로그 · 계산과 대조는 카프리즘",
+    desc: "2026년 12월 16일 공개된 더 뉴 싼타페는 하이브리드 242PS·15.6km/ℓ, 트림 5개, 외장 색상 9종이다. 현행 2026년형 가격표·카탈로그와 달라진 점을 비교했다. 가격은 미공개."
+  },
+  {
     slug: "korea-most-expensive-new-cars-top10-official-price-2026",
     title: "한국 가장 비싼 신차 TOP8, 1위 6억 7,200만 원은 아반떼 28대 값? (보도 기준·카프리즘 계산)",
     date: "2026-12-15",
