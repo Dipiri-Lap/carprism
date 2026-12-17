@@ -2,6 +2,102 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "traffic-fine-unpaid-toll-year-end-check-efine-wetax-hipass-guide-2026",
+    title: "과태료·통행료 조회, 이파인에 없으면 끝? 7만 원 과태료 5년 넘게 밀리면 12만 2,500원",
+    date: "2026-12-17",
+    image: "speedcamtypes_signal_speed_camera_urban.webp",
+    categories: ["life"],
+    tags: ["과태료조회", "이파인", "미납통행료", "주정차과태료", "위택스"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "질서위반행위규제법·시행령, 도로교통법(국가법령정보센터), 정부24, 경찰청, 국토교통부, 한국도로공사, 카프리즘 계산",
+    desc: "교통 과태료 조회는 이파인만으로 끝나지 않는다. 주정차 과태료(위택스), 미납 통행료(hipass), 가산금 3%+월 1.2%, 자진납부 20% 감경 조건, 사칭 문자 확인법까지 연말 점검용으로 정리했다."
+  },
+  {
+    slug: "car-insurance-overpaid-premium-refund-inquiry-military-driver-fraud-surcharge-guide-2026",
+    title: "자동차보험 과납보험료 환급 조회, \"나도 받나?\" 2025년 보험사기 할증만 2,289명이 13.6억 원 돌려받았다",
+    date: "2026-12-17",
+    image: "ins17_expressway_traffic.webp",
+    categories: ["life"],
+    tags: ["자동차보험", "과납보험료", "보험료환급", "보험개발원", "운전경력인정"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "금융감독원 보도자료·파인, 보험개발원, 금융위원회, 상법(국가법령정보센터), 카프리즘 계산",
+    desc: "자동차보험 과납보험료 환급은 보험사기 할증, 군 운전병·법인 운전직 경력 미반영 등 사유가 있어야 한다. 보험개발원 통합조회 순서, 서류, 사칭 문자 주의, 환급이 안 되는 경우까지 공식 자료로 정리했다."
+  },
+  {
+    slug: "used-car-year-end-tax-settlement-credit-card-10percent-deduction-2026",
+    title: "중고차 연말정산 소득공제 2026, 2,000만 원 긁어도 200만 원만? \"0원도 나온다\"",
+    date: "2026-12-17",
+    image: "ye17_usedlot_hawaii.webp",
+    categories: ["life"],
+    tags: ["중고차연말정산", "중고차소득공제", "연말정산", "신용카드소득공제", "현금영수증"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "조세특례제한법 시행령(국가법령정보센터), 국세청·국세상담센터, 정책브리핑, 카프리즘 가정 계산",
+    desc: "중고차 연말정산 소득공제는 2026년에도 구입금액의 10%만 인정. 2,000만 원 중고차의 카드·현금영수증 공제액, 25% 문턱, 홈택스 조회와 누락 때 확인법을 계산표로 정리했다."
+  },
+  {
+    slug: "winter-car-wash-below-zero-door-fuel-filler-mirror-freeze-wipe-manual-guide-2026",
+    title: "겨울 세차 영하 몇 도부터? 설명서 5종 세차 항목에 기준 기온은 없었다… 세차 후 문·주유구 얼기 전 닦을 8곳",
+    date: "2026-12-17",
+    image: "wash17_photo_icy_car_door.webp",
+    categories: ["life"],
+    tags: ["겨울세차", "영하세차", "세차후결빙", "주유구얼음", "차문결빙"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "현대·기아·제네시스 공식 웹 취급설명서, 카프리즘 정리",
+    desc: "겨울 세차 영하 몇 도부터 조심할까? 현대·기아·제네시스 설명서 5종 세차 항목엔 기준 온도가 없었다. 세차 후 물기 닦는 8곳, 문·주유구·충전구가 얼었을 때 대처, 제설제 세척 시점을 정리했다."
+  },
+  {
+    slug: "sokcho-cheoksan-hot-spring-winter-footbath-fee-hours-seorak-guide-2026",
+    title: "속초 척산온천 겨울 요금 11,000원·노천탕 19시 마감, 무료 족욕공원은 지금 열까?",
+    date: "2026-12-17",
+    image: "cs17_ulsanbawi_snow.webp",
+    categories: ["travel"],
+    tags: ["속초", "척산온천", "척산족욕공원", "설악산", "겨울온천"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "척산온천휴양촌 / 속초시 / 설악케이블카 / 한국관광공사",
+    desc: "속초 척산온천휴양촌 요금과 영업시간, 척산온천장 확인 상황, 척산족욕공원 12~2월 휴장, 설악산 설경 뒤 들르는 동선을 2026년 12월 기준으로 정리했다."
+  },
+  {
+    slug: "samcheok-miin-waterfall-closure-winter-tongni-gorge-guide-2026",
+    title: "삼척 미인폭포, 올겨울 가면 못 들어간다? 통제 2027년 12월·운영 목표 2028년 하반기",
+    date: "2026-12-17",
+    image: "mi17_gorge_cliff.webp",
+    categories: ["travel"],
+    tags: ["삼척", "미인폭포", "통리협곡", "도계", "출입통제"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "삼척시 공지·문화관광 / 한국민족문화대백과사전 / MTN / 한국관광공사 TourAPI",
+    desc: "삼척 미인폭포는 탐방로 공사로 출입 통제 중이다. 통제 기한 2027년 12월, 2028년 하반기 운영 목표, 입장료·주차 확인 범위와 통리협곡 지질, 물빛 설명을 정리했다."
+  },
+  {
+    slug: "taean-anmyeonam-floating-pagoda-tide-badasowongil-winter-sunrise-parking-guide-2026",
+    title: "태안 안면암 부상탑 물때·주차·겨울 일출, 옛 부교 대신 놓인 바다소원길, 가기 전 뭘 확인할까?",
+    date: "2026-12-17",
+    image: "am17_tower_blossom.webp",
+    categories: ["travel"],
+    tags: ["태안", "안면암", "부상탑", "바다소원길", "안면도"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "충남 관광 누리집 / 금강일보·투데이충남 / 국립해양조사원 / 한국관광공사 TourAPI",
+    desc: "태안 안면암의 옛 부교는 철거되고 바다소원길이 새로 조성됐다. 부상탑 물때 보는 법, 국립해양조사원 조석예보, 겨울 일출 시각과 방향, 주차·관람시간, 사찰 예절을 정리했다."
+  },
+  {
+    slug: "grandeur-1986-first-generation-price-today-value-cpi-what-car-you-can-buy-2026",
+    title: "각그랜저 가격 1,690만 원, 2025년 물가로는 약 6,484만 원… 그 돈이면 지금 뭘 살까?",
+    date: "2026-12-17",
+    image: "gg17_official_1986.webp",
+    categories: ["domestic"],
+    tags: ["그랜저", "각그랜저", "1세대그랜저", "1986년", "그랜저가격"],
+    badge: "CAR STORY",
+    badgeClass: "cat-hyundai",
+    source: "오토타임즈·오토뷰·국민일보 보도, 통계청 소비자물가 등락률, 최저임금위원회, 현대차·제네시스 가격표",
+    desc: "1986년 1세대 그랜저 출시가 1,690만 원(보도)을 통계청 소비자물가 등락률로 2025년 가치로 환산하면 약 6,484만 원이다. 자료마다 다른 당시 가격, 지금 그 값으로 살 수 있는 차, 최저시급으로 본 부담까지 계산했다."
+  },
+  {
     slug: "chuncheon-soyanggang-rime-frost-dawn-viewpoint-parking-icy-road-guide-2026",
     title: "춘천 소양강 상고대 새벽 조건·전망대 위치, 영하면 무조건 필까?",
     date: "2026-12-16",
@@ -4263,15 +4359,15 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "korea-price-per-horsepower-cheapest-domestic-new-cars-top10-official-2026",
-    title: "마력당 가격 TOP10 현대·기아·제네시스, 1위 아반떼 N 11만 9,857원… 모닝은 44개 중 33위(카프리즘 계산)",
+    title: "마력당 가격 TOP10 국산차, 1위 EV6 GT 12만 213원… 아반떼 N은 5위(카프리즘 계산)",
     date: "2026-11-08",
-    image: "bnmp01_avante_n_rear.webp",
+    image: "czero100_ev6gt_front.webp",
     categories: ["domestic", "news"],
-    tags: ["마력당가격", "국산차마력당가격", "마력당가격순위", "아반떼N", "EV6GT"],
+    tags: ["마력당가격", "국산차마력당가격", "마력당가격순위", "EV6GT", "아반떼N"],
     badge: "BUYING GUIDE",
     badgeClass: "cat-sales",
-    source: "현대자동차 가격표·카탈로그 PDF, 기아 가격표 PDF·제원 페이지, 제네시스 다운로드센터 가격표",
-    desc: "현대차·기아·제네시스 공식 가격표와 제원에서 읽은 44개 구성의 마력당 가격을 계산했다. 1위 아반떼 N 119,857원/PS부터 10위 K8 3.5 134,767원까지와 계산 기준, 읽지 못한 모델을 정리했다."
+    source: "현대자동차·기아·KGM·르노코리아·쉐보레 가격표·카탈로그, 기아 제원 페이지, 제네시스 가격표",
+    desc: "현대·기아·제네시스·KGM·르노코리아·쉐보레 80개 구성의 마력당 가격을 2026년 12월 17일 다시 계산했다. 1위 EV6 GT 120,213원/PS, 아반떼 N은 2027년형 가격 반영으로 5위(127,286원)다."
   },
   {
     slug: "korea-single-option-price-top10-most-expensive-selectable-items-official-2026",
