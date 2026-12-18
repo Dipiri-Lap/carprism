@@ -2,6 +2,102 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "andong-imcheonggak-bomul-railway-restoration-visit-guide-2026",
+    title: "안동 임청각 관람 시간·입장료·복원 현황, 1941년 중앙선 철로에 잘린 보물 고택은 지금 어디까지 복원됐나?",
+    date: "2026-12-18",
+    image: "ic18_imcheonggak_slope_pine.webp",
+    categories: ["travel"],
+    tags: ["안동", "임청각", "석주 이상룡", "중앙선 철로", "법흥사지 칠층전탑"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "국가유산 디지털 서비스 / 정책브리핑(문화재청) / 한국관광공사 / 언론 보도",
+    desc: "안동 임청각의 관람 시간·입장료·문의처, 보물 지정 현황, 1941년 중앙선 철로 관통과 복원 경과(2018 계획과 2026 보도 비교), 역사문화공유관 운영, 법흥사지 칠층전탑·월영교 연계를 공식 자료와 보도로 구분해 정리했다."
+  },
+  {
+    slug: "incheon-jangbongdo-winter-trekking-samok-ferry-course-guide-2026",
+    title: "인천 장봉도 겨울 트레킹 13.2km·삼목선착장 배 40분, 4시간 19분 걷고 막배 시간까지 맞출 수 있을까?",
+    date: "2026-12-18",
+    image: "jb18_mermaid.webp",
+    categories: ["travel"],
+    tags: ["장봉도", "옹진군", "삼목선착장", "갯티길", "겨울트레킹"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "옹진군 누리집 / 한국관광공사 TourAPI",
+    desc: "인천 옹진군 장봉도 겨울 트레킹 전에 확인할 삼목선착장 배편(총 40분 내외), 옹진군 추천코스 13.2km 구간 거리, 갯벌 습지보호지역, 확인하지 못한 요금·차량 선적을 정리했다."
+  },
+  {
+    slug: "ev-battery-dead-door-wont-open-emergency-release-skoda-peaq-three-dots-hyundai-kia-genesis-manual-2026",
+    title: "전기차 배터리 방전돼 문이 안 열리면? 스코다 '점 세 개'부터 현대·기아·제네시스 설명서 4종 비상 개방법",
+    date: "2026-12-18",
+    image: "ebd18_peaq_door_handle.webp",
+    categories: ["life"],
+    tags: ["전기차방전", "도어핸들", "플러시도어핸들", "비상키", "12V배터리"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "오토트리뷴, 스코다 스토리보드, 현대·기아·제네시스 공식 사용설명서(한글), M투데이 보도 인용, 카프리즘 정리",
+    desc: "전기차 배터리 방전으로 문이 안 열리면 어떻게 할까? 스코다 페아크 점 세 개 표식과 현대 NE1·CE1, 기아 CV1, 제네시스 JW 설명서의 비상 개방, 점프, 긴급출동을 표로 정리했다."
+  },
+  {
+    slug: "byd-denza-z-racing-nurburgring-production-ev-record-6-50-964-2026",
+    title: "덴자 Z 뉘르부르크링 6분50.964초, \"포르쉐보다 4.6초 빠른 전기 양산차 신기록\"은 어떤 조건의 기록일까(보도 기준)",
+    date: "2026-12-18",
+    image: "dz18_z_front_a.webp",
+    categories: ["electric", "news"],
+    tags: ["덴자Z", "덴자Z레이싱", "뉘르부르크링전기차기록", "BYD덴자", "노르트슐라이페"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "카뉴스차이나(2026.12.17), paultan.org(2026.12.18), heise online, auto motor und sport(2026.12.17), 헤럴드경제(2026.12.18), 프레스나인(2026.12.18), 월요신문(2026.4.28), 카프리즘 계산",
+    desc: "BYD 덴자 Z 레이싱이 뉘르부르크링 노르트슐라이페 6분50.964초로 전기 양산차 신기록을 세웠다는 보도를 정리했다. 포르쉐 타이칸 터보 GT와의 격차, 기록 조건, 제원, 엇갈리는 수치, 한국 판매 여부를 확인했다."
+  },
+  {
+    slug: "kcar-2027-used-car-keyword-sheep-under-10m-casper-carnival-4th-gen-2026",
+    title: "케이카 2027 중고차 키워드 SHEEP… 1천만 원 미만 22.9%, 3천만 원 이상 13.0%, 캐스퍼 1위(보도 기준)",
+    date: "2026-12-18",
+    image: "ck18_chart_sheep.webp",
+    categories: ["import", "domestic", "news"],
+    tags: ["케이카", "SHEEP", "2027중고차전망", "1천만원미만중고차", "캐스퍼"],
+    badge: "USED CAR",
+    badgeClass: "cat-sales",
+    source: "케이카 2027년 중고차 키워드 SHEEP 발표(카매거진·뉴스웍스·테크월드·신아일보 2026년 12월 18일 보도 기준)",
+    desc: "케이카가 12월 18일 발표한 2027년 중고차 키워드 SHEEP의 다섯 글자 의미와 근거 수치를 보도 대조로 정리했다. 1천만 원 미만 22.9%, 3천만 원 이상 13.0%, 캐스퍼 1위, 카니발 판매 중 4세대 60.8%, 지난해 HORSE와의 차이, 확인되지 않은 항목을 담았다."
+  },
+  {
+    slug: "hyundai-the-new-santa-fe-hybrid-delivery-this-year-vs-next-year-excise-tax-cut-ends-dec-31-106-man-won-2026",
+    title: "더 뉴 싼타페 하이브리드 \"올해 출고 vs 내년 출고\", 4,314만 원 가격표에서 약 106만 원이 갈린다(카프리즘 계산)",
+    date: "2026-12-18",
+    image: "sft18_front_34.webp",
+    categories: ["life"],
+    tags: ["더뉴싼타페", "싼타페하이브리드", "개별소비세감면", "하이브리드세제", "하이브리드종료"],
+    badge: "POLICY UPDATE",
+    badgeClass: "cat-blue",
+    source: "현대차그룹 뉴스룸 더 뉴 싼타페 계약 개시 보도자료(2026-12-18), 현대자동차 2026 싼타페 하이브리드 가격표·12월 행사 페이지 · 감면 조문·국회 처리는 카프리즘 12월 15일 기사(의안정보시스템 의안 2223419) 및 한국경제·아이뉴스24 보도 · 계산은 카프리즘",
+    desc: "더 뉴 싼타페 하이브리드 4,314만 원은 세제혜택 전 가격이다. 개소세 감면은 12월 31일 반출분까지로, 감면 후 가격과 연내·내년 반출 총비용 차이를 계산하고 292만·192만 원 보도 차이도 정리했다."
+  },
+  {
+    slug: "genesis-g80-hybrid-launch-6880-price-14-1kmL-2028-g80-6185-korea-2026",
+    title: "G80 하이브리드 6,880만 원 출시, \"연비 14.1km/ℓ\"는 어느 구성의 값일까(보도자료 기준)",
+    date: "2026-12-18",
+    image: "g8h18_front34.webp",
+    categories: ["domestic", "news"],
+    tags: ["G80하이브리드", "G80하이브리드가격", "G80하이브리드연비", "2028G80", "제네시스G80"],
+    badge: "NEW CAR",
+    badgeClass: "cat-genesis",
+    source: "제네시스 뉴스룸 보도자료(2026.12.17), 제네시스 공식 홈페이지 G80 페이지(2026.12.18 열람), 이투데이, 프레스나인, 카프리즘 계산",
+    desc: "제네시스 G80 하이브리드가 12월 17일 6,880만 원(세제혜택 전)에 출시됐다. 복합연비 14.1km/ℓ는 18인치 2WD 값이고 공식 제원표는 2WD 12.5~14.1, AWD 11.9~12.2km/ℓ다. 2028 G80 가격과 비교하고 인증 단계 전망과 달라진 점, 회수 기간을 정리했다."
+  },
+  {
+    slug: "hyundai-the-new-santa-fe-price-announced-3856-4314-trim-increase-vs-2026-sorento-gap",
+    title: "더 뉴 싼타페 가격 공개, 3,856만·4,314만 원부터… H-Pick 20만, 블랙 잉크 312만 원 올랐다",
+    date: "2026-12-18",
+    image: "sfp18_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["더뉴싼타페", "싼타페가격", "싼타페하이브리드", "싼타페XRT", "싼타페블랙잉크"],
+    badge: "NEW CAR",
+    badgeClass: "cat-hyundai",
+    source: "현대자동차 더 뉴 싼타페 가격 공개(2026년 12월 18일, 파이낸셜뉴스·시대일보 보도 및 현대차 가격 페이지), 2026년형 싼타페·쏘렌토 공식 가격표 · 인상액·간격 계산은 카프리즘",
+    desc: "더 뉴 싼타페가 12월 18일 계약을 시작했다. 가솔린 3,856만~4,859만 원, 하이브리드 4,314만~5,289만 원(세제혜택 전). 현행 2026년형 공식 가격표 대비 트림별 인상액과 쏘렌토 하이브리드와의 간격을 계산했다."
+  },
+  {
     slug: "traffic-fine-unpaid-toll-year-end-check-efine-wetax-hipass-guide-2026",
     title: "과태료·통행료 조회, 이파인에 없으면 끝? 7만 원 과태료 5년 넘게 밀리면 12만 2,500원",
     date: "2026-12-17",
@@ -171,7 +267,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "hyundai-the-new-santa-fe-reveal-242ps-hybrid-trim-color-changes-vs-current-2026",
-    title: "더 뉴 싼타페 공개, 242PS·15.6km/ℓ인데 \"값은 아직\"… 현행과 트림·색상·사양 무엇이 달라졌나",
+    title: "더 뉴 싼타페 공개, 242PS·15.6km/ℓ… 현행과 트림·색상·사양 무엇이 달라졌나",
     date: "2026-12-16",
     image: "sfm16_front.webp",
     categories: ["domestic", "news"],
@@ -179,7 +275,7 @@ window.ARTICLES_DATA = [
     badge: "NEW CAR",
     badgeClass: "cat-hyundai",
     source: "현대자동차 더 뉴 싼타페 공개 발표(2026년 12월 16일), 2026년형 싼타페 가격표·카탈로그 · 계산과 대조는 카프리즘",
-    desc: "2026년 12월 16일 공개된 더 뉴 싼타페는 하이브리드 242PS·15.6km/ℓ, 트림 5개, 외장 색상 9종이다. 현행 2026년형 가격표·카탈로그와 달라진 점을 비교했다. 가격은 미공개."
+    desc: "2026년 12월 16일 공개된 더 뉴 싼타페는 하이브리드 242PS·15.6km/ℓ, 트림 5개, 외장 색상 9종이다. 현행 2026년형 가격표·카탈로그와 달라진 점을 비교했다. 가격은 12월 18일 공개."
   },
   {
     slug: "korea-most-expensive-new-cars-top10-official-price-2026",
