@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "encar-december-2026-used-car-price-audi-q5-down-7-56-bmw-x5-up-1-73-37-models",
+    title: "같은 2023년식인데 아우디 Q5는 내리고 BMW X5는 올랐다… 엔카 12월 중고차 시세 -7.56%와 +1.73%",
+    date: "2026-12-19",
+    image: "en19_audi_q5_fy_front.webp",
+    categories: ["import", "domestic", "news"],
+    tags: ["엔카", "중고차시세", "아우디Q5", "BMWX5", "볼보XC60"],
+    badge: "USED CAR",
+    badgeClass: "cat-sales",
+    source: "엔카 2026년 12월 중고차 시세(모터그래프·카매거진·오토레이싱·헤럴드경제 보도 및 첨부 시세표 기준)",
+    desc: "엔카 2026년 12월 중고차 시세 37종을 금액으로 풀었다. 아우디 Q5는 314만 원 내린 3,844만 원, BMW X5는 114만 원 오른 6,726만 원. 평균 계산 방식 검산, 10~12월 추이, 첫차·케이카와의 기준 차이를 정리했다."
+  },
+  {
+    slug: "headlamp-replacement-part-price-grandeur-carnival-santafe-sorento-one-side-genuine-2026",
+    title: "같은 카니발 헤드램프인데 한쪽에 34만 원 차이? 그랜저 60만·쏘렌토 89만 원대, 부품번호가 같아도 값은 달랐다",
+    date: "2026-12-19",
+    image: "hl19_grandeur_gn7_front.webp",
+    categories: ["life"],
+    tags: ["헤드램프교체비용", "순정부품가격", "그랜저헤드램프", "카니발헤드램프", "쏘렌토헤드램프"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "지피코리아 2026년 12월 19일 보도, 파츠로·현기스토어 공개 판매가(2026년 12월 19일 카프리즘 조회), 보험연구원 연구보고서 2026-12",
+    desc: "그랜저·카니발·싼타페·쏘렌토 헤드램프 한쪽 순정부품값을 지피코리아 보도와 부품몰 재조회로 대조했다. 캐스퍼·아반떼 가격, 같은 부품번호의 판매처별 차이, 양쪽 교체 부품값, 자차보험 자기부담금 계산, 인증대체부품과 교체 전 질문 5가지를 담았다."
+  },
+  {
+    slug: "business-car-depreciation-limit-2027-ev-10-million-ice-7-million-won-before-after-jan-1-2026",
+    title: "친환경차라던 하이브리드도 깎인다… 법인차 감가상각비 한도, 새해부터 전기차 1,000만 원·그 외 700만 원",
+    date: "2026-12-19",
+    image: "bz19_ioniq5_front.webp",
+    categories: ["life", "news"],
+    tags: ["업무용승용차", "감가상각비한도", "법인차", "개인사업자차량", "2027세법개정"],
+    badge: "POLICY UPDATE",
+    badgeClass: "cat-blue",
+    source: "재정경제부 법인세법·소득세법 개정 정부안, 국회 의안정보시스템, 현행 법인세법 시행령, 현대차·기아 가격표(2026년 12월 19일 확인)",
+    desc: "2027년 1월 1일 이후 취득·임차하는 업무용승용차의 감가상각비 한도가 전기·수소차 1,000만 원, 하이브리드 등 그 외 700만 원으로 갈린다. 아이오닉 5·그랜저·쏘렌토 하이브리드의 12월·1월 취득 연도별 인정액과 이월액, 리스·렌트 기준일을 계산했다."
+  },
+  {
     slug: "andong-imcheonggak-bomul-railway-restoration-visit-guide-2026",
     title: "안동 임청각 관람 시간·입장료·복원 현황, 1941년 중앙선 철로에 잘린 보물 고택은 지금 어디까지 복원됐나?",
     date: "2026-12-18",
