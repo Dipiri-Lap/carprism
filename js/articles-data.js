@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "ulleungdo-winter-free-admission-six-attractions-ferry-cancellation-guide-2026",
+    title: "울릉도 관광지 6곳이 공짜인데 정기선 2척이 멈췄다? 1인 2만 5,500원 아끼기 전 볼 12월 30일 재개 예정",
+    date: "2026-12-19",
+    image: "ul19_gwaneumdo_bridge.webp",
+    categories: ["travel"],
+    tags: ["울릉도", "울릉도 겨울여행", "울릉도 배편", "관음도", "울릉크루즈"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "울릉군 누리집 / 울릉크루즈·대저페리 공지 / 한국관광공사 TourAPI",
+    desc: "울릉도 관광시설 6곳이 2027년 2월 28일까지 무료다. 1인·가족 절약액 계산, 정기 여객선 휴항과 재개 예정일, 결항 대비, 동절기 버스와 1박 2일·2박 3일 동선을 확인했다."
+  },
+  {
+    slug: "hwaseong-goryeomsan-suspension-bridge-250m-temporary-opening-parking-guide-2026",
+    title: "고렴산 출렁다리 건너도 섬엔 못 들어간다? 화성 250m 다리 09~18시 운영, 1월 270m 추가 개방 예정",
+    date: "2026-12-19",
+    image: "gr19_jeongok_aerial.webp",
+    categories: ["travel"],
+    tags: ["고렴산출렁다리", "화성가볼만한곳", "전곡항", "안고렴섬", "제부도"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "화성시 문화관광 / 한국관광공사 TourAPI / 아시아투데이",
+    desc: "화성 고렴산 출렁다리는 250m 구간만 임시 개통했다. 운영시간 09~18시, 장외리 661 주차장, 2027년 1월 추가 개방 예정 구간, 바닥 구조와 제부도 물때를 화성시 안내와 보도로 나눠 정리했다."
+  },
+  {
+    slug: "sinan-aphaedo-aegi-camellia-festival-bonsai-garden-fee-parking-guide-2026",
+    title: "1만 원 받던 신안 애기동백 정원이 1,000원? 압해도 분재정원 축제 2월 14일까지, 입장 마감 16시·월요일 휴원",
+    date: "2026-12-19",
+    image: "sn19_camellia_tree.webp",
+    categories: ["travel"],
+    tags: ["신안", "압해도", "애기동백", "1004섬 분재정원", "천사대교"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "한국관광공사 TourAPI / 신안군 발표 보도",
+    desc: "신안 압해도 1004섬 분재정원 애기동백 축제의 기간(2027년 2월 14일까지)과 입장료 1,000원·상품권 보도 차이, 오후 4시 입장 마감, 월요일 휴원, 개화 상태, 목포·무안에서 가는 길과 주차를 정리했다."
+  },
+  {
     slug: "encar-december-2026-used-car-price-audi-q5-down-7-56-bmw-x5-up-1-73-37-models",
     title: "같은 2023년식인데 아우디 Q5는 내리고 BMW X5는 올랐다… 엔카 12월 중고차 시세 -7.56%와 +1.73%",
     date: "2026-12-19",
@@ -15119,7 +15155,7 @@ window.ARTICLES_DATA = [
     badge: "BUYING GUIDE",
     badgeClass: "cat-blue",
     source: "카프리즘 기획 기사",
-    desc: "개인사업자가 업무용 차량을 리스하면 세금이 줄어든다는 말, 절반만 맞다. 부가세 매입세액공제가 가능한 차종과 원칙적으로 불가능한 일반 승용차의 차이, 리스료 비용처리 한도(감가상각비 상당액 800만원), 2026년부터 확대되는 업무전용자동차보험 의무까지 국세청 기준으로 정리했다."
+    desc: "개인사업자가 업무용 차량을 리스하면 세금이 줄어든다는 말, 절반만 맞다. 부가세 매입세액공제가 가능한 차종과 원칙적으로 불가능한 일반 승용차의 차이, 리스료 비용처리 한도(감가상각비 상당액 800만원), 2026년부터 강화된 업무전용자동차보험 미가입 기준까지 국세청 기준으로 정리했다."
   },
   {
     slug: "accident-settlement-negotiation-guide-2026",
@@ -26471,7 +26507,7 @@ window.ARTICLES_DATA = [
     badge: "POLICY UPDATE",
     badgeClass: "cat-sales",
     source: "카프리즘",
-    desc: "업무용 승용차의 감가상각비는 연간 약 800만 원까지만 손금으로 인정된다. 초과분은 이월되지만 차를 바꾸면 소멸한다. 운행기록부가 없으면 업무사용비율이 낮게 적용되고, 8,000만 원 이상 법인차는 연두색 번호판을 달아야 한다."
+    desc: "업무용 승용차의 감가상각비는 연간 약 800만 원까지만 손금으로 인정된다. 초과분은 다음 해로 이월되고, 차를 팔면 처분손익 계산에 반영된다. 운행기록부가 없으면 차 한 대당 연 1,500만 원까지만 인정되고, 8,000만 원 이상 법인차는 연두색 번호판을 달아야 한다."
   },
   {
     slug: "emergency-vehicle-school-bus-yield-rules",
