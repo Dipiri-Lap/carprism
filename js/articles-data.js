@@ -2,6 +2,66 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "hallasan-new-year-sunrise-night-hike-january-1-2027-entry-1am-reservation-seongpanak-gwaneumsa-guide",
+    title: "한라산 새해 일출, 예약 없이 5시에 오르면 늦는다? 윗세오름 4시·정상 예약자 1시 입산, 해는 07:38",
+    date: "2026-12-20",
+    image: "hs20_baengnokdam_snow.webp",
+    categories: ["travel"],
+    tags: ["한라산", "새해일출", "한라산야간산행", "성판악", "관음사"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "한라산국립공원관리소 / 한국천문연구원",
+    desc: "2027년 1월 1일 한라산 새해 해맞이 입산은 정상 예약자 01:00, 어리목·영실 윗세오름 04:00, 성판악·관음사 미예약자 05:00이다. 코스별 출발 시각 역산, 잔여석, 임시버스, 주차, 기상 통제 기준을 공식 공지로 정리했다."
+  },
+  {
+    slug: "gwangju-gangjin-expressway-december-24-opening-30-minutes-half-price-travel-240000-won-winter-guide-2026",
+    title: "강진까지 31분인데 내릴 IC는 새 길에 없다? 광주~강진 고속도로 24일 개통, 반값여행 최대 24만 원 조건",
+    date: "2026-12-20",
+    image: "gj21_muwisa_geungnakjeon.webp",
+    categories: ["travel"],
+    tags: ["강진여행", "광주강진고속도로", "강진반값여행", "무위사", "강진무위사IC"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "강진 반값여행 누리집 / 강진군 누리집 / 한국관광공사 TourAPI / 세계일보·경향신문·연합뉴스 보도",
+    desc: "12월 24일 오전 10시 개통 예정인 광주~강진 고속도로의 나들목 7곳과 강진무위사IC 동선, 무위사·백운동·다산초당 거리와 겨울 운영시간, 반값여행 최대 24만 원 환급 계산과 제외 조건을 공식 안내로 확인했다."
+  },
+  {
+    slug: "korea-discontinued-car-parts-supply-period-8-years-last-sale-date-deadline-by-model-guide-2026",
+    title: "권고인 줄 알았던 단종차 부품 8년, 법엔 의무였다… 모하비 2032년 12월·SM6 2033년 11월 계산",
+    date: "2026-12-20",
+    image: "pt20_mohave_master_front.webp",
+    categories: ["life"],
+    tags: ["단종차부품", "부품보유기간8년", "자동차관리법", "모하비단종", "SM6단종"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "자동차관리법·시행규칙(2026년 12월 17일 시행), 공정거래위원회 고시 제2025-14호, 차종별 단종 보도(2026년 12월 20일 확인)",
+    desc: "단종차 부품은 최종 판매일부터 8년 이상 공급해야 한다. 자동차관리법 시행규칙과 공정위 고시 원문으로 의무와 권고를 구분하고 모하비·SM6·QM6·K3 등 단종 국산차 12종의 기한, 부품이 없을 때의 환급 기준과 확인 순서를 담았다."
+  },
+  {
+    slug: "korea-car-full-model-change-cycle-average-years-grandeur-sonata-sorento-generation-interval-2026",
+    title: "국산차는 5년마다 완전변경된다? 쏘나타는 7년 9개월째 같은 세대, 9개 차종 40번의 평균은 5년 9개월이었다",
+    date: "2026-12-20",
+    image: "gc20_sonata_dn8_2019_rear.webp",
+    categories: ["domestic", "news"],
+    tags: ["완전변경주기", "풀체인지주기", "쏘나타풀체인지", "그랜저세대", "쏘렌토풀체인지"],
+    badge: "NEW CAR",
+    badgeClass: "cat-hyundai",
+    source: "현대자동차 헤리티지, 현대자동차그룹 뉴스룸, 기아 보도자료, 당시 언론 보도를 바탕으로 카프리즘 계산(2026년 12월 기준)",
+    desc: "그랜저·쏘나타·아반떼·투싼·싼타페·쏘렌토·스포티지·카니발·K5의 세대별 국내 판매 시작 연월로 완전변경 간격 40번을 계산했다. 차종별 평균, 최근 변화, 현행 세대 나이, 부분변경 시점과 완전변경 직전·직후 구매 장단점을 담았다."
+  },
+  {
+    slug: "car-speedometer-vs-navigation-gps-speed-difference-legal-error-limit-100kmh-116kmh-guide-2026",
+    title: "계기판 속도는 100km인데 내비는 왜 더 낮을까? 고장이 아닐 수 있다, 실제 85.5km여도 법 허용 범위",
+    date: "2026-12-20",
+    image: "sp20_kia_picanto_cluster.webp",
+    categories: ["life"],
+    tags: ["계기판속도", "내비게이션속도", "GPS속도차이", "속도계오차", "자동차검사속도계"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "자동차 및 자동차부품의 성능과 기준에 관한 규칙 제110조, 자동차관리법 시행규칙 별표 15, UN R39, 한국ITS학회논문지(2023), 카프리즘 계산",
+    desc: "계기판 속도가 내비게이션보다 높게 나오는 이유를 자동차규칙 제110조 원문으로 풀었다. 계기판 30~110km별 실제 속도 범위, 정기검사 정 25%·부 10% 기준, UN R39 비교, 타이어 규격 변경에 따른 변화, 안전한 확인 순서와 점검 신호를 담았다."
+  },
+  {
     slug: "christmas-rudolph-antler-car-decoration-fine-500000-won-license-plate-fact-check-2026",
     title: "루돌프 뿔 달면 벌금 50만 원? 뿔이 아니라 번호판이 문제였다… LED 빨간 코엔 과태료 3만 원 기준이 따로 있다",
     date: "2026-12-20",
@@ -7443,7 +7503,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "ulsan-ganjeolgot-sunrise-new-year-winter-guide-2026",
-    title: "\"간절곶 새해 일출, 몇 시까지 가야 하나\"… 2027년 1월 1일 울산 07:32, 직전 해맞이엔 10만 명 몰렸다",
+    title: "간절곶 해맞이, 작년 주차장으로 가면 낭패? 2027년엔 2곳 빠진다… 드론 1,800대 05:50, 울산 일출 07:32",
     date: "2026-10-22",
     image: "gnjg26_postbox_sunset.webp",
     categories: ["travel"],
@@ -7451,7 +7511,7 @@ window.ARTICLES_DATA = [
     badge: "TRAVEL TIPS",
     badgeClass: "cat-blue",
     source: "한국천문연구원 / 울주군 문화관광 / 한국관광공사 TourAPI",
-    desc: "울산 간절곶 새해 일출 시각(한국천문연구원 12월~1월 날짜별), 소망우체통·엽서, 직전 해맞이 행사·임시주차장·셔틀·교통 통제, 평소 이용 정보와 확인하지 못한 항목까지 공식 자료로 정리했다."
+    desc: "2027 간절곶 해맞이 행사 일정(송년콘서트·드론 1,800대·떡국)과 바뀐 임시주차장, 셔틀, 지난해 교통 통제 시각, 한국천문연구원 날짜별 일출 시각을 정리했다. 올해 통제 시각은 공지 전이다."
   },
   {
     slug: "snow-day-tire-chain-winter-tire-allseason-total-cost-compare-2026",
