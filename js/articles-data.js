@@ -2,6 +2,18 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "cheorwon-hantangang-water-trail-8-5km-winter-trekking-fee-10000-won-voucher-parking-guide-2027",
+    title: "철원 한탄강 물윗길, 정작 물 위는 3.3km뿐? 편도 8.5km·입장료 1만 원에 상품권 5천 원, 차로 돌아오는 법",
+    date: "2026-12-20",
+    image: "mw20_pontoon_curve.webp",
+    categories: ["travel"],
+    tags: ["한탄강물윗길", "철원여행", "겨울트레킹", "순담계곡", "철원사랑상품권"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "철원군 문화관광 / 철원문화재단 / 한국관광공사",
+    desc: "철원 한탄강 물윗길 8.5km를 걷기 전 확인할 구간별 거리, 성인 10,000원 중 5,000원 상품권 교환, 주차장 4곳, 주말 셔틀, 16시 입장 마감에 맞춘 출발 시각을 공식 자료로 계산했다."
+  },
+  {
     slug: "hallasan-new-year-sunrise-night-hike-january-1-2027-entry-1am-reservation-seongpanak-gwaneumsa-guide",
     title: "한라산 새해 일출, 예약 없이 5시에 오르면 늦는다? 윗세오름 4시·정상 예약자 1시 입산, 해는 07:38",
     date: "2026-12-20",
