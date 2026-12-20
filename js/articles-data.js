@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "christmas-rudolph-antler-car-decoration-fine-500000-won-license-plate-fact-check-2026",
+    title: "루돌프 뿔 달면 벌금 50만 원? 뿔이 아니라 번호판이 문제였다… LED 빨간 코엔 과태료 3만 원 기준이 따로 있다",
+    date: "2026-12-20",
+    image: "rd20_mini_rudolph_front.webp",
+    categories: ["life"],
+    tags: ["루돌프뿔벌금", "크리스마스차량장식", "번호판가림과태료", "불법부착장치", "LED빨간코"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "오토트리뷴 2026년 12월 19일 보도, 국가법령정보센터 자동차관리법·도로교통법·자동차 안전기준 현행본(2026년 12월 20일 카프리즘 확인)",
+    desc: "차에 루돌프 뿔과 빨간 코를 달면 벌금 50만 원이라는 소문을 법령 원문으로 확인했다. 번호판 가림 과태료 50만·150만·250만 원, LED 코에 걸리는 안전기준 제47조와 과태료 3만 원, 불법부착장치 범칙금 2만 원, 장식별 판정표와 출발 전 점검 순서를 담았다."
+  },
+  {
+    slug: "hyundai-bluehands-reservation-3-7-million-six-weeks-remote-diagnosis-17-models-2027-guide",
+    title: "현대차 정비 예약은 6주 뒤까지 되는데 내 차 원격진단은 아직? 17종 확대는 2027년, 예약 물량은 185만→370만 대",
+    date: "2026-12-20",
+    image: "hb20_bluehands_indeogwon_garage.webp",
+    categories: ["news"],
+    tags: ["현대차정비예약", "블루핸즈예약", "현대차원격진단", "블루링크", "하이테크센터"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "지피코리아·오토헤럴드 2026년 12월 20일 보도, 현대차 2026년 12월 1일 발표, 현대닷컴·제네시스·기아 공식 안내(2026년 12월 20일 확인)",
+    desc: "현대차 블루핸즈 정비 예약이 2주에서 6주, 연 185만 대에서 370만 대로 늘었다. 2027년 원격진단 17종 확대와 지금 되는 것을 나누고, 선제케어 대상 차종, 예약 순서와 준비물, 먼저 세워야 할 경고등, 하이테크센터와의 차이를 정리했다."
+  },
+  {
+    slug: "mercedes-e200-exclusive-2027-model-year-13-95-million-won-discount-trim-gap-december-2026",
+    title: "2027년식 벤츠 E 200, 새 차인데 왜 벌써 1,395만 원 깎아 주나… AMG 라인은 0원·1,381만 원 엇갈려",
+    date: "2026-12-20",
+    image: "ed20_exclusive_front_verde.webp",
+    categories: ["import", "news"],
+    tags: ["벤츠E200", "E200익스클루시브", "벤츠할인", "2027년식", "E클래스"],
+    badge: "PROMOTION",
+    badgeClass: "cat-sales",
+    source: "오토트리뷴 2026년 12월 19일 보도, 겟차 공개 글(2026년 12월 20일 확인), 벤츠코리아·BMW코리아 12월 가격표, 지방세법·시행령",
+    desc: "2027년식 벤츠 E 200 익스클루시브가 7,750만 원에서 6,355만 원으로 집계됐다(겟차, 브랜드 할부 기준). 공식 가격표로 할인율을 검산하고 AMG 라인 할인 자료가 엇갈리는 이유, 취득세 89만 원 차이, 월 납입액, 2026년식과의 155만 원 차이를 계산했다."
+  },
+  {
     slug: "ulleungdo-winter-free-admission-six-attractions-ferry-cancellation-guide-2026",
     title: "울릉도 관광지 6곳이 공짜인데 정기선 2척이 멈췄다? 1인 2만 5,500원 아끼기 전 볼 12월 30일 재개 예정",
     date: "2026-12-19",
