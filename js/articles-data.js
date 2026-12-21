@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "iksan-agape-garden-free-admission-winter-closing-reservation-nabawi-cathedral-half-day-guide-2026",
+    title: "익산 아가페정원 무료인데 겨울엔 15시 입장 끝? 주말은 2주 전 전화 예약, 나바위성당 묶은 반나절 코스",
+    date: "2026-12-21",
+    image: "agp22_agape_metasequoia_path.webp",
+    categories: ["travel"],
+    tags: ["아가페정원", "익산여행", "나바위성당", "달빛소리수목원", "익산가볼만한곳"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "익산시 문화관광 / 나바위성당 / 한국관광공사",
+    desc: "익산 아가페정원은 무료지만 겨울에는 15시에 입장이 끝나고 월요일에 쉰다. 주말·공휴일 예약 전화 날짜, 나바위성당 미사 시간, 달빛소리수목원 요금 차이와 세 곳을 도는 순서를 공식 자료로 정리했다."
+  },
+  {
+    slug: "jangheung-sodeungseom-island-sunrise-low-tide-path-nampo-oyster-winter-guide-2027",
+    title: "장흥 소등섬 새해 일출 7시 39분·바닷길 물때·주차·남포 굴구이, 1월 1일 아침에 섬까지 걸어 들어갈 수 있을까?",
+    date: "2026-12-21",
+    image: "sdg22_sunrise_breakwater.webp",
+    categories: ["travel"],
+    tags: ["소등섬", "장흥여행", "새해일출", "남포마을", "바닷길"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "장흥군 문화관광 / 한국천문연구원 / 한국관광공사",
+    desc: "장흥 소등섬의 2027년 1월 1일 일출 07:39와 바닷길 물때 조건, 조석예보 보는 순서, 엇갈리는 주차 안내, 남포마을 굴구이 철, 126타워 해맞이 행사를 공식 자료와 보도로 확인했다."
+  },
+  {
+    slug: "seosan-ungdo-island-new-bridge-no-tide-wait-parking-mudflat-guide-2026",
+    title: "서산 웅도 유두교 철거 후 새 다리 통행·주차·갯벌 체험, 이제 물때표 없이 가도 될까? 아직 물때가 필요한 곳",
+    date: "2026-12-21",
+    image: "ud22_ungdo_aerial_2015.webp",
+    categories: ["travel"],
+    tags: ["서산웅도", "유두교", "서산여행", "가로림만", "갯벌체험"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "서산시 / 한국관광공사 / 충남관광 / 해양환경공단 발표 보도",
+    desc: "서산 웅도는 잠기던 유두교를 철거하고 2026년 3월 새 다리가 준공됐다. 만조 통행, 165m·265m와 300m로 엇갈린 다리 길이, 갯벌 체험 요금, 주차와 내비 주소를 공식 자료로 대조했다."
+  },
+  {
     slug: "kgm-musso-ev-ancap-zero-star-kncap-grade-2-airbag-6-vs-8-korea-2026",
     title: "KGM 무쏘 EV 호주 안전도 평가 별 0개, 한국선 종합 2등급… 에어백 6개와 8개, 내 차에도 해당될까?",
     date: "2026-12-21",
