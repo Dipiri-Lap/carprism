@@ -2871,7 +2871,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "korea-oil-price-cap-system-12th-round-gasoline-1784-vs-pump-price-opinet-2026",
-    title: "상한 1,784원인데 서울 평균 판매가는 1,899원? 석유 최고가격제 12차 추이, 공급가 상한과 판매가가 다른 이유",
+    title: "석유 최고가격 13차 1,724원으로 60원 인하, 서울 판매가는 왜 1,854원일까? 공급가 상한과 주유소 가격이 다른 이유",
     date: "2026-11-21",
     image: "gas01_photo_oilbank.webp",
     categories: ["life"],
@@ -2879,7 +2879,7 @@ window.ARTICLES_DATA = [
     badge: "POLICY UPDATE",
     badgeClass: "cat-blue",
     source: "산업통상부 보도·참고자료, 정책브리핑, 오피넷, 언론 보도, 카프리즘 계산",
-    desc: "석유 최고가격제 12차까지 휘발유 1,784원 상한 추이와 주유소 판매가가 다른 이유를 산업통상부 자료로 정리하고 오피넷 조회 방법을 안내한다."
+    desc: "석유 최고가격제 13차(12월 12일부터 2주) 휘발유 1,724원까지의 차수별 상한 추이와 주유소 판매가가 다른 이유를 산업통상부 자료·보도로 정리하고 오피넷 조회 방법을 안내한다."
   },
   {
     slug: "seoul-grade5-early-scrap-subsidy-deadline-nov30-checklist-2026",
@@ -12123,7 +12123,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "fuel-tax-cut-extended-november-2026-guide",
-    title: "\"유류세 인하 또 연장됐다는데, 내 지갑엔 얼마?\" 11월 말까지 휘발유 122원·경유 145원, 연 주행거리별 주유비 계산",
+    title: "유류세 인하 2027년 1월 31일까지 연장, 휘발유 122원·경유 145원… 연 1만 km 타면 내 지갑엔 얼마?",
     date: "2026-10-01",
     image: "fueltax2026_driver_refuel_receipt.webp",
     categories: ["life"],
@@ -12131,7 +12131,7 @@ window.ARTICLES_DATA = [
     badge: "DRIVING TIPS",
     badgeClass: "cat-blue",
     source: "언론 보도(정부 발표 인용)·한국석유공사 오피넷 참고",
-    desc: "정부가 유류세 인하를 11월 30일까지 2개월 연장했다. 휘발유 15%·경유 25%·부탄 25% 인하율 유지, 리터당 122원·145원·51원 절감, 50L 주유 시 6,100원·7,250원 효과를 정리하고 연 주행거리별 주유비 영향, 인하 종료 시 가격 추정, 알뜰·셀프주유소와 경차 환급 절약법을 계산표로 풀었다."
+    desc: "정부가 유류세 인하를 2027년 1월 31일까지 2개월 연장했다. 휘발유 15%·경유 25%·부탄 25% 인하율 유지, 리터당 122원·145원·51원 절감, 50L 주유 시 6,100원·7,250원 효과를 정리하고 연 주행거리별 주유비 영향, 인하 종료 시 가격 추정, 알뜰·셀프주유소와 경차 환급 절약법을 계산표로 풀었다."
   },
   {
     slug: "pocheon-herb-island-pink-muhly-night-2026",
