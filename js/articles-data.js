@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "kgm-musso-ev-ancap-zero-star-kncap-grade-2-airbag-6-vs-8-korea-2026",
+    title: "KGM 무쏘 EV 호주 안전도 평가 별 0개, 한국선 종합 2등급… 에어백 6개와 8개, 내 차에도 해당될까?",
+    date: "2026-12-21",
+    image: "an21_musso_black_front.webp",
+    categories: ["electric", "domestic", "news"],
+    tags: ["무쏘EV", "ANCAP", "KNCAP", "KGM", "에어백"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "오토헤럴드 2026년 12월 21일 보도, ANCAP 발표·안전 보고서, 한국교통안전공단 KNCAP 결과표(뉴스1), KGM 가격표·브로슈어",
+    desc: "KGM 무쏘 EV가 호주 ANCAP에서 별 0개를 받았다. 국내 판매차에도 적용되는지, 에어백 6개와 8개 차이, 별을 막은 안전 주행 16%·충돌 회피 29%, KNCAP 2등급의 항목별 점수를 공식 보고서와 가격표로 대조했다."
+  },
+  {
+    slug: "korea-gas-price-31-weeks-falling-fill-up-now-or-wait-two-weeks-50l-calculation-december-2026",
+    title: "휘발유 31주 연속 하락해 1,833.5원, 연말에 가득 넣을까 2주 기다릴까… 10원 더 내려도 50L에 500원",
+    date: "2026-12-21",
+    image: "oil21_gauge_full.webp",
+    categories: ["life"],
+    tags: ["기름값", "휘발유가격", "경유가격", "오피넷", "석유최고가격"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "한국석유공사 오피넷 주간·일일 평균(2026년 12월 21일 조회), 산업통상부·정책브리핑, 한국경제TV·뉴스웍스·베타뉴스·한겨레·연합뉴스·SBS Biz 보도, 카프리즘 계산",
+    desc: "휘발유와 경유가 31주 연속 내려 12월 셋째 주 1,833.5원, 1,824.2원이 됐다. 지금 가득 넣을 때와 2주 기다릴 때의 50L 차액, 싼 주유소로 돌아갈 때의 본전 거리, 최고가격 60원 인하의 반영률, 유류세 인하 종료 때의 변화를 오피넷 가격으로 계산했다."
+  },
+  {
+    slug: "volkswagen-atlas-52-47-million-won-discount-vs-palisade-hybrid-7-seat-5-year-total-cost-december-2026",
+    title: "아틀라스 5,247만 원까지 할인(보도), 팰리세이드 하이브리드와 107만 원 차이가 5년이면 694만 원… 사륜끼리 붙이면?",
+    date: "2026-12-21",
+    image: "at21_atlas_2024_front_red.webp",
+    categories: ["import", "news"],
+    tags: ["아틀라스", "폭스바겐할인", "팰리세이드하이브리드", "7인승SUV", "유지비비교"],
+    badge: "PROMOTION",
+    badgeClass: "cat-sales",
+    source: "지피코리아 2026년 12월 19일 보도, 폭스바겐코리아·현대자동차 가격표, 겟차 공개 글, 오피넷 12월 셋째 주 평균(보도 인용), IIHS",
+    desc: "폭스바겐 아틀라스 7인승 12월 견적 5,247만 원(보도)과 팰리세이드 하이브리드 7인승 5,140만 원을 5년 총비용으로 비교했다. 연 1만 5,000km면 전륜과 694만 원, 사륜끼리는 207만 원 차이. 유류비·자동차세·취득세 계산식과 할인 자료가 엇갈리는 이유까지 정리했다."
+  },
+  {
     slug: "cheorwon-hantangang-water-trail-8-5km-winter-trekking-fee-10000-won-voucher-parking-guide-2027",
     title: "철원 한탄강 물윗길, 정작 물 위는 3.3km뿐? 편도 8.5km·입장료 1만 원에 상품권 5천 원, 차로 돌아오는 법",
     date: "2026-12-20",
