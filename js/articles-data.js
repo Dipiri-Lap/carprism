@@ -2,6 +2,66 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "winter-free-car-inspection-service-campaigns-by-brand-december-2026",
+    title: "겨울 무상점검, 12월 말에도 받을 수 있는 겨울 캠페인 6개… 지프·푸조는 7년 넘은 차 부품 30%, '무상'은 어디까지?",
+    date: "2026-12-22",
+    image: "wsc22_jeep_wrangler_jl_geneva.webp",
+    categories: ["news"],
+    tags: ["겨울무상점검", "지프", "푸조", "서비스캠페인", "아우디"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "스텔란티스코리아·아우디코리아·폭스바겐코리아·혼다코리아·르노코리아·에프엘오토코리아·한국토요타·JLR코리아 발표(보도 기준), 폭스바겐코리아 누리집, 국토교통부 겨울철 차량관리 안내(2019)",
+    desc: "스텔란티스코리아가 12월 22일부터 2월 5일까지 지프·푸조 겨울 캠페인을 열고 등록 7년 넘은 차의 순정부품을 30% 할인한다. 아우디·폭스바겐·혼다·르노·포드 등 11~12월 겨울 캠페인의 기간, 무상 범위, 예약 경로를 12월 22일 기준으로 비교했다."
+  },
+  {
+    slug: "kia-ev2-euro-ncap-5-star-crash-avoidance-66-junction-14-percent-korea-launch-2026",
+    title: "기아 EV2 유로NCAP 별 5개, 사고 회피는 66%로 하한 밑돌아… 교차로 14%에도 별 5개인 이유는?",
+    date: "2026-12-22",
+    image: "evt22_gtline_front_grey.webp",
+    categories: ["electric", "news"],
+    tags: ["기아EV2", "유로NCAP", "EV2안전도", "소형전기차", "아이오닉3"],
+    badge: "SAFETY",
+    badgeClass: "cat-red",
+    source: "유로NCAP 기아 EV2 평가 페이지·보도자료(2026.10.12), 유로NCAP 전체 평가 프로토콜 v10.1, 각 차종 유로NCAP 평가 페이지, 현대차그룹 보도자료(2026.1.9)",
+    desc: "기아 EV2가 유로NCAP 2026 평가에서 별 5개를 받았다(10월 12일 발표). 안전 운전 74%, 사고 회피 66%, 충돌 보호 86%, 사고 후 안전 89%의 세부 감점과 보충 규칙, 아이오닉 3와 EV3·EV4·EV5 비교, 국내 출시·KNCAP 여부를 공식 자료로 정리했다."
+  },
+  {
+    slug: "zeekr-8x-ev-115kwh-cltc-765km-china-filing-korea-2027-phev-plan",
+    title: "지커 8X 전기차 115kWh·CLTC 765km 中 신고… 내년 한국에 오는 8X는 PHEV, 전기형은 언제?",
+    date: "2026-12-22",
+    image: "zkx22_8x_front_silver.webp",
+    categories: ["import", "news"],
+    tags: ["지커8X", "지커", "지커코리아", "중국전기차", "대형전기SUV"],
+    badge: "NEW CAR",
+    badgeClass: "cat-gold",
+    source: "카가이 2026년 12월 22일 보도, CarNewsChina·CnEVPost(중국 공업정보화부 신고 보도), 지리자동차 8X 출시 보도자료, 지커코리아 12월 8일 발표 보도, 현대차·제네시스 가격표",
+    desc: "지커 8X 전기형이 115kWh 배터리, 합산 680kW, CLTC 765km로 중국 공업정보화부에 신고됐다(보도 기준). 7X 국내 인증 비율로 환산한 약 450~475km 추정치, 7X·9X와 크기·배터리·가격 비교, 지커코리아가 밝힌 2027년 8X(PHEV) 도입 계획과 국내 경쟁 차종을 정리했다."
+  },
+  {
+    slug: "kia-pv5-cargo-high-roof-47-9-million-won-2-2m-height-parking-subsidy-price-2026",
+    title: "기아 PV5 카고 하이루프 4,790만 원 계약 시작, 키 2.2m 전기밴은 아파트 지하주차장에 들어갈 수 있을까?",
+    date: "2026-12-22",
+    image: "pvh22_highroof_iaa2024_front34.webp",
+    categories: ["electric", "news"],
+    tags: ["PV5카고하이루프", "PV5하이루프", "기아PV5", "전기화물차", "지하주차장높이"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "기아 PV5 카고 카탈로그·가격표(2026.12.22 확인), 주차장법 시행규칙, 주택건설기준 등에 관한 규칙, 한국환경공단 2026 상반기 보급사업 공고, 서울시, 과천도시공사, 인천국제공항공사, 이투데이·모터트렌드·카매거진 2026년 12월 22일 보도",
+    desc: "기아 PV5 카고 하이루프가 12월 22일 계약을 시작했다(4,790만 원, 보도 기준). 기아 카탈로그로 전고 2,200mm·카고룸 1,815mm·340km를 확인하고, 주차장법상 2.3m·2.1m 높이 기준과 공영주차장 예시, 국비 1,150만 원 대입 실구매가, 포터·봉고 EV 비교를 정리했다."
+  },
+  {
+    slug: "traffic-fine-surcharge-repeat-violation-3-times-1-year-up-to-1-million-won-june-2027",
+    title: "과태료 가중 2027년 6월 3일 시행, 1년에 3번이면 최대 100만 원… 신호·과속·보행자 위반 어디까지 합쳐 셀까?",
+    date: "2026-12-22",
+    image: "rvf22_speed_camera_national_route6.webp",
+    categories: ["news"],
+    tags: ["과태료가중", "반복위반", "도로교통법개정", "무인단속", "신호위반"],
+    badge: "POLICY",
+    badgeClass: "cat-red",
+    source: "국가법령정보센터 도로교통법(법률 제21728호·제22067호)·같은 법 시행령 별표 6·7·8, 법제처 국민참여입법센터(2026년 12월 22일 검색), 더위드카 2026년 12월 12일 보도",
+    desc: "2027년 6월 3일부터 같은 차가 최초 과태료 처분일부터 1년 안에 신호·중앙선·속도·보행자 보호 위반을 합쳐 3회 이상 하면 100만 원 이하에서 과태료가 가중될 수 있다. 개정 조문과 부칙, 현행 과태료표, 범칙금과의 차이, 가족차·법인차·렌터카 쟁점, 시행령 입법예고 여부를 확인했다."
+  },
+  {
     slug: "iksan-agape-garden-free-admission-winter-closing-reservation-nabawi-cathedral-half-day-guide-2026",
     title: "익산 아가페정원 무료인데 겨울엔 15시 입장 끝? 주말은 2주 전 전화 예약, 나바위성당 묶은 반나절 코스",
     date: "2026-12-21",
