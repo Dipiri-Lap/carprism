@@ -1971,7 +1971,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "winter-ice-festival-2027-dates-compare-hwacheon-sancheoneo-pyeongchang-trout-inje-smelt-guide",
-    title: "2027 얼음축제 일정 비교, 화천 산천어 1월 9일·평창송어 1월 1일 확정인데 인제 빙어는 3년째 못 열렸다",
+    title: "2027 얼음축제 일정 비교, 평창송어 1월 8일로 연기·화천 산천어 1월 9일인데 인제 빙어는 3년째 못 열렸다",
     date: "2026-12-01",
     image: "icf01_hwacheon_family_icefishing.webp",
     categories: ["travel"],
@@ -1979,7 +1979,7 @@ window.ARTICLES_DATA = [
     badge: "TRAVEL TIPS",
     badgeClass: "cat-blue",
     source: "평창송어축제위원회 / 한국관광공사 / 화천군 발표 보도 / 정책브리핑",
-    desc: "2027 화천 산천어축제(1월 9~31일)와 평창송어축제(1월 1~31일) 확정 일정, 평창 공식 가격표와 화천 체험료 2만5천 원 검토안, 홍천·인제·안동 미발표 현황과 얼음 두께에 따른 연기·취소 이력을 비교했다."
+    desc: "2027 평창송어축제(1월 8일~2월 9일 예정)·홍천강 꽁꽁축제(1월 8~24일)·화천 산천어축제(1월 9~31일) 일정과 얼음낚시 요금·상품권 환급, 인제·안동 미발표 현황, 얼음 두께에 따른 연기·취소 이력을 비교했다."
   },
   {
     slug: "korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual",
@@ -7775,7 +7775,7 @@ window.ARTICLES_DATA = [
     badge: "TRAVEL TIPS",
     badgeClass: "cat-blue",
     source: "한국천문연구원 / 울주군 문화관광 / 한국관광공사 TourAPI",
-    desc: "2027 간절곶 해맞이 행사 일정(송년콘서트·드론 1,800대·떡국)과 바뀐 임시주차장, 셔틀, 지난해 교통 통제 시각, 한국천문연구원 날짜별 일출 시각을 정리했다. 올해 통제 시각은 공지 전이다."
+    desc: "2027 간절곶 해맞이 행사 일정(송년콘서트·드론 1,800대·떡국)과 바뀐 임시주차장, 셔틀 4개 노선과 운행 시간, 지난해 교통 통제 시각, 한국천문연구원 날짜별 일출 시각을 정리했다. 올해 통제 시각은 공지 전이다."
   },
   {
     slug: "snow-day-tire-chain-winter-tire-allseason-total-cost-compare-2026",
