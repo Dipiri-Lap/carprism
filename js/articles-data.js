@@ -2,6 +2,54 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "encar-2026-year-end-used-car-ranking-carnival-16-minutes-diesel-hybrid-nationwide-gap",
+    title: "엔카 2026 중고차 결산 1위 카니발, '16분 판매'는 최단 기록 1건… 전국 실거래로는 왜 5위일까?",
+    date: "2026-12-23",
+    image: "enc23_carnival_ka4_front.webp",
+    categories: ["news", "domestic", "import"],
+    tags: ["엔카", "중고차순위", "카니발중고", "E클래스중고", "비교견적"],
+    badge: "USED CAR",
+    badgeClass: "cat-sales",
+    source: "엔카 2026년 중고차 거래 트렌드(카가이·파이낸셜뉴스·이뉴스투데이·M포스트 2026년 12월 23일 보도와 인포그래픽), 엔카닷컴 2024년 연말 결산 보도자료, 카이즈유 2026년 상반기·11월 중고차 실거래(더파워뉴스·교통뉴스 보도)",
+    desc: "엔카 2026년 결산에서 국산 1위는 카니발 4세대, 수입 1위는 E클래스다. 화제가 된 16분은 평균이 아닌 최단 1건이다. 전국 실거래로는 카니발이 5위, 디젤이 하이브리드·전기 합계의 2.05배였다. 2024년 결산과도 대조했다."
+  },
+  {
+    slug: "kia-ev3-seltos-iihs-rear-seat-marginal-top-safety-pick-miss-k4-december-2026",
+    title: "기아 EV3·셀토스 미국 IIHS 수상 불발, 세부 10개 중 9개가 Good인데 뒷좌석 한 칸이 왜 발목 잡았나",
+    date: "2026-12-23",
+    image: "iih23_ev3_front.webp",
+    categories: ["news", "domestic"],
+    tags: ["IIHS", "기아EV3", "기아셀토스", "기아K4", "뒷좌석안전"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "IIHS 2026년 12월 17일 발표문·차종별 평가 페이지·평가 지침, 오토헤럴드, 크레딧뉴스",
+    desc: "2027년형 기아 EV3와 셀토스가 IIHS 모더레이트 오버랩 시험에서 Acceptable을 받아 TSP·TSP+를 놓쳤다. 뒷좌석 더미가 재는 항목, K4 세단과 해치백의 차이, 코나·HR-V 등급 비교, 한국형 적용 여부를 IIHS 원문으로 확인했다."
+  },
+  {
+    slug: "ev-average-purchase-price-down-885-model-y-cheaper-than-ioniq5-mix-effect-subsidy-2026",
+    title: "전기차 평균 구입가 885만 원 하락, 모델 Y가 아이오닉 5보다 싸졌다… 보조금 넣으면 왜 다시 뒤집힐까?",
+    date: "2026-12-23",
+    image: "evp23_modely_juniper_grey_front.webp",
+    categories: ["electric", "news"],
+    tags: ["전기차가격", "모델Y", "아이오닉5", "컨슈머인사이트", "전기차보조금"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "컨슈머인사이트 제26차 연례 자동차 기획조사 보도자료(2026.12.22), 현대자동차 2027 아이오닉 5 가격표(2026.12.1 기준)·보도자료, 무공해차 통합누리집(2026년 10월 조회), 모델 Y 판매가 관련 언론 보도",
+    desc: "컨슈머인사이트 조사에서 전기차 평균 구입가격이 3년 새 885만 원 내렸고 모델 Y(5,641만 원)가 아이오닉 5(5,741만 원)보다 낮아졌다. 신차 효과를 뺀 국산 평균, 트림별 판매가 변화, 보조금 반영 후 순서를 계산했다."
+  },
+  {
+    slug: "kgm-rexton-phev-price-4390-4690-battery-320-option-payback-vs-sorento-palisade-hybrid-2026",
+    title: "렉스턴 PHEV 4,390만 원, 전기 141km는 320만 원 추가… 하루 46km 출퇴근이면 왜 본전이 안 나올까?",
+    date: "2026-12-23",
+    image: "rxp23_showcase_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["렉스턴PHEV", "KGM", "렉스턴가격", "플러그인하이브리드", "쏘렌토하이브리드"],
+    badge: "NEW CAR",
+    badgeClass: "cat-blue",
+    source: "KGM 보도자료(뉴스와이어, 2026년 12월 23일), 기아 쏘렌토 가격 페이지, 현대차 2027 팰리세이드 하이브리드 가격표, 지피코리아·카가이·재경일보 등 12월 23일 보도, 오피넷 주간 유가(SBS Biz 보도)",
+    desc: "KGM 렉스턴 PHEV 가격이 R5 4,390만 원, R7 4,690만 원으로 공개됐다. 전기 141km를 내는 32.4kWh 배터리 320만 원(보도 기준)의 본전 기간을 주행 패턴별로 계산하고 쏘렌토·싼타페·팰리세이드 하이브리드, 뷰익 E7, BYD 씨라이언6와 가격을 비교했다."
+  },
+  {
     slug: "camping-trailer-towing-license-750kg-registration-towbar-insurance-toll-guide-2026",
     title: "캠핑 트레일러 면허, 총중량 750kg 넘으면 소형견인 따로… 등록·통행료는 물론 토우바도 튜닝 승인 받아야 할까?",
     date: "2026-12-22",
