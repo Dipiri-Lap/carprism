@@ -2,6 +2,54 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "cheongyang-alps-village-ice-fountain-festival-2027-dates-fee-sled-parking-guide",
+    title: "청양 칠갑산 얼음분수축제 2027 일정·요금·주차, 4인 가족 썰매는 주말 예매와 현장 패키지가 600원 차이?",
+    date: "2026-12-23",
+    image: "cy23_ice_fountain_day.webp",
+    categories: ["travel"],
+    tags: ["칠갑산얼음분수축제", "청양알프스마을", "겨울축제", "눈썰매장", "청양여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "알프스마을 / 청양군 문화관광 / 칠갑산천문대 / 한국관광공사",
+    desc: "제19회 칠갑산 얼음분수축제(청양 알프스마을)는 2027년 1월 1일~2월 14일, 임시개장은 12월 24~31일이다. 입장 12,000원·썰매 포함 34,000원, 4인 가족의 예매·현장 패키지 비용 비교, 주차와 내비 주소, 천장호 출렁다리 코스를 공식 공지로 정리했다."
+  },
+  {
+    slug: "dried-persimmon-festival-2027-hamyang-sangju-yeongdong-dates-compare-parking-guide",
+    title: "2027 곶감축제 일정·주차 비교, 함양은 1월 8일… 같은 주말 상주·영동은 하루에 묶을 수 있을까?",
+    date: "2026-12-23",
+    image: "gg23_sangju_persimmon_swing.webp",
+    categories: ["travel"],
+    tags: ["곶감축제", "상주곶감축제", "영동곶감축제", "함양곶감축제", "설선물"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "상주곶감축제 누리집 / 영동군 문화관광재단 / 산림청 / 한국관광공사",
+    desc: "2027년 1월 함양·함안·상주·영동 곶감축제의 일정과 장소, 내비 주소, 주차 정보를 비교했다. 같은 주말인 상주·영동의 하루 코스, 영동 판매가 1kg 환산, 반건시와 건시 보관 기간도 담았다."
+  },
+  {
+    slug: "daegwallyeong-snow-festival-2027-january-29-february-9-fee-parking-drive-guide",
+    title: "대관령눈꽃축제 2027 일정·입장료·주차, 설 연휴 나흘이 다 들어가는데 요금은 아직 미정?",
+    date: "2026-12-23",
+    image: "dg23_festival_aerial.webp",
+    categories: ["travel"],
+    tags: ["대관령눈꽃축제", "평창여행", "설연휴여행", "겨울축제", "평창송어축제"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "대관령면축제위원회 / 평창송어축제위원회 / 한국천문연구원 / 한국관광공사",
+    desc: "2027 제35회 대관령눈꽃축제는 1월 29일~2월 9일로 설 연휴 나흘을 모두 포함한다. 2025년 요금과 주차장 지번, 2026년 조기 폐장 사유, 송어축제·양떼목장을 묶는 가족 코스를 공식 자료로 정리했다."
+  },
+  {
+    slug: "hangang-park-snow-sledding-ttukseom-yeouido-opening-delayed-december-31-fee-parking-2026",
+    title: "한강공원 눈썰매장 뚝섬·여의도 개장 12월 31일로 연기, 요금 6,000원·주차와 한강버스 반값은 아침에도 될까?",
+    date: "2026-12-23",
+    image: "hs23_jabeolle.webp",
+    categories: ["travel"],
+    tags: ["한강공원눈썰매장", "뚝섬눈썰매장", "여의도눈썰매장", "한강버스할인", "서울눈썰매장"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "서울시 미래한강본부 / 한강버스 / 한강공원 통합주차포털 / 언론 보도",
+    desc: "뚝섬·여의도 한강공원 눈썰매장 개장이 12월 24일에서 31일로 연기됐다. 입장료 6,000원과 유아 감면, 슬로프 나이 기준, 놀이기구·주차 요금, 한강버스 50% 할인 시간표를 공식 자료로 확인했다."
+  },
+  {
     slug: "encar-2026-year-end-used-car-ranking-carnival-16-minutes-diesel-hybrid-nationwide-gap",
     title: "엔카 2026 중고차 결산 1위 카니발, '16분 판매'는 최단 기록 1건… 전국 실거래로는 왜 5위일까?",
     date: "2026-12-23",
