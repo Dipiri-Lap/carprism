@@ -2,6 +2,54 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "drunk-driving-facilitation-ban-june-3-2027-car-key-passenger-penalty-road-traffic-act-guide",
+    title: "음주운전 조장 금지 2027년 6월 3일 시행, 차 내주면 최대 징역 3년… 키만 건네도, 타기만 해도 처벌될까?",
+    date: "2026-12-24",
+    image: "dj24_car_key_bmw.webp",
+    categories: ["life"],
+    tags: ["음주운전조장금지", "음주운전방조", "음주운전동승자", "도로교통법개정", "제44조의2"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "국가법령정보센터 도로교통법(법률 제21728호)·형법, 국민참여입법센터, 열려라국회, 인사혁신처·정책브리핑, 도쿄 경시청, 세계일보·뉴시스·연합뉴스·서울신문·KNN·YTN·헤럴드경제·경향신문 보도, 카프리즘 계산·제작 도표",
+    desc: "음주운전 조장 금지(도로교통법 제44조의2)가 2027년 6월 3일 시행된다. 차 키를 준 사람, 운전을 권한 사람, 동승자, 식당까지 상황별로 조문과 비교하고, 시행 전에도 형법상 방조로 처벌된 사례와 취한 일행을 말리는 방법을 정리했다."
+  },
+  {
+    slug: "jeep-gladiator-wrangler-gangwon-registration-share-4-1-times-part-time-4wd-vs-awd-snow-2026",
+    title: "지프 글래디에이터 강원 비중 4.1배, 대수로는 약 45대… 눈길용이라면 왜 3~8월에 몰렸을까?",
+    date: "2026-12-24",
+    image: "jg24_gladiator_rubicon_front.webp",
+    categories: ["import", "news"],
+    tags: ["지프글래디에이터", "지프랭글러", "사륜구동", "눈길운전", "겨울용타이어"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "스텔란티스코리아 KAIDA 자료 분석 보도(지피코리아·오토트리뷴 등), 다나와자동차, 지프·현대차 설명서, 한국타이어 시험",
+    desc: "지프 글래디에이터의 강원 등록 비중 7.4%를 대수로 바꾸면 약 45대다. 전국과 비교한 계절 쏠림, 4H AUTO와 4H PART TIME을 쓰는 때, 도심형 AWD와의 차이, 겨울용 타이어 제동거리, 가격과 유지비를 자료로 확인했다."
+  },
+  {
+    slug: "euro-ncap-2026-year-end-chinese-cars-19-five-stars-twingo-two-stars-korea-available-models",
+    title: "유로NCAP 2026 결산 중국차 19종 모두 별 5개, 훙치는 제한속도 43%만 맞혔다… 르노 트윙고는 왜 2개일까",
+    date: "2026-12-24",
+    image: "nc24_hongqi_ehs4_front.webp",
+    categories: ["news", "import"],
+    tags: ["유로NCAP", "중국차안전", "훙치EHS4", "르노트윙고", "지커7GT"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "유로NCAP 차종별 평가 페이지·보도자료·별 산정 규정 v10.1, 일렉트렉, 차이나EV홈, 모토르닷에스, 위키트리, 비즈워치, 코리아타임스, SBS Biz",
+    desc: "유로NCAP 2026년 신기준 38종을 공식 페이지로 직접 세었다. 중국 브랜드 19종은 모두 별 5개였지만 안전 운전 점수는 55~80%로 갈렸다. 훙치 EHS4의 제한속도 인식 43%, 르노 트윙고 별 2개의 이유, 지커 7GT 등 한국 출시 상황을 정리했다."
+  },
+  {
+    slug: "consumer-reports-2027-reliability-hyundai-21st-genesis-12th-kia-14th-honda-first-korea-view-2026",
+    title: "컨슈머리포트 신뢰도 현대차 21위·제네시스 12위, 자리 맞바꾼 이유… 한국에서 산 팰리세이드는?",
+    date: "2026-12-24",
+    image: "cr24_palisade_us_front.webp",
+    categories: ["news", "domestic"],
+    tags: ["컨슈머리포트", "자동차신뢰도", "현대차신뢰도", "제네시스", "팰리세이드"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "카앤드라이버·비주얼캐피털리스트·오토블로그 등 컨슈머리포트 인용 보도, NHTSA, 국토교통부, 자동차리콜센터, 현대자동차",
+    desc: "컨슈머리포트 2027 예상 신뢰도에서 현대차가 21위로 내려가고 제네시스가 12위로 올랐다. 같은 그룹에서 결과가 갈린 이유, 종합 순위와의 차이, 한국 판매차에 해당하는 부분, 팰리세이드 리콜과 무상수리 확인법을 정리했다."
+  },
+  {
     slug: "cheongyang-alps-village-ice-fountain-festival-2027-dates-fee-sled-parking-guide",
     title: "청양 칠갑산 얼음분수축제 2027 일정·요금·주차, 4인 가족 썰매는 주말 예매와 현장 패키지가 600원 차이?",
     date: "2026-12-23",
