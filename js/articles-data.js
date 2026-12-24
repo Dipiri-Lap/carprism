@@ -2,6 +2,18 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "hyundai-palisade-rear-lower-control-arm-nhtsa-26v825-recall-korea-check-2026",
+    title: "팰리세이드 뒷바퀴 부품 리콜, 미국 1만 4,801대… 한국에서 산 내 차도 해당될까?",
+    date: "2026-12-24",
+    image: "palisadereviewsum26b_hybrid_rear_au.webp",
+    categories: ["news", "domestic"],
+    tags: ["팰리세이드리콜", "팰리세이드", "GV60", "아이오닉6N", "로어컨트롤암"],
+    badge: "RECALL",
+    badgeClass: "cat-red",
+    source: "NHTSA Part 573 보고서(26V825), 자동차리콜센터, SBS Biz",
+    desc: "미국에서 2026년형 팰리세이드 등 1만 4,801대가 후륜 로어 컨트롤암 파손 우려로 리콜된다. NHTSA 보고서로 본 대상 생산 기간과 원인, 경고 증상, 국내 리콜 공고 여부와 차주가 확인할 일을 정리했다."
+  },
+  {
     slug: "drunk-driving-facilitation-ban-june-3-2027-car-key-passenger-penalty-road-traffic-act-guide",
     title: "음주운전 조장 금지 2027년 6월 3일 시행, 차 내주면 최대 징역 3년… 키만 건네도, 타기만 해도 처벌될까?",
     date: "2026-12-24",
