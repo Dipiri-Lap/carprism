@@ -2,6 +2,54 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "boryeong-chungcheong-suyeongseong-yeongbojeong-ocheon-port-winter-fee-parking-guide-2026",
+    title: "보령 충청수영성 입장료·주차·영보정, 천북 굴구이 먹고 해 지기 전에 들를 수 있을까?",
+    date: "2026-12-24",
+    image: "cs24_yeongbojeong.webp",
+    categories: ["travel"],
+    tags: ["충청수영성", "영보정", "오천항", "갈매못순교성지", "보령여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "한국관광공사 / 국가유산청 / 갈매못순교성지 / 서울신문",
+    desc: "보령 충청수영성은 무료로 상시 개방한다. 주차와 볼거리, 영보정 마루, 12월 일몰 시각, 천북 굴단지에서 오는 거리, 갈매못 순교성지 개방 시간과 방문 예절까지 정리했다."
+  },
+  {
+    slug: "seocheon-pangyo-time-stopped-village-walking-course-stamp-tour-winter-parking-guide-2026",
+    title: "서천 판교마을 시간이 멈춘 마을 도보 코스·주차, 기차역이 떠난 뒤 남은 등록문화유산 7곳은 어디?",
+    date: "2026-12-24",
+    image: "pg24_photo_studio.webp",
+    categories: ["travel"],
+    tags: ["서천여행", "판교마을", "시간이멈춘마을", "서천판교", "근대건축"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "한국관광공사 / 국가유산청 / 서천문화관광재단 / 산림청 숲나들e",
+    desc: "서천 판교 시간이 멈춘 마을을 옛 판교역에서 판교극장까지 걷는 순서와 주차, 장항선 판교역 도보 거리, 스탬프투어, 12월 15일 전시 종료 뒤 관람 범위를 공식 자료로 정리했다."
+  },
+  {
+    slug: "gangjin-baegundong-wonrim-wolnamsaji-winter-visit-hours-parking-new-expressway-guide-2026",
+    title: "강진 백운동 원림 관람시간·주차·걷는 길, 새 고속도로로 가면 정말 34분 빨라질까?",
+    date: "2026-12-24",
+    image: "bw24_hero_pond_pavilion.webp",
+    categories: ["travel"],
+    tags: ["강진여행", "백운동원림", "월남사지", "강진다원", "무위사"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "강진군 / 한국관광공사 / 국가유산청 / 한국학중앙연구원",
+    desc: "강진 백운동 원림은 상시 개방·무료, 월요일 휴무는 전시관이다. 주차 안내가 엇갈리는 이유, 강진다원·월남사지까지 걷는 1.35km, 무위사 보수 공사, 새 고속도로 소요 시간을 정리했다."
+  },
+  {
+    slug: "goseong-songjiho-bada-haneulgil-seonangbawi-winter-hours-fee-closed-monday-parking-guide-2026",
+    title: "고성 송지호 바다하늘길 겨울 운영시간·입장료, 통제 공지만 5번… 월요일만 피하면 걸을 수 있을까?",
+    date: "2026-12-24",
+    image: "sj24_bridge_low_sun.webp",
+    categories: ["travel"],
+    tags: ["송지호 바다하늘길", "고성여행", "서낭바위", "왕곡마을", "송지호관망타워"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "강원 고성군 / 강원평화지역 국가지질공원 / 한국관광공사 / 한국천문연구원",
+    desc: "고성 송지호 바다하늘길은 겨울에 9~17시 운영하고 16시에 입장을 마감한다. 월요일 휴무와 설 연휴 휴무일, 카드 전용 입장료와 반값 대상, 강풍 통제 기록, 서낭바위·왕곡마을 코스를 고성군 공지로 정리했다."
+  },
+  {
     slug: "hyundai-palisade-rear-lower-control-arm-nhtsa-26v825-recall-korea-check-2026",
     title: "팰리세이드 뒷바퀴 부품 리콜, 미국 1만 4,801대… 한국에서 산 내 차도 해당될까?",
     date: "2026-12-24",
