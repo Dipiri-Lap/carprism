@@ -395,7 +395,7 @@ window.ARTICLES_DATA = [
     badge: "TRAVEL TIPS",
     badgeClass: "cat-blue",
     source: "강진 반값여행 누리집 / 강진군 누리집 / 한국관광공사 TourAPI / 세계일보·경향신문·연합뉴스 보도",
-    desc: "12월 24일 오전 10시 개통 예정인 광주~강진 고속도로의 나들목 7곳과 강진무위사IC 동선, 무위사·백운동·다산초당 거리와 겨울 운영시간, 반값여행 최대 24만 원 환급 계산과 제외 조건을 공식 안내로 확인했다."
+    desc: "12월 24일 오전 10시 개통한 광주~강진 고속도로의 나들목 8곳과 구간별 통행료, 강진무위사IC 동선, 무위사·백운동·다산초당 거리와 겨울 운영시간, 반값여행 최대 24만 원 환급 계산과 제외 조건을 공식 안내로 확인했다."
   },
   {
     slug: "korea-discontinued-car-parts-supply-period-8-years-last-sale-date-deadline-by-model-guide-2026",
