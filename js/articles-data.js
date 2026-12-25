@@ -30479,7 +30479,7 @@ window.ARTICLES_DATA = [
     badge: "SAFETY ISSUE",
     badgeClass: "cat-sales",
     source: "지피코리아 / 오토트리뷴 / MS투데이",
-    desc: "테슬라의 감독형 자율주행 'FSD 라이트'가 한국에 상륙했다. 미국 외 세계 최초 도입 배경과 사고 책임 소재, 안전성 논란까지 정리했다."
+    desc: "테슬라의 감독형 자율주행 'FSD 라이트'가 한국에 상륙했다. 미국에 이어 두 번째 배포다. 적용 대상과 사고 책임 소재, 안전성 논란까지 정리했다."
   },
   {
     slug: "audi-q9-flagship-suv-2026",
