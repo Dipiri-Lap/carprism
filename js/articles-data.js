@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "hybrid-ev-brake-disc-rust-cleaning-mode-auto-hold-3-seconds-hyundai-kia-guide-2026",
+    title: "하이브리드·전기차 브레이크 디스크 녹, “오토홀드 3초”면 닦인다? K8·스포티지는 방법이 달랐다",
+    date: "2026-12-25",
+    image: "bdc25_ev_disc_rust_edge.webp",
+    categories: ["life"],
+    tags: ["브레이크디스크녹", "디스크클리닝", "오토홀드", "하이브리드관리", "전기차관리"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "현대·기아 공식 웹 사용설명서(ko_KR), 아우디 미국 기술 회보, 카버즈, 모터원",
+    desc: "하이브리드·전기차 브레이크 디스크 녹을 줄이는 현대·기아 디스크 클리닝(BDC) 사용법. 오토홀드 3초, SPORT 모드, 화면 메뉴로 갈리는 차종과 연식을 국내 설명서로 대조하고 정상 녹과 점검 신호를 구분했다."
+  },
+  {
+    slug: "tesla-fsd-korea-recall-possible-us-two-recalls-kor-us-fta-motor-vehicle-act-2026",
+    title: "테슬라 FSD 국내 리콜 가능할까? 한미 FTA로 인정받아도 결함 시정은 따로인 이유",
+    date: "2026-12-25",
+    image: "fsr25_modelx_plaid_front.webp",
+    categories: ["news", "electric"],
+    tags: ["테슬라FSD", "FSD리콜", "자동차관리법", "한미FTA", "NHTSA"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "NHTSA, 국가법령정보센터, 자동차리콜센터, 지피코리아, 세계일보",
+    desc: "미국에서 두 차례 리콜된 테슬라 FSD가 한국에서도 리콜될 수 있는지 NHTSA 보고서와 자동차관리법 조문으로 확인했다. 한미 FTA 인정 범위, 2024년 오토스티어 6만 3,991대 국내 리콜 전례, 차주가 할 일을 담았다."
+  },
+  {
+    slug: "volkswagen-golf-korea-2026-sales-up-87-percent-tdi-1336-gti-591-golf-r-2027",
+    title: "폭스바겐 골프 판매 87% 증가, 끝난 줄 알았던 디젤 TDI가 1,336대… 수입 디젤 두 대 중 한 대가 골프?",
+    date: "2026-12-25",
+    image: "gsl25_golf_facelift_front.webp",
+    categories: ["import", "news"],
+    tags: ["폭스바겐골프", "골프TDI", "골프GTI", "골프R", "수입디젤"],
+    badge: "MARKET",
+    badgeClass: "cat-sales",
+    source: "폭스바겐코리아 발표(2026년 12월 23일, 전자신문·아주경제·뉴데일리 보도), KAIDA 월별 등록(보도 취합), 폭스바겐코리아 가격표, 겟차·폭스씨지 공개 글",
+    desc: "폭스바겐 골프가 2026년 1~11월 1,927대 팔려 87.1% 늘었다. TDI 1,336대, GTI 591대의 증가 배경을 할인과 출시 시기로 나눠 보고, 수입 디젤 시장 속 비중과 현행 가격·연비, 2027년 골프 R의 확정 정보를 정리했다."
+  },
+  {
     slug: "boryeong-chungcheong-suyeongseong-yeongbojeong-ocheon-port-winter-fee-parking-guide-2026",
     title: "보령 충청수영성 입장료·주차·영보정, 천북 굴구이 먹고 해 지기 전에 들를 수 있을까?",
     date: "2026-12-24",
@@ -3387,15 +3423,15 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "tesla-fsd-korea-special-exemption-application-documents-insufficient-molit-2026",
-    title: "서류 2장·표지 3장뿐인 FSD 특례 신청? 국토부 '자료 보완 필요', 테슬라 중국산 모델 3·Y 18만 3,407대 변수(보도 기준)",
+    title: "테슬라 FSD 특례 재신청, 5장이던 서류가 200쪽으로… 중국산 모델 3·Y 18만 3,407대에도 열릴까?",
     date: "2026-11-20",
     image: "fs20_model3_highland_front.webp",
     categories: ["electric", "news"],
     tags: ["테슬라FSD", "FSD특례", "국토교통부", "한국교통안전공단", "중국산모델3"],
     badge: "EV NEWS",
     badgeClass: "cat-ev",
-    source: "참고: 한국경제·디지털데일리·이투데이·서울경제·매일신문·헤럴드경제(2026.11.20) 보도 기반, 카프리즘 계산",
-    desc: "테슬라코리아의 FSD 특례 신청서는 기술설명서 2장과 네덜란드 승인서 표지 3장이 전부였고, 국토부는 11월 20일 공단의 서류 미흡·보완 필요 의견이 신청인에게 전달됐다고 밝혔다. 특례 구조, 18만 3,407대 수치 기준, 오너 체크포인트를 보도 기준으로 정리했다."
+    source: "참고: 국토교통부, 세계일보·뉴스1·경향신문·파이낸셜뉴스(2026.12), 한국경제 등(2026.11.20) 보도 기반, 카프리즘 계산",
+    desc: "테슬라코리아가 12월 7일 약 200쪽 보고서를 붙여 중국산 모델 3·Y의 FSD 특례를 다시 신청했다. 12월 18일 첫 기술검토 회의까지의 경과와 아직 빠진 자료, EU 승인이 국내에 미치는 영향, 오너가 확인할 점을 정리했다."
   },
   {
     slug: "car-insurance-mileage-rider-prepaid-vs-refund-tier-compare-2026",
