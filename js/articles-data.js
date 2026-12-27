@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "family-request-driver-aptitude-test-dementia-parent-driving-october-14-2027-guide-2026",
+    title: "치매 부모님 운전, 가족이 막을 수 있나? 2027년 10월부터 자녀·배우자가 ‘검사 요청’ 가능, 사위·며느리는 빠졌다",
+    date: "2026-12-27",
+    image: "fam27_hero_yesan.webp",
+    categories: ["life"],
+    tags: ["수시적성검사", "치매운전", "부모님운전", "고령운전자", "도로교통법"],
+    badge: "POLICY UPDATE",
+    badgeClass: "cat-blue",
+    source: "국가법령정보센터 도로교통법(법률 제22067호)·시행령·시행규칙, 한국도로교통공단, 보건복지부, 충청타임즈 등 보도(2026년 12월 27일 확인)",
+    desc: "2027년 10월 14일부터 배우자와 직계존비속이 경찰청장에게 수시 적성검사를 요청할 수 있다. 도로교통법 제89조의2 조문으로 요청할 수 있는 가족의 범위, 취소까지의 절차, 지금 할 수 있는 일을 확인했다."
+  },
+  {
+    slug: "korea-2027-traffic-law-changes-effective-date-calendar-drivers-guide-2026",
+    title: "2027년 달라지는 교통법규, 1월 1일부터가 아니다? 긴급차 벌점 2월, 고속도로 정차 단속 4월, 과태료 가중 6월",
+    date: "2026-12-27",
+    image: "law27_police_car_seoul.webp",
+    categories: ["life"],
+    tags: ["2027년교통법규", "도로교통법개정", "긴급차벌점", "고속도로정차과태료", "음주운전방조"],
+    badge: "POLICY UPDATE",
+    badgeClass: "cat-blue",
+    source: "국가법령정보센터 법령 개정문·부칙, 국회 의안정보시스템, 전자신문 등 보도(2026년 12월 27일 확인)",
+    desc: "2027년 달라지는 교통법규를 시행일 순으로 정리했다. 긴급차 벌점 2월 25일, 고속도로 정차 과태료 4월 14일, 음주운전 조장 처벌과 과태료 가중 6월 3일. 틀리기 쉬운 날짜와 미확정 항목도 원문으로 구분했다."
+  },
+  {
+    slug: "new-year-holiday-2027-highway-toll-weekend-surcharge-5-percent-bus-lane-sintanjin-guide-2026",
+    title: "새해 연휴 고속도로 통행료, 명절처럼 공짜일까? 1월 1~3일 낮엔 5% 할증, 서울~부산 19,500원",
+    date: "2026-12-27",
+    image: "nyt28_yangyang_tollgate.webp",
+    categories: ["life"],
+    tags: ["새해연휴통행료", "고속도로통행료", "주말할증", "버스전용차로", "신탄진"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "유료도로법 시행령, 고속도로 통행요금 산정기준, 고속도로 버스전용차로 시행 고시, 한국도로공사 요금표(2026년 12월 27일 확인)",
+    desc: "2027년 1월 1~3일 고속도로 통행료는 면제되지 않고 07~21시 1종 차량에 5% 할증이 붙는다. 서울~부산·강릉 할증 요금, 신탄진까지 늘어나는 버스전용차로, 전기차 할인율 20% 전환을 법령과 고시로 확인했다."
+  },
+  {
     slug: "china-mandatory-physical-controls-9-functions-gear-shift-hazard-tesla-screen-shifter-2028-korea-view-2026",
     title: "테슬라 화면 변속, 중국에선 못 쓰게 될까? 2028년 시작되는 물리 버튼 의무 9가지",
     date: "2026-12-27",
