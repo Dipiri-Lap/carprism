@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "china-mandatory-physical-controls-9-functions-gear-shift-hazard-tesla-screen-shifter-2028-korea-view-2026",
+    title: "테슬라 화면 변속, 중국에선 못 쓰게 될까? 2028년 시작되는 물리 버튼 의무 9가지",
+    date: "2026-12-27",
+    image: "cnbtn27_modelyl_interior.webp",
+    categories: ["news", "electric"],
+    tags: ["중국물리버튼의무", "테슬라화면변속", "GB4094", "물리버튼", "모델Y"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "중국 국가표준 정보 플랫폼, GB 4094 의견수렴안 편제 설명, 테슬라 중국 설명서, 국가법령정보센터, 중국증권보, IT즈자, 왕퉁서, 오토헤럴드",
+    desc: "중국이 변속·비상등 등 9가지 기능에 물리 조작장치를 의무화한 GB 4094-2026을 확정했다. 2028년 7월 적용 일정, 화면 변속 금지 여부, 테슬라 예비 버튼, 한국 영향을 확인했다."
+  },
+  {
+    slug: "kgm-rexton-phev-vs-buick-electra-e7-price-ev-range-awd-battery-comparison-2026",
+    title: "렉스턴 PHEV vs 엘렉트라 E7, 30만 원 차이인데 큰 배터리는 589만 원 역전… 사륜은 왜 전기 117km뿐일까?",
+    date: "2026-12-27",
+    image: "rxe27_hero_rexton_vs_e7.webp",
+    categories: ["domestic", "import"],
+    tags: ["렉스턴PHEV", "엘렉트라E7", "PHEV비교", "플러그인하이브리드", "KGM"],
+    badge: "COMPARISON",
+    badgeClass: "cat-blue",
+    source: "KGM 보도자료(뉴스와이어, 2026년 12월 23일), 오토헤럴드 12월 26일 비교 기사, 카눈 가격·제원표, 산업통상부 고시 제2026-142호, 재경일보·뉴스와·시대·오토뷰 등 보도",
+    desc: "KGM 렉스턴 PHEV와 뷰익 엘렉트라 E7을 같은 배터리·같은 가격대로 짝지어 비교했다. 시작가는 30만 원 차이지만 큰 배터리끼리는 렉스턴이 589만 원 싸고, 사륜을 넣으면 전기 주행거리가 117km로 E7의 126km보다 짧아진다."
+  },
+  {
+    slug: "honda-korea-car-sales-end-dec-31-service-centers-16-parts-8-years-owner-guide-2026",
+    title: "혼다 AS, 판매 끝나면 8년 보장? 법이 정한 건 부품 공급, 정비소 16곳 중 ‘중정비’ 표시는 10곳",
+    date: "2026-12-27",
+    image: "hda27_accord_hybrid_kcc_front.webp",
+    categories: ["life"],
+    tags: ["혼다AS", "혼다코리아", "혼다서비스센터", "부품공급8년", "혼다보증"],
+    badge: "DRIVING TIPS",
+    badgeClass: "cat-blue",
+    source: "혼다코리아 공식 홈페이지, 자동차관리법·시행규칙(2026년 12월 17일 시행), 아이뉴스24 등 보도(2026년 12월 27일 확인)",
+    desc: "혼다코리아 자동차 판매가 12월 31일 끝난다. 공식 정비 거점 16곳의 지역별 목록과 중정비 표시, 부품 공급 8년의 뜻, 일반보증과 하이브리드 배터리 보증, 리콜 의무, 차주 체크리스트를 원문으로 확인했다."
+  },
+  {
     slug: "hybrid-ev-brake-disc-rust-cleaning-mode-auto-hold-3-seconds-hyundai-kia-guide-2026",
     title: "하이브리드·전기차 브레이크 디스크 녹, “오토홀드 3초”면 닦인다? K8·스포티지는 방법이 달랐다",
     date: "2026-12-25",
