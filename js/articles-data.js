@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "sejong-geumgang-arboretum-january-2027-full-reopening-fee-parking-winter-guide-2026",
+    title: "세종 금강수목원 1월 전면 개방 예정, 새해 첫날 문 열까? 무료 기한·주차료·닫힌 시설",
+    date: "2026-12-29",
+    image: "gga29_chart_status.webp",
+    categories: ["travel"],
+    tags: ["금강수목원", "세종여행", "금강자연휴양림", "메타세쿼이아길", "국립세종수목원"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "세종특별자치시 / 한국관광공사 / 숲나들e / 국립세종수목원 / 공주시 석장리박물관",
+    desc: "세종 금강수목원은 올해 말까지 무료, 2027년 1월 전면 개방이 목표다. 1월 1일 확정 공지가 있는지, 옛 요금으로 계산한 네 식구 비용과 주차료, 닫힌 온실·숙박시설, 겨울 산책길을 정리했다."
+  },
+  {
+    slug: "gyeongnam-goseong-vulture-feeding-birdwatching-winter-reservation-parking-guide-2027",
+    title: "경남 고성 독수리 먹이터 2027년 1·2월 예약 날짜·요금·주차, 빨간 패딩은 왜 피하라고 할까?",
+    date: "2026-12-29",
+    image: "gsv29_vultures_on_field.webp",
+    categories: ["travel"],
+    tags: ["경남고성여행", "고성독수리", "독수리탐조", "겨울여행", "아이와가볼만한곳"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "고성독수리 누리집 / 한국관광공사 / 국가유산청 / 농림축산식품부",
+    desc: "경남 고성 독수리 탐조는 2027년 2월까지 화·목·토·일 오전 10시, 1인 15,000원 예약제다. 다음 예약일과 남은 날짜, 주차장 동선, 원색 옷 주의의 근거, 고성읍 반나절 코스를 공식 자료로 정리했다."
+  },
+  {
+    slug: "national-park-eco-lodge-january-february-2027-weekday-20-percent-discount-booking-guide-2026",
+    title: "국립공원 생태탐방원 1~2월 주중 20% 할인, 4인실 5만 2,800원에 체험비까지 더하면 얼마일까?",
+    date: "2026-12-29",
+    image: "ect29_naejang_lodge.webp",
+    categories: ["travel"],
+    tags: ["국립공원생태탐방원", "겨울방학여행", "가족여행숙소", "생태탐방원예약", "평일여행"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "국립공원공단 예약시스템 / 한국천문연구원 / 한국관광공사 / 비건뉴스",
+    desc: "2027년 1~2월 국립공원 생태탐방원 주중 객실 20% 할인 조건과 제외일, 4인 가족 체험비 포함 총액, 2월에 4인실이 사라지는 탐방원, 1월 4일 예약 시작과 취소 수수료를 공식 공지로 정리했다."
+  },
+  {
     slug: "mini-instrument-cluster-recall-nhtsa-26v821-106405-units-katri-korea-owner-check-2026",
     title: "미니 계기판 리콜, 신고는 한국서 했는데 왜 미국부터? 10만 6,405대 대상과 국내 차주 확인법",
     date: "2026-12-29",
