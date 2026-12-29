@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "mini-instrument-cluster-recall-nhtsa-26v821-106405-units-katri-korea-owner-check-2026",
+    title: "미니 계기판 리콜, 신고는 한국서 했는데 왜 미국부터? 10만 6,405대 대상과 국내 차주 확인법",
+    date: "2026-12-29",
+    image: "mnr29_cooper_se_seoul_cockpit.webp",
+    categories: ["news", "import"],
+    tags: ["미니계기판리콜", "미니리콜", "미니컨트리맨", "미니쿠퍼", "계기판꺼짐"],
+    badge: "RECALL",
+    badgeClass: "cat-red",
+    source: "NHTSA Part 573 보고서(26V821), 자동차리콜센터, 자동차관리법·시행규칙, 뉴스스페이스",
+    desc: "미니 계기판에 속도 등이 표시되지 않을 수 있어 미국에서 10만 6,405대가 리콜된다. 한국 자동차안전연구원의 자료 요청에서 시작된 경과, 미국 대상 연식, 12월 29일 국내 공표 조회 결과, 계기판이 꺼졌을 때 대처와 자비 수리비 보상 규정을 정리했다."
+  },
+  {
+    slug: "unrepaired-recall-car-fire-owner-liability-supreme-court-2022da233713-ruling-2026",
+    title: "리콜 안 받은 차에서 불나면 차주 책임? 대법원이 ‘전액 배상’을 깬 이유",
+    date: "2026-12-29",
+    image: "rcf29_car_fire_aftermath.webp",
+    categories: ["news"],
+    tags: ["리콜", "차량화재", "대법원판결", "공작물책임", "구상금"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "대법원 2022다233713 판결문, 국가법령정보센터, 국토교통부, 아시아경제, 법률신문",
+    desc: "리콜 통지를 받고 3개월 넘게 고치지 않은 차에서 불이 난 사건의 대법원 2022다233713 판결을 원문으로 풀었다. 차주 책임을 인정하면서 전액 배상을 깬 이유, 보험 한도, 통지받은 뒤 남길 기록을 담았다."
+  },
+  {
+    slug: "volvo-es90-standard-suspension-7673-air-suspension-price-gap-2027-korea-2026",
+    title: "볼보 ES90 실구매가 7,673만 원, 에어 서스펜션 빼면 손해일까? 세금 기준 맞추니 157만 아닌 286만 원 차이",
+    date: "2026-12-29",
+    image: "esv29_front_ilsan.webp",
+    categories: ["electric", "import", "news"],
+    tags: ["볼보ES90", "ES90스탠다드서스펜션", "에어서스펜션", "ES90가격", "전기차보조금"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "볼보자동차코리아 12월 29일 발표(모토야·오토헤럴드·뉴스1 등 보도), 7월 출시 가격 보도, 2025·2026년 전기차 보조금 지침 자료, 해외 시승기",
+    desc: "볼보 ES90 스탠다드 서스펜션 모델의 실구매가 7,673만 원은 서울 예상 보조금과 300만 원 할인을 넣은 값이다. 7월 가격표와 세금 기준을 맞춰 에어 서스펜션 차액을 다시 계산하고, 주행거리와 보조금 변수를 확인했다."
+  },
+  {
     slug: "family-request-driver-aptitude-test-dementia-parent-driving-october-14-2027-guide-2026",
     title: "치매 부모님 운전, 가족이 막을 수 있나? 2027년 10월부터 자녀·배우자가 ‘검사 요청’ 가능, 사위·며느리는 빠졌다",
     date: "2026-12-27",
