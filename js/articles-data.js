@@ -2,6 +2,30 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "taebaeksan-snow-festival-2027-january-30-february-9-schedule-parking-shuttle-snow-sculpture-guide",
+    title: "태백산 눈축제 2027 일정은 1월 30일부터, 검색하면 왜 날짜가 제각각일까? 설 연휴 주차·눈조각 관람",
+    date: "2026-12-31",
+    image: "tbs31_festival_2019_wall.webp",
+    categories: ["travel"],
+    tags: ["태백산눈축제", "태백여행", "설연휴여행", "겨울축제", "태백산"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "태백시문화재단 / 태백시 / 한국천문연구원 / 한국관광공사",
+    desc: "2027 제34회 태백산 눈축제는 1월 30일~2월 9일 11일간이다. 날짜가 엇갈려 보이는 배경, 눈조각이 완성되는 시점, 2026년 셔틀·주차 방식, 설 연휴 일정과 입산 시간을 공식 자료로 정리했다."
+  },
+  {
+    slug: "yeongyang-kkongkkong-winter-festival-2027-ticket-price-trout-ice-fishing-parking-guide",
+    title: "영양 꽁꽁겨울축제 2027 요금·주차·송어낚시, 통합권 2만 7천 원보다 썰매만 1만 원이 나을까?",
+    date: "2026-12-31",
+    image: "yyw31_chart_ticket_price.webp",
+    categories: ["travel"],
+    tags: ["영양꽁꽁겨울축제", "영양여행", "송어얼음낚시", "겨울축제", "눈썰매"],
+    badge: "TRAVEL TIPS",
+    badgeClass: "cat-blue",
+    source: "영양 꽁꽁겨울축제 공식 누리집 / 영양군 / 찾기쉬운 생활법령정보 / 한국관광공사",
+    desc: "제4회 영양 꽁꽁겨울축제는 2027년 1월 8~24일에 열린다. 구역별 5,000원, 송어낚시 2만 원, 통합권 2만 7천 원을 4인 가족 비용으로 계산하고 주차, 반입 금지, 강풍 중지 사례까지 공식 자료로 확인했다."
+  },
+  {
     slug: "byd-korea-free-repair-basu-soc-display-25007-units-sealion7-coolant-pump-2752-jan-5-2027-guide",
     title: "BYD 무상수리 2만 5,007대, 배터리 잔량이 갑자기 뚝? 씨라이언 7은 왜 센터까지 가야 할까",
     date: "2026-12-31",
