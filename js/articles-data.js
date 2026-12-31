@@ -375,7 +375,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "daegwallyeong-snow-festival-2027-january-29-february-9-fee-parking-drive-guide",
-    title: "대관령눈꽃축제 2027 일정·입장료·주차, 설 연휴 나흘이 다 들어가는데 요금은 아직 미정?",
+    title: "대관령눈꽃축제 2027 일정·입장료·주차, 입장권 1만 원이면 눈썰매도 탈 수 있을까?",
     date: "2026-12-23",
     image: "dg23_festival_aerial.webp",
     categories: ["travel"],
@@ -383,7 +383,7 @@ window.ARTICLES_DATA = [
     badge: "TRAVEL TIPS",
     badgeClass: "cat-blue",
     source: "대관령면축제위원회 / 평창송어축제위원회 / 한국천문연구원 / 한국관광공사",
-    desc: "2027 제35회 대관령눈꽃축제는 1월 29일~2월 9일로 설 연휴 나흘을 모두 포함한다. 2025년 요금과 주차장 지번, 2026년 조기 폐장 사유, 송어축제·양떼목장을 묶는 가족 코스를 공식 자료로 정리했다."
+    desc: "2027 제35회 대관령눈꽃축제는 1월 29일~2월 9일로 설 연휴 나흘을 모두 포함한다. 2027년 입장료 1만 원과 눈썰매 7,000원, 바뀐 주차장 지번, 2026년 조기 폐장 사유, 송어축제·양떼목장을 묶는 가족 코스를 공식 자료로 정리했다."
   },
   {
     slug: "hangang-park-snow-sledding-ttukseom-yeouido-opening-delayed-december-31-fee-parking-2026",
@@ -10455,7 +10455,7 @@ window.ARTICLES_DATA = [
   },
   {
     slug: "yeongyang-birch-forest-autumn-guide-2026",
-    title: "\"월요일엔 숲도 전기차도 쉽니다\"… 영양 자작나무숲 가을 가이드, 전기차 평일 10회·주말 13회에 숲까지 걷는 길 1.6km",
+    title: "\"월요일엔 숲도 전기차도 쉽니다\"… 영양 자작나무숲 가이드, 겨울 전기차는 평일 7회·주말 10회에 숲까지 걷는 길 1.6km",
     date: "2026-10-13",
     image: "yybirch26_bridge_trail.webp",
     categories: ["travel"],
@@ -10463,7 +10463,7 @@ window.ARTICLES_DATA = [
     badge: "TRAVEL TIPS",
     badgeClass: "cat-blue",
     source: "영양군 누리집·리플렛·보도자료 / 한국관광공사 TourAPI / 경북매일 보도",
-    desc: "영양 자작나무숲은 입장료가 무료이고 매주 월요일이 휴무다. 영양군 전기차 시간표(평일 10회·주말 13회, 마지막 상행 15:30), 리플렛의 3.1km 전기차+1.6km 도보 구간, 제1·2코스 거리, 과거 가을 방문 기록, 올해 확인하지 못한 입산통제·단풍 시기를 정리했다."
+    desc: "영양 자작나무숲은 입장료가 무료이고 매주 월요일이 휴무다. 영양군 겨울 전기차 시간표(12~2월 평일 7회·주말 10회, 마지막 상행 15:30), 리플렛의 3.1km 전기차+1.6km 도보 구간, 제1·2코스 거리, 과거 가을 방문 기록, 올해 확인하지 못한 입산통제·단풍 시기를 정리했다."
   },
   {
     slug: "sangju-gyeongcheonseom-nakdong-autumn-guide-2026",
