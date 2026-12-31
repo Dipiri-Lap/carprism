@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "byd-korea-free-repair-basu-soc-display-25007-units-sealion7-coolant-pump-2752-jan-5-2027-guide",
+    title: "BYD 무상수리 2만 5,007대, 배터리 잔량이 갑자기 뚝? 씨라이언 7은 왜 센터까지 가야 할까",
+    date: "2026-12-31",
+    image: "byd31_sealion7_front_sgp.webp",
+    categories: ["news", "electric", "import"],
+    tags: ["BYD무상수리", "씨라이언7", "BASU", "배터리잔량", "아토3"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "오토헤럴드, 포쓰저널, BYD코리아 공식 홈페이지·사용자 설명서, 국가법령정보센터",
+    desc: "BYD코리아가 2027년 1월 5일부터 무상수리 2건을 시작한다. 배터리 잔량 표시 오류 2만 5,007대는 무선 업데이트로, 씨라이언 7 냉각수 펌프 2,752대는 센터에서 고친다. 차종별 생산 기간, 리콜과의 법적 차이, 업데이트 실패 때 조치를 정리했다."
+  },
+  {
+    slug: "car-hacking-10-year-prison-bill-software-coding-owner-restore-duty-current-law-comparison-2026",
+    title: "자동차 해킹 처벌 최대 징역 10년 추진, 내 차 코딩도 걸릴까? 현행 2년과 다른 점",
+    date: "2026-12-31",
+    image: "hck31_tesla_screen.webp",
+    categories: ["news"],
+    tags: ["자동차해킹", "자동차관리법", "자동차사이버보안", "차량코딩", "ECU맵핑"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "국토교통부, 국민참여입법센터(의안 제2224564호·제2224580호), 국가법령정보센터",
+    desc: "자동차 사이버공격에 최대 징역 10년을 매기는 자동차관리법 개정안을 현행법과 비교했다. 코딩·ECU 맵핑·FSD 해제가 어디에 해당할 수 있는지, 차주의 원상복구 의무와 말소등록 순서, 시행 시기까지 담았다."
+  },
+  {
+    slug: "polestar-4-suv-korea-certification-544km-busan-built-vs-coupe-winter-range-2026",
+    title: "폴스타 4 SUV 국내 인증 544km, 뒷유리 살린 부산산… 겨울엔 쿠페보다 17km 짧은데 기다려야 할까?",
+    date: "2026-12-31",
+    image: "pol31_suv_rear_window.webp",
+    categories: ["electric", "news"],
+    tags: ["폴스타4SUV", "폴스타4", "폴스타4쿠페", "르노코리아부산공장", "전기차주행거리"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "KENCIS 전기차 1회충전주행거리 인증현황, 폴스타 글로벌·독일·한국 제원표, 조세특례제한법(법률 제22152호), 오토헤럴드·지피코리아 보도",
+    desc: "부산에서 만든 폴스타 4 SUV가 국내 인증을 마쳤다. 싱글모터는 상온 544km로 쿠페보다 33km 길지만 저온은 410km로 17km 짧다. KENCIS 인증값으로 두 차를 비교하고 짐칸, 보조금, 쿠페 계약자의 판단 기준을 정리했다."
+  },
+  {
     slug: "sejong-geumgang-arboretum-january-2027-full-reopening-fee-parking-winter-guide-2026",
     title: "세종 금강수목원 1월 전면 개방 예정, 새해 첫날 문 열까? 무료 기한·주차료·닫힌 시설",
     date: "2026-12-29",
@@ -20471,7 +20507,7 @@ window.ARTICLES_DATA = [
     badge: "POLICY UPDATE",
     badgeClass: "cat-blue",
     source: "국토교통부 / TS한국교통안전공단 / 카프리즘 기획 기사",
-    desc: "자동차 리콜은 국토교통부가 제작 결함을 공식 확인하고 시정을 명령하는 법적 조치로, 제조사가 의무적으로 무상 수리해야 한다. 반면 무상수리는 제조사가 법적 의무 없이 자체 기준으로 비용을 부담하는 고객서비스로, 대상 차량이나 기간이 제한될 수 있다. 결함 범위도 리콜은 주행 안전과 직결된 결함, 무상수리는 소모성 부품·편의장치 문제인 경우가 많다."
+    desc: "자동차 리콜은 안전기준 부적합이나 안전에 지장을 주는 결함을 제작사가 공개하고 고쳐야 하는 의무이고, 하지 않으면 국토교통부가 시정을 명령한다(자동차관리법 제31조). 무상수리도 근거가 있다. 제32조의2는 판매 후 일정 기간·주행거리 안의 하자를 무상으로 고치게 하고, 제작·설계 하자는 차주에게 알리도록 한다. 두 제도의 기간과 자비 수리비 보상 차이를 정리했다."
   },
   {
     slug: "hipass-obu-ownership-transfer-guide",
