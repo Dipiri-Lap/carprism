@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "geely-korea-sales-renault-korea-official-distributor-showroom-known-unknown-2027",
+    title: "지리차 한국 판매, 르노 매장에서 살 수 있을까? 정해진 것과 아직 모르는 것",
+    date: "2027-01-01",
+    image: "gly01_ex5emi_front.webp",
+    categories: ["import", "news"],
+    tags: ["지리자동차", "르노코리아", "지리차한국출시", "지리EX5", "EX5EMi"],
+    badge: "NEWS",
+    badgeClass: "cat-gold",
+    source: "르노그룹·지리홀딩 발표문, 지리 브라질 제원표, KENCIS 조회, 뉴시스·데일리한국·전자신문·오토헤럴드·오토트리뷴 보도",
+    desc: "르노코리아가 지리 브랜드의 국내 공식 유통을 맡는다. 르노 매장 판매, 차종, 가격, 출시 시기는 공개되지 않았다. 계약 원문과 브라질 사례, EX5 해외 제원, 지커와의 차이, 기다릴 때 볼 신호를 정리했다."
+  },
+  {
+    slug: "tesla-door-wont-open-nhtsa-engineering-analysis-3-7-million-rear-door-manual-release-model-3-y-2026",
+    title: "테슬라 문 안 열림 조사 370만 대로 확대, 전원 끊기면 뒷좌석은 어떻게 나올까?",
+    date: "2027-01-01",
+    image: "tsd01_modely_nhtsa_front.webp",
+    categories: ["electric", "news"],
+    tags: ["테슬라", "테슬라문안열림", "모델Y", "모델3", "NHTSA"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "미국 도로교통안전국(NHTSA) EA26008·PE25010 문서, 테슬라 구조 시트·긴급 대응 안내서, 모델 Y 사용자 설명서",
+    desc: "미국 NHTSA가 테슬라 전자식 문 손잡이 조사를 370만 2,444대로 넓혔다. 리콜은 아니다. 모델 3·모델 Y 연식별 앞문·뒷문 수동 열림 장치 위치와 장치가 없는 차, 밖에서 구조할 때와 국내 결함 신고 창구를 정리했다."
+  },
+  {
+    slug: "tesla-korea-price-increase-january-2027-model-y-premium-rwd-4999-frozen-subsidy-threshold",
+    title: "테슬라 모델 Y·모델 3 가격 최대 170만 원 인상, 4,999만 원 모델 Y는 왜 1년째 그대로일까?",
+    date: "2027-01-01",
+    image: "tsp01_modely_grey_front.webp",
+    categories: ["electric", "news"],
+    tags: ["테슬라 가격 인상", "모델Y 가격", "모델3 가격", "전기차 보조금 2027", "모델Y RWD"],
+    badge: "EV NEWS",
+    badgeClass: "cat-ev",
+    source: "헤럴드경제·이투데이·지피코리아·스타뉴스 2027년 1월 1일 보도, 블로터·세계일보·겟차 2026년 보도, 기후에너지환경부 브리핑, 찾기쉬운생활법령정보, 국가법령정보센터, 카프리즘 계산",
+    desc: "테슬라코리아가 2027년 1월 1일 모델 3·모델 Y 네 트림 가격을 110만~170만 원 올렸다(보도 기준). 모델 Y 프리미엄 RWD 4,999만 원과 모델 3 RWD 4,699만 원은 동결됐다. 트림별 가격 이력, 보조금 50% 구간, 취득세 한도 축소, 기존 계약자 처리를 확인했다."
+  },
+  {
     slug: "taebaeksan-snow-festival-2027-january-30-february-9-schedule-parking-shuttle-snow-sculpture-guide",
     title: "태백산 눈축제 2027 일정은 1월 30일부터, 검색하면 왜 날짜가 제각각일까? 설 연휴 주차·눈조각 관람",
     date: "2026-12-31",
@@ -1751,7 +1787,7 @@ window.ARTICLES_DATA = [
     badge: "COMPARISON",
     badgeClass: "cat-ev",
     source: "언론 보도(블로터·SBS Biz·매일경제·겟차·한국경제·테크월드·오토트리뷴·뉴스와·위키트리·MTN·이코노미스트, 보도 기준 표기), 서울시 전기차 보조금 공식 안내, 테슬라 신차 제한 보증서(한국어), EV Database, 카프리즘 계산",
-    desc: "테슬라 모델 3와 모델 Y를 같은 기준으로 처음 맞대어 봤다. 7월 조정가(블로터·SBS Biz)와 10월 보도(겟차)로 트림별 판매가를 맞추고, 통합누리집 값을 전한 보도의 국비만 빼 실구매가를 계산했다(지방비는 지역마다 달라 제외). 인증 주행거리, 트렁크·프렁크 용량, 보증, 생산지·FSD 적용 여부까지 공식과 보도 기준을 나눠 정리했다."
+    desc: "테슬라 모델 3와 모델 Y를 같은 기준으로 처음 맞대어 봤다. 2027년 1월 1일 인상가(보도 기준)로 트림별 판매가를 맞추고, 통합누리집 값을 전한 보도의 국비만 빼 실구매가를 계산했다(지방비는 지역마다 달라 제외). 인증 주행거리, 트렁크·프렁크 용량, 보증, 생산지·FSD 적용 여부까지 공식과 보도 기준을 나눠 정리했다."
   },
   {
     slug: "hyundai-custo-facelift-guangzhou-2026-korea-launch-plan-vs-carnival-staria-size-comparison",
