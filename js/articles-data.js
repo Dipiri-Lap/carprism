@@ -4127,7 +4127,7 @@ window.ARTICLES_DATA = [
     badge: "RECALL",
     badgeClass: "cat-red",
     source: "Reuters(Claims Journal) / FOX Local(KTVU) / BMWBlog / Carscoops / 오토헤럴드 / CBS / TFLcar",
-    desc: "NHTSA가 BMW 72만 796대에 주차 중에도 화재 위험이 있다며 실외 주차를 권고했다. 2024년 리콜(24V-608)을 받은 같은 워터펌프 커넥터가 문제다. 대상 모델·연식, 1차·2차 리콜 차이, 보도별 엇갈림, 한국 영향 확인 범위와 내 차 조회 방법을 정리했다."
+    desc: "NHTSA가 BMW 72만 796대에 주차 중에도 화재 위험이 있다며 실외 주차를 권고했다. 2024년 리콜(24V-608)을 받은 같은 워터펌프 커넥터가 문제다. 대상 모델·연식, 1차·2차 리콜 차이, 중국 68만 7,952대 재리콜, 한국 영향 확인 범위와 내 차 조회 방법을 정리했다."
   },
   {
     slug: "winter-12v-battery-dead-jump-start-hybrid-ev-reset-button-owners-manual-guide-2026",
