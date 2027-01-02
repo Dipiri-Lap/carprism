@@ -2,6 +2,42 @@
 // 새 기사를 발행할 때마다 이 배열에 항목 하나를 추가할 것.
 window.ARTICLES_DATA = [
   {
+    slug: "kia-carnival-hybrid-january-2027-discount-by-number-of-children-official-vs-report-acquisition-tax",
+    title: "카니발 하이브리드 1월 할인 914만 원, 누가 받나? 기아 공식 조건으로는 자녀 5명도 614만 원",
+    date: "2027-01-02",
+    image: "cnv02_prestige_side.webp",
+    categories: ["domestic", "news"],
+    tags: ["카니발하이브리드", "카니발할인", "다자녀자동차할인", "기아1월할인", "다자녀취득세감면"],
+    badge: "NEWS",
+    badgeClass: "cat-blue",
+    source: "기아 이 달의 구매 혜택·카니발 가격, 국가법령정보센터, 뉴스와·다나와자동차",
+    desc: "카니발 하이브리드를 3,227만 원에 산다는 보도는 자녀 5명 이상과 재고, 전시차 조건을 모두 채운 값이다. 기아 공식 재고 할인은 200만 원이다. 자녀 2명·3명·5명의 차값과 취득세 감면을 다시 계산했다."
+  },
+  {
+    slug: "kia-hybrid-january-2027-discount-1-million-won-excise-support-vs-december-hyundai-renault-kgm-compare",
+    title: "쏘렌토 하이브리드 1월 할인 100만 원, 끝난 세금 혜택은 메웠는데 왜 12월보다 150만 원 비쌀까?",
+    date: "2027-01-02",
+    image: "hsd02_sorento_white_front.webp",
+    categories: ["domestic", "news"],
+    tags: ["쏘렌토 하이브리드 할인", "1월 자동차 할인", "하이브리드 개소세", "기아 1월 혜택", "필랑트 할부"],
+    badge: "PROMOTION",
+    badgeClass: "cat-sales",
+    source: "기아 이 달의 구매 혜택·하이브리드 지원 안내·차종별 가격표, 현대자동차 트레이드인 안내, 르노코리아 공식 가격(2027년 1월 2일 확인), 다나와·지디넷코리아·비즈니스플러스·겟차 등 보도, 카프리즘 계산",
+    desc: "기아가 2027년 1월 K5·K8·니로·스포티지·쏘렌토 하이브리드에 개별소비세 특별 지원 100만 원을 준다. 오른 세금 100.1만 원과의 차이, 10월 생산분 할인, 현대·르노·KGM·쉐보레 조건과 1.99% 할부를 계산했다."
+  },
+  {
+    slug: "bmw-coolant-pump-recall-china-687952-overcurrent-protection-korea-24371-repaired-owner-check-2027",
+    title: "BMW 냉각수 펌프 리콜, 중국도 68만 7,952대 다시 부른다… 한국에서 이미 고친 차는 괜찮을까?",
+    date: "2027-01-02",
+    image: "bmw02_5series_f18_china.webp",
+    categories: ["news", "import"],
+    tags: ["BMW리콜", "냉각수펌프", "BMW5시리즈", "과전류보호장치", "중국리콜"],
+    badge: "RECALL",
+    badgeClass: "cat-red",
+    source: "중국 시장감독관리총국 결함제품리콜기술센터, NHTSA 24V608·26V733 문서, 일본 국토교통성, 국토교통부 발표 보도",
+    desc: "중국이 BMW 68만 7,952대의 냉각수 펌프 커넥터 리콜을 공고했다. 2024년 리콜과 대수가 42대 차이다. 과전류 보호장치와 보호캡의 차이, 미국·중국·한국의 권고 비교, 2025년 국내 리콜을 받은 차주가 확인할 점을 정리했다."
+  },
+  {
     slug: "geely-korea-sales-renault-korea-official-distributor-showroom-known-unknown-2027",
     title: "지리차 한국 판매, 르노 매장에서 살 수 있을까? 정해진 것과 아직 모르는 것",
     date: "2027-01-01",
